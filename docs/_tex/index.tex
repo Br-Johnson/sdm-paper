@@ -227,7 +227,8 @@ vocabularies, metadata standards, application programming interfaces
   \apptocmd{\@title}{\par {\large #1 \par}}{}{}
 }
 \makeatother
-\subtitle{A Blueprint for Domain-Specific Best Practices}
+\subtitle{A blueprint for achieving FAIR salmon data and case study for
+other fisheries data communities to adapt and implement}
 \author{Brett Johnson \and Scott Akenhead \and Katie
 Barnas \and Jennifer Bayer \and Tomas Bird \and Bruno
 Carturan \and Samuel Cimino \and Graeme Diack \and Lara
@@ -244,34 +245,53 @@ increasingly generate vast, diverse datasets needed for timely
 decision-making. Yet these data remain fragmented across jurisdictions,
 disciplines, and legacy infrastructure, limiting responsive management.
 The lack of access, interoperability, and reuse of data are major
-impediments to better science; data stewardship---the set of social and
+impediments to better science. Data stewardship---the set of social and
 technical practices that ensure data are responsibly created, managed,
-shared, and reused over time---is the solution. Biologists are
-increasingly taking on data stewardship responsibilities to address
-these challenges, often without clear guidance, training, or support.
-Shared, community-agreed practices for implementing domain-specific data
-standards are needed to move beyond generic data management guidance
-toward fit-for-purpose tools and workflows. To address this gap---and to
-show how other communities can do so---we develop seven practices for
-salmon data stewardship. Through a case study of a historically
-important sockeye salmon Oncorhynchus nerka productivity analysis
-spanning Washington, British Columbia, and Alaska, we highlight how
-clearly defined data stewardship practices could improve data
-integration, management efficacy, and reduce the overall cost of
-updating the analysis annually. We provide practical guidance for those
-transitioning into these essential stewardship roles, including salmon
-domain specific data tools, templates, and examples. These practices
-integrate both sociocultural and technical approaches to ensure data
-meet modern open science principles and respect Indigenous Data
-Sovereignty. With a foundation of shared practices, data stewards will
-enable faster, more transparent decision-making. They will expand the
-reuse of cross-jurisdictional datasets and support machine-actionable
-data with high-quality metadata and consistent semantics. Together,
-these outcomes strengthen the management and conservation of salmon
+shared, and reused over time---can address these impediments but
+requires clear roles, practical guidance, and institutional support.
+Biologists are increasingly taking on data stewardship responsibilities
+to address these challenges, often without clear guidance, training, or
+support. Shared, community-agreed practices for implementing
+domain-specific data standards are needed to move beyond generic data
+management guidance toward fit-for-purpose tools and workflows. To
+address this gap we develop seven practices for salmon data stewardship.
+Through a case study of a historically important sockeye salmon
+(\emph{Oncorhynchus nerka}) productivity analysis spanning Washington,
+British Columbia, and Alaska, we highlight how clearly defined data
+stewardship practices could improve data integration, management
+efficacy, and reduce the overall cost of updating the analysis annually.
+We provide practical guidance for those transitioning into data
+stewardship roles, including salmon domain specific data tools,
+templates, and training materials. These practices integrate both
+sociocultural and technical approaches to ensure data meet modern open
+science principles and respect Indigenous Data Sovereignty. With a
+foundation of shared practices, data stewards will enable faster, more
+robust and more transparent decision-making. They will expand the reuse
+of cross-jurisdictional datasets and support machine-actionable data
+with high-quality metadata and consistent semantics. Together, these
+outcomes strengthen the management and conservation of salmon
 populations and the ecosystems they inhabit, with broader relevance to
 other data-rich fisheries domains.
 \end{abstract}
 
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{figures/sdm-graphical-abstract.png}
+
+}
+
+\caption{\label{fig-graphical-abstract}Graphical abstract of the salmon
+data stewardship framework. Fragmented salmon data across habitats, data
+types, agencies, Indigenous Nations, and research labs are transformed
+through seven coordinated stewardship practices into linked, well
+documented, interoperable, and governed knowledge products that support
+faster synthesis, transparent reuse, conservation, adaptive management,
+and better decisions.}
+
+\end{figure}%
 
 \subsection{The Data Stewardship
 Challenge}\label{the-data-stewardship-challenge}
@@ -298,25 +318,26 @@ data mirrors the complexity of their life cycle, life histories, and
 migrations across ecological regions (Groot \& Margolis, 1991) and
 jurisdictional boundaries. Salmon biologists routinely collect
 information managed by diverse agencies and organizations, often
-isolated within their operational context and without a focus on
-interoperability. While localized successes in data coordination
-exist---particularly within regional fisheries management offices and
-treaty commissions (\emph{Fraser {River} {Panel} {Data} {Application}},
-2025)---salmon data integrated across agencies for each phase of the
-salmon life cycle is uncommon and costly for most programs. Even within
-organizations, data can be siloed by data type with freshwater, estuary,
-open-ocean, and commercial fishery data each housed in separate data
-systems with limited ability to easily re-connect the data through
-shared identifiers. The result is a highly fragmented data landscape
-that spans agencies, organizations, and monitoring programs, making
-integration especially difficult. This lack of coordinated stewardship
-has become a significant impediment for adaptive salmon management and
-conservation, preventing the full use of existing data to inform timely
-and effective decisions.
+isolated within their operational context resulting in limited effort
+focused on broader data interoperability across programs and contexts.
+While localized successes in data coordination exist---particularly
+within regional fisheries management offices and treaty commissions
+(\emph{Fraser {River} {Panel} {Data} {Application}}, 2025)---salmon data
+integrated across agencies is uncommon and costly for most programs.
+Even within organizations, data can be siloed by data type with
+freshwater, estuary, open-ocean, and commercial fishery data each housed
+in separate data systems with limited ability to easily re-connect the
+data through shared identifiers. The result is a highly fragmented data
+landscape that spans agencies, organizations, and monitoring programs,
+making data integration especially difficult and inefficient. This lack
+of coordinated stewardship has become a significant impediment for
+adaptive salmon management and conservation, preventing the full use of
+existing data to inform timely and effective decisions.
 
 This fragmentation is compounded by the number of scientific disciplines
 involved in piecing together a comprehensive understanding of individual
-salmon stocks. Geneticists, oceanographers, freshwater ecologists, stock
+salmon stocks, highlighting the need for broader coordination across
+communities. Geneticists, oceanographers, freshwater ecologists, stock
 assessment biologists, and fisheries managers are just a sample of
 disciplines that contribute data to piece together a complete life
 history for a salmon population. Each uses their own domain-specific
@@ -330,10 +351,10 @@ secondary users---but are often inaccessible due to a lack of time,
 resources, and incentives for data producers to publish them
 (LINDENMAYER et al., 2012). When critical datasets are hard to find,
 access, or interpret, biologists and analysts may spend substantial time
-reconstructing or harmonizing them. This can reduce transparency,
-increase the risk of errors, and delay conservation or management
-responses. Modernizing these systems will require coordinated
-communities of practices, shared practices, and shifting collective
+reconstructing or harmonizing them. This can reduce transparency, delay
+conservation or management responses, and limits scientific progress
+considerably. Modernizing these systems will require coordinated
+communities of practice, shared tooling, and shifting collective
 expectations and culture towards shared international data standards and
 stewardship practices that accommodate the full disciplinary and
 geographic diversity of salmon science.
@@ -344,34 +365,34 @@ Stewardship}\label{coordinated-data-stewardship}
 Data stewardship offers a practical way to address the growing
 challenges in salmon management arising from escalating environmental
 uncertainties due to climate change, which demand rapid, regionally
-integrated, and robust data Ward et al. (2025). Here, we use \emph{data
-stewardship} to mean the social and technical work of documenting,
-governing, standardizing, and publishing data products so they can be
-responsibly reused over time. The mismatch between fragmented data
-systems and fixed administrative and jurisdictional boundaries creates
-an urgent need for interoperable, dynamic, multi-scale data stewardship
-that can adapt to shifting ecological and management priorities. Despite
-the scale and importance of these datasets, biologists who collect and
-manage salmon data are often expected to act as de facto data stewards
-without training, guidance, incentives, organizational support, or
-access to community-agreed best practices. Tasks such as documenting
-methods, aligning terminology, formatting for data sharing, and
-publishing data are typically performed off the side of a biologist's
-desk. Done well, data stewardship is skilled, labor-intensive
-work---combining domain expertise, information science, and
-relationship-building---and it requires dedicated time and institutional
-support rather than ad hoc effort. A lack of organizational support
-(Diack et al., 2024), training (Volk et al., 2014), and dedicated roles
-for data management further relegate critical data stewardship tasks to
-an \emph{ad hoc} status. Deferred documentation, governance, and
-standardization tasks accumulate as data technical debt---work left
-undone that compounds over time, making integration and reanalysis
-progressively slower and more error-prone. The absence of clear roles,
-standards, and community-endorsed practices leaves even motivated
-scientists unsure how to structure their data for future use. As a
-result, data stewardship is inconsistent and reactive, and data
-integration remains a major bottleneck to adaptive management and
-ecosystem-scale learning.
+integrated, and robust data (Bull et al., 2022; Ward et al., 2025).
+Here, we use \emph{data stewardship} to mean the social and technical
+work of documenting, governing, standardizing, and publishing data
+products so they can be responsibly reused over time. The mismatch
+between fragmented data systems and fixed administrative and
+jurisdictional boundaries creates an urgent need for interoperable,
+dynamic, multi-scale data stewardship that can adapt to shifting
+ecological and management priorities. Despite the scale and importance
+of these datasets, biologists who collect and manage salmon data are
+often expected to act as \emph{de facto} data stewards without training,
+guidance, incentives, organizational support, or access to
+community-agreed best practices. Tasks such as documenting methods,
+aligning terminology, formatting for data sharing, and publishing data
+are typically performed off the side of a biologist's desk. Done well,
+data stewardship is skilled, labor-intensive work---combining domain
+expertise, information science, and relationship-building---and it
+requires dedicated time and institutional support. A lack of
+organizational support (Diack et al., 2024), training (Volk et al.,
+2014), and dedicated roles for data management further relegate critical
+data stewardship tasks to an \emph{ad hoc} status. Deferred
+documentation, governance, and standardization tasks accumulate as
+technical data debt---work left undone that compounds over time, making
+integration and reanalysis progressively slower and more error-prone.
+The absence of clear roles, standards, and community-endorsed practices
+leaves even motivated scientists unsure how to structure their data for
+future use. As a result, data stewardship is inconsistent and reactive,
+and data integration remains a major bottleneck to adaptive management
+and ecosystem-scale learning.
 
 Due to a lack of practical resources, many salmon biologists struggle to
 align their data with community-agreed principles such as FAIR
@@ -398,60 +419,25 @@ principles.
 
 \subsubsection{Framework for Action}\label{framework-for-action}
 
-In this paper, we provide a framework for translating data stewardship
-principles into actionable practices, examples, and workflows to help
-salmon biologists improve the usability, traceability, and long-term
-impact of their data. We offer seven practices for salmon data
-stewardship, with the Best Practices table designed as the quick-start
-entry point: the left column defines each practice and the right column
-lists concrete next steps. We then use a retrospective, real-world case
-study of cross-jurisdictional sockeye productivity synthesis (Peterman
-\& Dorner, 2012) to illustrate how the absence of shared practices made
-integration time-consuming and keeps annual updates costly and difficult
-to this day. To support adoption, we provide real-world examples from
-multiple organizations (Appendix 1), a training roadmap for biologists
-taking on stewardship responsibilities (Appendix 2), and a
-getting-started checklist (Appendix 3). For organizations that require
-lifecycle framing, the same seven practices can be applied across
-planning, processing, preservation, access, and governance. Although
-salmon provide the worked example, the approach is intended as a
-transferable blueprint: other scientific communities can substitute
-their own vocabularies, repositories, governance structures, and
-incentives to turn data stewardship principles into practical
-applications. We also include a short worked example---the Salmon Data
-Integration System (SDIS)---to show how the practices can be implemented
-as an end-to-end, versioned workflow in an operational salmon data
-program.
-
-\begin{tcolorbox}[enhanced jigsaw, opacitybacktitle=0.6, left=2mm, coltitle=black, opacityback=0, colbacktitle=quarto-callout-note-color!10!white, titlerule=0mm, colback=white, leftrule=.75mm, toprule=.15mm, bottomtitle=1mm, toptitle=1mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Key terms (quick primer)}, rightrule=.15mm, breakable, colframe=quarto-callout-note-color-frame, arc=.35mm, bottomrule=.15mm]
-
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Schema / data model:} a structured description of what fields
-  exist and how they relate.
-\item
-  \textbf{Controlled vocabulary:} an agreed set of permitted terms
-  (often with stable identifiers) to reduce ambiguity.
-\item
-  \textbf{Ontology:} a more formal model of concepts and relationships
-  that supports mapping across datasets and systems.
-\item
-  \textbf{Data package:} data + metadata + validation context, bundled
-  as a reusable release (i.e., a contract for reuse, not just a file).
-\item
-  \textbf{Machine-actionable:} information is structured enough that
-  software can reliably find, validate, and use it (not just read it).
-\end{itemize}
-
-\end{tcolorbox}
-
-A Data Management Plan (DMP) explains how data will be collected,
-documented, stored, and preserved across a project. A Data Product
-Governance Charter defines decision rights, stewardship
-responsibilities, and quality expectations for an ongoing data product.
-A Data Sharing Agreement specifies who can access which data, for what
-purposes, and under what legal, ethical, and governance conditions.
+We provide a framework for translating data stewardship principles into
+actionable practices, examples, and workflows to help salmon biologists
+improve the usability, traceability, and long-term impact of their data.
+We offer seven practices for salmon data stewardship, with the best
+practices table Table~\ref{tbl-bestpractices} designed as a quick-start
+entry point. We then use a retrospective, real-world case study of
+cross-jurisdictional sockeye salmon (\emph{Oncorhynchus nerka})
+productivity synthesis (Peterman \& Dorner, 2012) to illustrate how the
+absence of shared data stewardship infrastructure and practices within
+management agencies made integration time-consuming and makes annual
+updates costly and difficult to this day. To support adoption, we
+provide real-world examples of the application of the seven practices
+from multiple organizations (Appendix 1), a training road map for
+biologists taking on stewardship responsibilities (Appendix 2), and a
+getting-started checklist (Appendix 3). Although salmon provide the
+worked example, the approach is intended as a transferable blueprint:
+other scientific communities can substitute their own vocabularies,
+repositories, governance structures, and incentives to turn data
+stewardship principles into practical applications.
 
 A coordinated approach to stewarding salmon data should follow
 established open science standards and principles (Carroll et al., 2020;
@@ -470,20 +456,6 @@ support appropriate discovery and reuse. \textbf{Deep interoperability}
 demands precise definitions of domain-specific terms and methods,
 ensuring data remains meaningful and usable across contexts.
 
-\begin{figure}
-
-\centering{
-
-\includegraphics[width=85mm,height=\textheight,keepaspectratio]{index_files/mediabag/figures/fig-2-broad-vs-deep-interoperability.pdf}
-
-}
-
-\caption{\label{fig-interoperability-broad-deep}Broad interoperability
-enables exchange and discovery; deep interoperability preserves meaning
-for integration and reanalysis.}
-
-\end{figure}%
-
 Salmon data stewards can improve outcomes for salmon by coordinating
 across boundaries to develop a shared foundation of data stewardship
 practices. To address these foundational challenges, it is important to
@@ -491,6 +463,84 @@ establish clear roles and practices that span both the data lifecycle
 and the salmon life cycle---from collection and documentation through
 integration, long-term preservation, and reuse, and from gravel to
 estuary and the high seas back to gravel.
+
+A simple public metadata visibility audit illustrates why persistent
+identifiers and structured metadata matter. Figure
+Figure~\ref{fig-datacite-salmon-visibility} summarizes publicly
+discoverable DataCite \texttt{Dataset} records returned by
+salmon-related search terms. These counts are a partial trace of public
+DOI metadata visibility, not a census of salmon datasets held by
+agencies, Nations, communities, universities, or repositories. They show
+that when salmon data products are published through established
+repositories and DOI workflows, they become discoverable in cross-domain
+infrastructure, linkable to contributors and institutions, and available
+for reuse tracking. The practical implication is not that salmon
+programs need to build new repositories from scratch, but that they need
+publication-ready workflows that route suitable datasets through trusted
+repositories, assign persistent identifiers, record contributor and
+organization metadata, and preserve enough metadata for discovery,
+citation, and reuse metrics.
+
+\begin{figure}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{figures/fig-datacite-salmon-visibility.png}}
+
+}
+
+\caption{\label{fig-datacite-salmon-visibility}Public visibility of
+DOI-backed salmon data records in DataCite metadata. Values are based on
+a cached DataCite Public API snapshot retrieved June 15, 2026, using
+\texttt{resource-type-id=dataset}, \texttt{affiliation=true},
+\texttt{include=client}, cursor pagination, and the search terms salmon,
+sockeye, coho, chinook, chum, and \emph{Oncorhynchus}. The script
+normalized DOI strings, deduplicated records by lower-case DOI, required
+DataCite \texttt{types.resourceTypeGeneral} to be \texttt{Dataset}, and
+retained 4,259 public DOI records after filtering. Retention was based
+on high-confidence salmon-data evidence in DataCite title
+(\texttt{attributes.titles.title}), subject
+(\texttt{attributes.subjects.subject}), or description
+(\texttt{attributes.descriptions.description}) metadata: specific salmon
+common names, salmonid terms, named salmon taxa, or ambiguous salmon
+terms paired with fisheries, ecological, aquaculture, genetic, habitat,
+population, catch, tagging, hatchery, or related biological context.
+URL, DOI, publisher, and client strings were exported for audit but were
+not used as positive evidence for salmon relevance. Filtering excluded
+known false-positive classes recorded in the audit file, including GBIF
+\texttt{Occurrence\ Download} records, \texttt{Salmonella},
+non-biological food or product records, archive or humanities records,
+taxonomic-author surname matches, crystal or peptide structure records,
+COHO space-physics records, vessel-name matches, and trout-only records.
+Panel A counts retained DOI records by DOI publishing venue. The venue
+label is derived from DataCite client metadata
+(\texttt{relationships.client} plus included client name) when it
+identifies a repository or DOI-minting platform, and from publisher
+metadata (\texttt{attributes.publisher}) when the client is only a broad
+account holder; publisher names are lightly normalized for common
+variants. Panel B counts retained DOI records by creator institution,
+using creator affiliation names from DataCite creator metadata
+(\texttt{attributes.creators.affiliation}); selected organization-name
+variants such as DFO, USGS, NOAA, ADF\&G, and UBC are normalized,
+records without usable creator affiliation metadata are omitted from
+this panel, and contributor-only affiliations are not counted. Panel C
+counts retained DOI records by DOI registration year using DataCite
+\texttt{attributes.registered}; cumulative values are the running sum of
+retained DOI records across registration years. The 2026 bar is partial
+because the snapshot was taken on June 15, 2026. Counts are DOI-record
+counts, not unique dataset-family counts, so versioned DOIs and
+concept/version DOI pairs can contribute more than once when they have
+distinct DOI records. The figure is therefore a conservative public DOI
+metadata visibility audit: it indicates DOI publishing venues and
+metadata-visible creator institutions, not data ownership, funding
+responsibility, agency policy, total salmon dataset holdings, or the
+amount or quality of underlying data. Records without DOIs, records
+outside DataCite, records not discoverable through the query terms,
+records with insufficient metadata, internal databases, restricted
+datasets, Indigenous-governed datasets, and non-public data portals are
+not represented.}
+
+\end{figure}%
 
 \subsection{Defining Data Stewardship in Salmon
 Science}\label{defining-data-stewardship-in-salmon-science}
@@ -520,15 +570,11 @@ systems, and maintaining long-term relationships, data stewards create
 the social infrastructure necessary for effective cross-boundary data
 collaboration.
 
-\begin{tcolorbox}[enhanced jigsaw, opacitybacktitle=0.6, left=2mm, coltitle=black, opacityback=0, colbacktitle=quarto-callout-note-color!10!white, titlerule=0mm, colback=white, leftrule=.75mm, toprule=.15mm, bottomtitle=1mm, toptitle=1mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Box 1: Common Functions of Salmon Data Stewards}, rightrule=.15mm, breakable, colframe=quarto-callout-note-color-frame, arc=.35mm, bottomrule=.15mm]
+\begin{tcolorbox}[enhanced jigsaw, colframe=quarto-callout-note-color-frame, bottomrule=.15mm, breakable, coltitle=black, opacitybacktitle=0.6, colbacktitle=quarto-callout-note-color!10!white, titlerule=0mm, leftrule=.75mm, colback=white, toprule=.15mm, bottomtitle=1mm, toptitle=1mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Box 1: Common Functions of Salmon Data Stewards}, arc=.35mm, rightrule=.15mm, opacityback=0, left=2mm]
 
 Effective salmon data stewards often perform several common functions:
 
 \begin{itemize}
-\item
-  \textbf{Technical oversight}: Ensuring metadata completeness,
-  adherence to standardized terminologies and vocabularies, and robust
-  quality assurance protocols.
 \item
   \textbf{Social and organizational facilitation}: Leading stakeholder
   engagement, capacity-building activities, and negotiation of data
@@ -536,10 +582,19 @@ Effective salmon data stewards often perform several common functions:
   Tribes, and Indigenous Peoples' rights and interests in data
   governance.
 \item
-  \textbf{Organizational advocacy}: Championing the organizational
-  recognition of data stewardship roles, promoting sustained investment
-  and dedicated resources for data management infrastructure and
-  practices.
+  \textbf{Technical development and oversight}: Designing and
+  maintaining data models, metadata templates, controlled-vocabulary
+  mappings, validation scripts, reusable data-processing workflows, and
+  repository or access interfaces, while ensuring metadata completeness,
+  adherence to standardized terminologies and vocabularies, and robust
+  quality assurance protocols.
+\item
+  \textbf{Organizational leadership and advocacy}: Championing the
+  organizational recognition of data stewardship roles, setting shared
+  priorities, building coalitions across programs, securing executive
+  sponsorship, clarifying decision pathways, and promoting sustained
+  investment and dedicated resources for data management infrastructure
+  and practices.
 \item
   \textbf{Implementation and adoption facilitation}: Actively promoting
   data use and ensuring that standards and practices remain practical
@@ -603,25 +658,24 @@ salmon conservation and resilience.
 What Agencies Could Do
 Now}\label{updating-sockeye-productivity-synthesis-a-case-study-for-what-agencies-could-do-now}
 
-This case study revisits a comprehensive Sockeye Salmon Oncorhynchus
-nerka productivity dataset assembled from several agency sources by
-academic researchers (Peterman \& Dorner, 2012). We reflect not on the
-significant work the research team accomplished, but rather on the
-preventable organizational and technical barriers that impeded their
-work---and continue to burden data compilation updates and reuse efforts
-today. Their study examined productivity trends across 64 Sockeye Salmon
-stocks spanning Washington, British Columbia (B.C.), and Alaska and
-found common trends in declining productivity across the North American
-range of Sockeye Salmon (Peterman \& Dorner, 2012). This work was
-important for sockeye conservation and management because it synthesized
-productivity information across jurisdictions at a scale that is
-difficult to achieve without coordinated, cross-program data
-integration. Attempting to replicate or build upon this analysis today
-can be time-consuming and error-prone due to fragmented data sources,
-inconsistent formats, and lack of standardized practices among the key
-organizations involved: the Washington Department of Fish and Wildlife
-(WDFW), Fisheries and Oceans Canada (DFO), and the Alaska Department of
-Fish and Game (ADF\&G).
+This case study revisits a comprehensive sockeye salmon productivity
+dataset assembled from several agency sources by academic researchers
+(Peterman \& Dorner, 2012). We reflect not on the significant work the
+research team accomplished, but rather on the preventable organizational
+and technical barriers that impeded their work---and continue to burden
+data compilation updates and reuse efforts today. Their study examined
+productivity trends across 64 sockeye salmon stocks spanning Washington,
+British Columbia (B.C.), and Alaska and found common trends in declining
+productivity across the North American range of sockeye salmon (Peterman
+\& Dorner, 2012). This work was important for sockeye conservation and
+management because it synthesized productivity information across
+jurisdictions at a scale that is difficult to achieve without
+coordinated, cross-program data integration. Attempting to replicate or
+build upon this analysis today can be time-consuming and error-prone due
+to fragmented data sources, inconsistent formats, and lack of
+standardized practices among the key organizations involved: the
+Washington Department of Fish and Wildlife (WDFW), Fisheries and Oceans
+Canada (DFO), and the Alaska Department of Fish and Game (ADF\&G).
 
 Each section below highlights a key challenge faced by the team and
 proposes practical steps based on our best-practices framework that
@@ -763,19 +817,6 @@ Similar barriers and solutions apply to trawl survey data integration,
 invertebrate monitoring programs, and water quality datasets that span
 multiple agencies and jurisdictions.
 
-\begin{figure}
-
-\centering{
-
-\includegraphics[width=85mm,height=\textheight,keepaspectratio]{index_files/mediabag/figures/fig-1-living-data-products-workflow.pdf}
-
-}
-
-\caption{\label{fig-living-data-products}Stewardship workflow for
-publishing and maintaining living data products.}
-
-\end{figure}%
-
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
@@ -851,58 +892,6 @@ alignment.• Support community-engaged research with tangible
 benefits. \\
 \end{longtable}
 
-\begin{tcolorbox}[enhanced jigsaw, opacitybacktitle=0.6, left=2mm, coltitle=black, opacityback=0, colbacktitle=quarto-callout-note-color!10!white, titlerule=0mm, colback=white, leftrule=.75mm, toprule=.15mm, bottomtitle=1mm, toptitle=1mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Box: Salmon Data Integration System (SDIS) --- a worked example}, rightrule=.15mm, breakable, colframe=quarto-callout-note-color-frame, arc=.35mm, bottomrule=.15mm]
-
-SDIS (Salmon Data Integration System) is a worked example of how the
-seven best practices can be implemented together in a salmon monitoring
-context. It is not a prescribed software stack; it is a transferable
-pattern: make governance and access conditions explicit, package data
-with standardized machine-readable metadata, use controlled terminology
-and persistent identifiers, validate automatically, and publish
-versioned, citable releases.
-
-Core SDIS components (illustrative):
-
-\begin{itemize}
-\tightlist
-\item
-  \textbf{metasalmon (R)} (DFO Pacific Science, 2026b)
-  (\url{https://dfo-pacific-science.github.io/metasalmon/index.html})
-\item
-  \textbf{Salmon Data Package specification} (DFO Pacific Science,
-  2026c)
-  (\url{https://github.com/dfo-pacific-science/smn-data-pkg/blob/main/SPECIFICATION.md})
-\item
-  \textbf{\href{https://github.com/salmon-data-mobilization/salmon-domain-ontology/}{Salmon
-  Domain Ontology}} (canonical interoperability layer for shared salmon
-  concepts)
-\item
-  \textbf{DFO Salmon Ontology} (DFO Pacific Science, 2026a)
-  (\url{https://dfo-pacific-science.github.io/dfo-salmon-ontology/})
-  (organization-specific ontology and controlled vocabularies aligned to
-  the broader
-  \href{https://github.com/salmon-data-mobilization/salmon-domain-ontology/}{Salmon
-  Domain Ontology} layer)
-\item
-  \textbf{Salmon Data GPT} (DFO Pacific Science, 2026d)
-  (\url{https://github.com/dfo-pacific-science/smn-gpt})
-\end{itemize}
-
-Other programs can implement the same stewardship pattern using
-different tools. Where provenance is important, relationships among
-datasets, methods, and releases can be expressed using standard
-conceptual models (e.g., PROV-DM) (W3C, 2013).
-
-\end{tcolorbox}
-
-In SDIS, governance, metadata, packaging, validation, and semantics are
-treated as one operational workflow to support living datasets that
-remain interpretable and reusable across time, teams, and institutions.
-
-For teams that use lifecycle framing, these practices operate across the
-full data lifecycle, with metadata governance treated as a continuous
-cross-cutting function rather than a separate step.
-
 \subsection{Conclusion}\label{conclusion}
 
 Salmon biologists and data stewards across the globe have generated
@@ -918,7 +907,7 @@ often not accounted for in smaller-scale studies or perpetually
 underestimated in long-term ongoing data projects. This fragmentation
 hinders a deeper understanding of the drivers of change across salmon
 life stages and regions, and limits the effectiveness of management
-decisions, particularly concerning in the face of anthropic climate
+decisions, particularly concerning in the face of anthropogenic climate
 change and biodiversity loss.
 
 We argue that many persistent bottlenecks in salmon analysis and
@@ -963,9 +952,13 @@ organizational structures, (2) investing in metadata management
 infrastructure, (3) establishing data governance committees with
 cross-organization representation, and (4) developing performance
 indicators that measure data discoverability, interoperability, and
-reuse. These organizational changes ensure that data stewardship becomes
-embedded in organizational culture rather than remaining an ad hoc
-responsibility.
+reuse. The DataCite visibility audit shows that this future state is not
+purely aspirational: parts of the salmon data community are already
+using DOI-based publishing pathways, but organizational readiness
+determines whether that visibility becomes routine, governed, and
+reusable. These organizational changes ensure that data stewardship
+becomes embedded in organizational culture rather than remaining an ad
+hoc responsibility.
 
 The visionary future state is one where salmon researchers and
 stewards---across agencies, Indigenous Nations, academic laboratories,
@@ -1008,13 +1001,20 @@ this manuscript.
 \subsubsection{Data Availability}\label{data-availability}
 
 This manuscript is a synthesis and does not report a newly generated
-primary dataset. Datasets referenced as examples are available through
-the cited repositories, landing pages, and DOIs in the text and
-appendices.
+primary biological dataset. Datasets referenced as examples are
+available through the cited repositories, landing pages, and DOIs in the
+text and appendices. The visibility audit in Figure
+Figure~\ref{fig-datacite-salmon-visibility} uses public DataCite DOI
+metadata; the cached snapshot, filter audit, retained records, and
+derived summaries used to generate the figure are included in this
+repository.
 
 \subsubsection{Code Availability}\label{code-availability}
 
-No new software was developed specifically for this manuscript. Code
+The R script used to retrieve cached DataCite metadata, derive the
+visibility summaries, and render Figure
+Figure~\ref{fig-datacite-salmon-visibility} is included in this
+repository at \texttt{scripts/build-datacite-salmon-visibility.R}. Code
 resources discussed as examples are available at the cited public
 repositories and archival records.
 
@@ -1083,24 +1083,6 @@ sensitive species occurrence data}. GBIF Secretariat.
 CoreTrustSeal. (2022). \emph{CoreTrustSeal trustworthy digital
 repositories requirements 2023--2025 (extended guidance)}.
 \url{https://doi.org/10.5281/zenodo.7051096}
-
-\bibitem[\citeproctext]{ref-dfo_salmon_ontology}
-DFO Pacific Science. (2026a). \emph{DFO salmon ontology}.
-\url{https://dfo-pacific-science.github.io/dfo-salmon-ontology/}
-
-\bibitem[\citeproctext]{ref-metasalmon}
-DFO Pacific Science. (2026b). \emph{Metasalmon (r): Tools for salmon
-data packaging and validation}.
-\url{https://dfo-pacific-science.github.io/metasalmon/index.html}
-
-\bibitem[\citeproctext]{ref-smn_data_pkg_spec}
-DFO Pacific Science. (2026c). \emph{{Salmon Data Package}:
-specification}.
-\url{https://github.com/dfo-pacific-science/smn-data-pkg/blob/main/SPECIFICATION.md}
-
-\bibitem[\citeproctext]{ref-smn_gpt}
-DFO Pacific Science. (2026d). \emph{SMN GPT (salmon data GPT)}.
-\url{https://github.com/dfo-pacific-science/smn-gpt}
 
 \bibitem[\citeproctext]{ref-diack2024}
 Diack, G., Bird, T., Akenhead, S., Bayer, J., Brophy, D., Bull, C.,
@@ -1236,10 +1218,6 @@ Collaborative Natural Resource Efforts so Hard and What can We Do to
 Improve it? \emph{Environmental Management}, \emph{53}(5), 883--893.
 \url{https://doi.org/10.1007/s00267-014-0258-2}
 
-\bibitem[\citeproctext]{ref-w3c_prov_dm_2013}
-W3C. (2013). \emph{{PROV-DM}: The {PROV} data model}. W3C
-Recommendation. \url{https://www.w3.org/TR/prov-dm/}
-
 \bibitem[\citeproctext]{ref-ward_surveyjoin_2025}
 Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C.
 E., Wetzel, C. R., Barnett, L. A., Anderson, S. C., Thorson, J. T.,
@@ -1350,8 +1328,17 @@ sustainable long-term stewardship.
 \subparagraph{Practical Applications:}\label{practical-applications-1}
 
 2.1 \href{https://doi.org/10.14286/duc6mu}{Use the Ocean Biodiversity
-Information System or the Global Biodiversity Information Facility to
-standardize and host your data}
+Information System (OBIS) or the Global Biodiversity Information
+Facility to standardize and host your data}
+
+\begin{itemize}
+\tightlist
+\item
+  The North Pacific Anadromous Fish Commission standardized the
+  \href{https://obis.org/dataset/bdbfda38-c0fd-483c-85eb-4202baff1e52}{Trawl
+  Catch and Species Abundance from the 2020 Gulf of Alaska}and published
+  it to OBIS.
+\end{itemize}
 
 2.2 Use free data catalogue services such as the Knowledge Network for
 Biocomplexity (KNB) or Zenodo
@@ -1361,8 +1348,7 @@ Biocomplexity (KNB) or Zenodo
 \item
   The Pacific Salmon Foundation's
   \href{https://doi.org/10.5281/zenodo.14194638}{spawner surveys dataset
-  on Zenodo} (Carturan and Peacock 2025) received more views within
-  weeks than a
+  on Zenodo} received more views within weeks than a
   \href{https://data.salmonwatersheds.ca/result?datasetid=2}{analogous
   dataset in the Salmon Data Library} (Pacific Salmon Foundation 2025)
   did over several years, illustrating that leveraging established
@@ -1713,7 +1699,7 @@ Stewardship}\label{appendix-2-training-roadmap-for-salmon-biologists-transitioni
 
 This roadmap organizes training into three levels so biologists can
 build stewardship capacity in stages while applying skills directly to
-salmon data work.
+current salmon data related responsibilities.
 
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
@@ -1779,39 +1765,6 @@ and responsible data use.
     \href{https://www.atlassian.com/team-playbook/plays/daci}{DACI
     framework}
   \end{itemize}
-\item
-  \textbf{Foundational skills training}
-
-  \begin{itemize}
-  \tightlist
-  \item
-    \href{https://datacarpentry.org/lessons/}{Data Carpentry Lessons}
-  \item
-    \href{https://www.dataone.org/}{DataONE}
-  \end{itemize}
-\end{itemize}
-
-\textbf{Beginner SDIS starter tasks (salmon-domain):}
-
-\begin{itemize}
-\tightlist
-\item
-  Read the
-  \href{https://github.com/dfo-pacific-science/smn-data-pkg/blob/main/SPECIFICATION.md}{Salmon
-  Data Package specification}.
-\item
-  Treat the
-  \href{https://github.com/salmon-data-mobilization/salmon-domain-ontology/}{Salmon
-  Domain Ontology} as the canonical interoperability layer, then review
-  the
-  \href{https://dfo-pacific-science.github.io/dfo-salmon-ontology/}{DFO
-  Salmon Ontology} as an organization-specific ontology and controlled
-  vocabulary set aligned to that broader layer.
-\item
-  Explore
-  \href{https://dfo-pacific-science.github.io/metasalmon/index.html}{metasalmon
-  documentation} to understand package structure and metadata
-  expectations.
 \end{itemize}
 
 \subsubsection{Intermediate (3-9 months): Interoperable publication and
@@ -1869,23 +1822,6 @@ reusable data products.
   \end{itemize}
 \end{itemize}
 
-\textbf{Intermediate SDIS practicum tasks (salmon-domain):}
-
-\begin{itemize}
-\tightlist
-\item
-  Build one versioned dataset package using metasalmon + the Salmon Data
-  Package specification.
-\item
-  Map at least 10 core fields to the
-  \href{https://github.com/salmon-data-mobilization/salmon-domain-ontology/}{Salmon
-  Domain Ontology} first, then use the DFO Salmon Ontology where
-  organization-specific controlled vocabularies are needed.
-\item
-  Publish a release with persistent metadata and DOI-backed citation
-  text.
-\end{itemize}
-
 \subsubsection{Advanced (9+ months): Operational stewardship
 leadership}\label{advanced-9-months-operational-stewardship-leadership}
 
@@ -1922,70 +1858,33 @@ organizational capability.
   \end{itemize}
 \end{itemize}
 
-\textbf{Advanced SDIS capstone (salmon-domain):}
-
-\begin{itemize}
-\tightlist
-\item
-  Operate an end-to-end stewardship cycle (governance, packaging,
-  validation, publication, citation, and reuse monitoring) for a
-  recurring salmon data product.
-\item
-  Produce a quarterly stewardship report that summarizes metadata
-  quality, release cadence, and reuse indicators.
-\end{itemize}
-
-This progression is intended to be practical rather than prescriptive:
-teams can adjust pace and tooling while keeping the same capability
-milestones.
-
 \subsection{Appendix 3: Getting Started
 Checklist}\label{appendix-3-getting-started-checklist}
 
 Use this practical checklist to assess how well your project, program,
-or organization aligns to the seven Best Practices. Start at the Project
-level, then scale to Program and Organization. Check off items you've
-completed and note gaps to prioritize.
+or organization aligns to the seven Best Practices. Start with the
+Project section, then scale to Program and Organization. Within each
+section, check progress against each practice and note gaps to
+prioritize.
 
 Tip: For each item, capture a link to the living source (e.g.,
 repository, shared drive, policy page) and the responsible owner.
 
-\subsubsection{Practice 1 --- Make Data Governance
-Explicit}\label{practice-1-make-data-governance-explicit}
+\subsubsection{Project}\label{project}
 
-\paragraph{Project}\label{project}
+\paragraph{Practice 1 --- Make Data Governance
+Explicit}\label{practice-1-make-data-governance-explicit}
 
 \begin{verbatim}
 - [ ] Do you have a Data Management Plan (DMP) covering scope, sensitive data, retention, and sharing? (link)
 - [ ] Is there a RACI (Responsible, Accountable, Consulted, Informed) table for key tasks? (owner)
 - [ ] Are Indigenous knoweledge holders or community members involved in the project?
 - [ ] Are Indigenous Data Sovereignty (IDS) requirements identified and documented (who to consult, approvals needed)?
-- [ ] Is a data product charter written for each dataset or analysis product with purpose, audience, quality thresholds, release plan?
+- [ ] Is a data product charter written for each dataset or analysis product with purpose, audience, quality thresholds, publish plan?
 \end{verbatim}
 
-\paragraph{Program}\label{program}
-
-\begin{verbatim}
-- [ ] Are DMP and charter templates standardized across projects and stored centrally?
-- [ ] Are role definitions for Data Steward, Product Owner, and Maintainer explicit and assigned for priority datasets?
-- [ ] Is this 'community-engaged' research that provides tangible benefit to communities?
-- [ ] Are data sharing agreements/MOUs and ethical review pathways documented and reusable?
-\end{verbatim}
-
-\paragraph{Organization}\label{organization}
-
-\begin{verbatim}
-- [ ] Does a governance policy exist that sets minimum requirements for DMPs, RACI, retention, IDS, and release reviews?
-- [ ] Is there a standing review forum (e.g., monthly data governance check‑in) and a registry of governed data products?
-\end{verbatim}
-
-Evidence to collect: DMP link, data product charter(s), RACI, IDS
-guidance, sharing agreements registry.
-
-\subsubsection{Practice 2 --- Reuse Proven
+\paragraph{Practice 2 --- Reuse Proven
 Infrastructure}\label{practice-2-reuse-proven-infrastructure}
-
-\paragraph{Project}\label{project-1}
 
 \begin{verbatim}
 - [ ] Have you researched the existing data sharing infrastructure and data storage options specific to your data and context? Eg. Ocean Biodiversity Information System, Global Biodiversity Information Facility, Knowledge Network for Biocomplexity, Zenodo, Dataverse, etc.
@@ -1994,28 +1893,9 @@ Infrastructure}\label{practice-2-reuse-proven-infrastructure}
 - [ ] Do you use existing organization authentication/authorization and backup processes?
 \end{verbatim}
 
-\paragraph{Program}\label{program-1}
-
-\begin{verbatim}
-- [ ] Is there a preferred stack list (storage, metadata catalog, workflow runner, packaging, container base images)?
-- [ ] Do projects consistently deposit finalized data in approved repositories with clear intake criteria?
-\end{verbatim}
-
-\paragraph{Organization}\label{organization-1}
-
-\begin{verbatim}
-- [ ] Are enterprise services available and documented (data lake, object store, catalog/portal, archival repository)?
-- [ ] Is there a deprecation pathway for legacy systems and a migration plan for priority datasets?
-\end{verbatim}
-
-Evidence to collect: repository URLs, infrastructure inventory, intake
-criteria, backup/DR documentation.
-
-\subsubsection{Practice 3 --- Use Persistent Identifiers (PIDs) for
-People, Projects, Data, and
+\paragraph{Practice 3 --- Use Persistent Identifiers (PIDs) for People,
+Projects, Data, and
 Methods}\label{practice-3-use-persistent-identifiers-pids-for-people-projects-data-and-methods}
-
-\paragraph{Project}\label{project-2}
 
 \begin{verbatim}
 - [ ] Do all contributors have ORCID IDs recorded in metadata?
@@ -2024,27 +1904,8 @@ Methods}\label{practice-3-use-persistent-identifiers-pids-for-people-projects-da
 - [ ] Are methods/protocols published and citable (e.g., protocol DOI) and linked from dataset metadata?
 \end{verbatim}
 
-\paragraph{Program}\label{program-2}
-
-\begin{verbatim}
-- [ ] Is there guidance on when to mint PIDs, by whom, and where they resolve?
-- [ ] Are projects linked to organizational identifiers (e.g., ROR for institutions) in metadata?
-\end{verbatim}
-
-\paragraph{Organization}\label{organization-2}
-
-\begin{verbatim}
-- [ ] Is there a PID policy and a provider/registrar configured (e.g., DataCite) with a documented workflow?
-- [ ] Are PID linkages automated in the catalog (people ↔ projects ↔ datasets ↔ publications)?
-\end{verbatim}
-
-Evidence to collect: ORCID list, PID policy, DOI records, resolver links
-in the catalog.
-
-\subsubsection{Practice 4 --- Shared Data Models, Vocabularies, and
+\paragraph{Practice 4 --- Shared Data Models, Vocabularies, and
 Metadata}\label{practice-4-shared-data-models-vocabularies-and-metadata}
-
-\paragraph{Project}\label{project-3}
 
 \begin{verbatim}
 - [ ] Which metadata profile is used (e.g., ISO 19115, EML)? Is the minimum profile complete and machine‑readable?
@@ -2053,87 +1914,30 @@ Metadata}\label{practice-4-shared-data-models-vocabularies-and-metadata}
 - [ ] Is a data dictionary included with definitions, units, allowed values, and provenance for each variable?
 \end{verbatim}
 
-\paragraph{Program}\label{program-3}
-
-\begin{verbatim}
-- [ ] Do projects use a shared schema and code lists across datasets to enable easy joins?
-- [ ] Are validation checks in CI (schema validation, vocab checks) standardized across repositories?
-\end{verbatim}
-
-\paragraph{Organization}\label{organization-3}
-
-\begin{verbatim}
-- [ ] Is there an endorsed salmon domain profile and shared code lists with owners and change control?
-- [ ] Are mappings to external standards maintained (e.g., taxonomic, geospatial, hydrological registries)?
-\end{verbatim}
-
-Evidence to collect: metadata profiles, data dictionary, code lists,
-schema validators, mapping documentation.
-
-\subsubsection{Practice 5 --- Store and Analyze Data for Easy Access,
-Use, and
+\paragraph{Practice 5 --- Store and Analyze Data for Easy Access, Use,
+and
 Trust}\label{practice-5-store-and-analyze-data-for-easy-access-use-and-trust}
-
-\paragraph{Project}\label{project-4}
 
 \begin{verbatim}
 - [ ] Is raw data immutable and separated from processed/analysis outputs?
 - [ ] Is there a fully reproducible workflow (scripts/notebooks + environment + parameters) that runs end‑to‑end?
-- [ ] Is the computational environment captured (lockfile/conda env, container image) and versioned?
+- [ ] Is the computational environment captured (renv, container image) and versioned?
 - [ ] Are QA/QC checks automated with logs and thresholds documented?
 - [ ] Are access controls and sensitive data handling documented and implemented?
 \end{verbatim}
 
-\paragraph{Program}\label{program-4}
-
-\begin{verbatim}
-- [ ] Do projects follow a common repo layout and release process (tags, changelog, signed artifacts)?
-- [ ] Are standard storage classes, lifecycle policies, and archival rules applied?
-\end{verbatim}
-
-\paragraph{Organization}\label{organization-4}
-
-\begin{verbatim}
-- [ ] Are security, backup/retention, and audit requirements defined and routinely verified?
-- [ ] Is there a trusted long‑term archive with fixity checking and preservation metadata?
-\end{verbatim}
-
-Evidence to collect: workflow definition, environment files, container
-references, QA/QC reports, storage/backup settings.
-
-\subsubsection{Practice 6 --- Incentivize and Track Sharing and
+\paragraph{Practice 6 --- Incentivize and Track Sharing and
 Reuse}\label{practice-6-incentivize-and-track-sharing-and-reuse}
-
-\paragraph{Project}\label{project-5}
 
 \begin{verbatim}
 - [ ] Is a clear citation and license statement included in metadata and README?
-- [ ] Are reuse metrics collected (downloads, citations, API hits) and reviewed?
+- [ ] Can you track downloads or citations wherever you are publishing your data to?
 - [ ] Do release notes document what changed and implications for users?
 \end{verbatim}
 
-\paragraph{Program}\label{program-5}
-
-\begin{verbatim}
-- [ ] Are common metrics dashboards available for priority datasets and updated automatically?
-- [ ] Are data citations tracked in assessments, reports, and staff evaluations?
-\end{verbatim}
-
-\paragraph{Organization}\label{organization-5}
-
-\begin{verbatim}
-- [ ] Do policies require citation guidance and permissive, appropriate licensing where possible?
-- [ ] Are automated reports of reuse (e.g., via DOI provider APIs) delivered to product owners and leadership?
-\end{verbatim}
-
-Evidence to collect: LICENSE, CITATION, reuse dashboard link, policy
-excerpts, sample citations in reports.
-
-\subsubsection{Practice 7 --- Build Community Through Co‑Development and
+\paragraph{Practice 7 --- Build Community Through Co‑Development and
 Mutual
 Benefit}\label{practice-7-build-community-through-codevelopment-and-mutual-benefit}
-
-\paragraph{Project}\label{project-6}
 
 \begin{verbatim}
 - [ ] Are stakeholders identified, including First Nations/Tribes/Indigenous partners, and engagement needs documented?
@@ -2141,106 +1945,150 @@ Benefit}\label{practice-7-build-community-through-codevelopment-and-mutual-benef
 - [ ] Is there an open feedback channel (issues form, contact) and a published roadmap?
 \end{verbatim}
 
-\paragraph{Program}\label{program-6}
+\subsubsection{Program}\label{program}
+
+\paragraph{Practice 1 --- Make Data Governance
+Explicit}\label{practice-1-make-data-governance-explicit-1}
+
+\begin{verbatim}
+- [ ] Are DMP and charter templates standardized across projects and stored centrally?
+- [ ] Are role definitions for Data Steward, Product Owner, and Maintainer explicit and assigned for priority datasets?
+- [ ] Are data sharing agreements/MOUs and ethical review pathways documented and reusable?
+\end{verbatim}
+
+\paragraph{Practice 2 --- Reuse Proven
+Infrastructure}\label{practice-2-reuse-proven-infrastructure-1}
+
+\begin{verbatim}
+- [ ] Is there a preferred technology stack list (code and data storage, metadata catalog, workflow runner, packaging, data standards)?
+- [ ] Do projects consistently deposit finalized data in approved repositories with clear intake criteria?
+\end{verbatim}
+
+\paragraph{Practice 3 --- Use Persistent Identifiers (PIDs) for People,
+Projects, Data, and
+Methods}\label{practice-3-use-persistent-identifiers-pids-for-people-projects-data-and-methods-1}
+
+\begin{verbatim}
+- [ ] Is there guidance on when to mint PIDs, by whom, and where they resolve?
+- [ ] Are projects linked to organizational identifiers (e.g., ROR for institutions) in metadata?
+\end{verbatim}
+
+\paragraph{Practice 4 --- Shared Data Models, Vocabularies, and
+Metadata}\label{practice-4-shared-data-models-vocabularies-and-metadata-1}
+
+\begin{verbatim}
+- [ ] Do projects use a shared schema and code lists across datasets to enable easy joins?
+- [ ] Are controlled vocabularies established, reused from existing standards where possible, or mapped to broader standards?
+- [ ] Are validation checks in CI (schema validation, vocab checks) standardized across repositories?
+\end{verbatim}
+
+\paragraph{Practice 5 --- Store and Analyze Data for Easy Access, Use,
+and
+Trust}\label{practice-5-store-and-analyze-data-for-easy-access-use-and-trust-1}
+
+\begin{verbatim}
+- [ ] Do projects follow a common repo layout and release process (tags, changelog, signed artifacts)?
+- [ ] Are standard storage classes, lifecycle policies, and archival rules applied?
+\end{verbatim}
+
+\paragraph{Practice 6 --- Incentivize and Track Sharing and
+Reuse}\label{practice-6-incentivize-and-track-sharing-and-reuse-1}
+
+\begin{verbatim}
+- [ ] Are common metrics dashboards available for your published datasets and updated automatically?
+- [ ] Are data citations tracked in assessments, reports, and staff evaluations?
+\end{verbatim}
+
+\paragraph{Practice 7 --- Build Community Through Co‑Development and
+Mutual
+Benefit}\label{practice-7-build-community-through-codevelopment-and-mutual-benefit-1}
 
 \begin{verbatim}
 - [ ] Do cross‑project working groups exist for models, vocabularies, and tooling with regular cadence and notes?
 - [ ] Are community contributions recognized (authorship, acknowledgements, meeting time, funding)?
 \end{verbatim}
 
-\paragraph{Organization}\label{organization-6}
+\subsubsection{Organization}\label{organization}
+
+\paragraph{Practice 1 --- Make Data Governance
+Explicit}\label{practice-1-make-data-governance-explicit-2}
+
+\begin{verbatim}
+- [ ] Does a governance policy exist that sets minimum requirements for DMPs, RACI, retention, IDS, and release reviews?
+- [ ] Is there a standing review forum (e.g., monthly data governance check‑in) and a registry of governed data products?
+\end{verbatim}
+
+\paragraph{Practice 2 --- Reuse Proven
+Infrastructure}\label{practice-2-reuse-proven-infrastructure-2}
+
+\begin{verbatim}
+- [ ] Are enterprise services available and documented (data lake, object store, catalog/portal, archival repository)?
+- [ ] Is there a deprecation strategy for legacy systems and a migration plan for priority datasets?
+\end{verbatim}
+
+\paragraph{Practice 3 --- Use Persistent Identifiers (PIDs) for People,
+Projects, Data, and
+Methods}\label{practice-3-use-persistent-identifiers-pids-for-people-projects-data-and-methods-2}
+
+\begin{verbatim}
+- [ ] Is there a PID policy and a provider/registrar configured (e.g., DataCite) with a documented workflow?
+- [ ] Are PID linkages automated in the catalog (people ↔ projects ↔ datasets ↔ publications)?
+\end{verbatim}
+
+\paragraph{Practice 4 --- Shared Data Models, Vocabularies, and
+Metadata}\label{practice-4-shared-data-models-vocabularies-and-metadata-2}
+
+\begin{verbatim}
+- [ ] Is there an endorsed organization wide controlled vocabulary or ontology?
+- [ ] Are mappings to external standards maintained (e.g., taxonomic, geospatial, hydrological registries)?
+\end{verbatim}
+
+\paragraph{Practice 5 --- Store and Analyze Data for Easy Access, Use,
+and
+Trust}\label{practice-5-store-and-analyze-data-for-easy-access-use-and-trust-2}
+
+\begin{verbatim}
+- [ ] Are security, backup/retention, and audit requirements defined and routinely verified?
+- [ ] Is there a trusted long‑term archive with fixity checking and preservation metadata?
+\end{verbatim}
+
+\paragraph{Practice 6 --- Incentivize and Track Sharing and
+Reuse}\label{practice-6-incentivize-and-track-sharing-and-reuse-2}
+
+\begin{verbatim}
+- [ ] Do policies require citation guidance and permissive, appropriate licensing where possible?
+- [ ] Are automated reports of reuse (e.g., via DOI provider APIs) delivered to product owners and leadership?
+\end{verbatim}
+
+\paragraph{Practice 7 --- Build Community Through Co‑Development and
+Mutual
+Benefit}\label{practice-7-build-community-through-codevelopment-and-mutual-benefit-2}
 
 \begin{verbatim}
 - [ ] Is there an endorsed governance body or community of practice with decision records?
 - [ ] Are procurement/funding mechanisms available to support shared components and Indigenous partnerships?
 \end{verbatim}
 
-Evidence to collect: stakeholder map, engagement records, roadmap,
-working group notes, decision log.
+\subsubsection{Evidence to Collect by
+Practice}\label{evidence-to-collect-by-practice}
 
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+Practice 2: repository URLs, infrastructure inventory, intake criteria,
+backup/DR documentation.
 
-\subsubsection{Quick Start: 30/60/90‑Day
-Plan}\label{quick-start-306090day-plan}
+Practice 3: ORCID list, PID policy, DOI records, resolver links in the
+catalog.
 
-\begin{itemize}
-\tightlist
-\item
-  First 30 days
+Practice 4: metadata profiles, data dictionary, code lists, schema
+validators, mapping documentation.
 
-  \begin{itemize}
-  \tightlist
-  \item[$\square$]
-    Create/standardize DMP + RACI; draft data product charters for top
-    1--2 datasets.
-  \item[$\square$]
-    Move code to version control; document repo structure; capture
-    environment file.
-  \item[$\square$]
-    Choose metadata profile and draft a minimal data dictionary; list
-    code lists in use.
-  \end{itemize}
-\item
-  By 60 days
+Practice 5: workflow definition, environment files, container
+references, QA/QC reports, storage/backup settings.
 
-  \begin{itemize}
-  \tightlist
-  \item[$\square$]
-    Mint/plan PIDs (project page/protocols), add ORCIDs to metadata,
-    prepare DOI for first dataset.
-  \item[$\square$]
-    Add schema + vocab validation to CI; separate raw/processed;
-    automate QA/QC checks.
-  \item[$\square$]
-    Stand up a reuse dashboard or basic metrics capture; add
-    citation/license to README and metadata.
-  \end{itemize}
-\item
-  By 90 days
+Practice 6: LICENSE, CITATION, reuse dashboard link, policy excerpts,
+sample citations in reports.
 
-  \begin{itemize}
-  \tightlist
-  \item[$\square$]
-    Publish first governed release to approved repository with DOI and
-    complete metadata.
-  \item[$\square$]
-    Formalize cross‑project working group and change control for
-    vocabularies.
-  \item[$\square$]
-    Document archival/retention path and verify backups; schedule
-    governance reviews.
-  \end{itemize}
-\end{itemize}
-
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
-
-\subsubsection{Minimal Artifacts Checklist (Project
-Level)}\label{minimal-artifacts-checklist-project-level}
-
-\begin{itemize}
-\tightlist
-\item[$\square$]
-  DMP (with IDS considerations) and RACI
-\item[$\square$]
-  Data product charter(s) for priority dataset(s)
-\item[$\square$]
-  Versioned repository with releases and changelog
-\item[$\square$]
-  Metadata profile file + data dictionary + code lists
-\item[$\square$]
-  Reproducible workflow + environment file or container
-\item[$\square$]
-  QA/QC checks and results log
-\item[$\square$]
-  Citation and license statements
-\item[$\square$]
-  Plan for PIDs (ORCID list, dataset/protocol DOIs)
-\item[$\square$]
-  Evidence of stakeholder engagement and roadmap
-\end{itemize}
-
-Maintain this list as a living issue in your repository and review
-quarterly.
+Practice 7: stakeholder map, engagement records, roadmap, working group
+notes, decision log.
 
 
 
