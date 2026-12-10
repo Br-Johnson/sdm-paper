@@ -18,7 +18,8 @@ manuscript:
     - examples/Cal_DMP.pdf
 
 format:
-  docx: default
+  docx:
+    reference-doc: templates/fisheries-reference.docx
   html: default
   pdf: default
 
