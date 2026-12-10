@@ -2,17 +2,17 @@
 
 This roadmap organizes training into three levels so biologists can build stewardship capacity in stages while applying skills directly to current salmon-data-related responsibilities.
 
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Level                  [get rid of this timeline]{.comment-start id="106" author="Johnson, Brett" date="2026-06-18T09:10:00Z"}Suggested timeline[]{.comment-end id="106"}   Primary goal
-  ---------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------
-  Beginner               0--3 months                                                                                                                                          Build core stewardship literacy and governance habits
+  ------------------------------------------------------------------------
+  Level          Primary goal
+  -------------- ---------------------------------------------------------
+  Beginner       Build core stewardship literacy and governance habits
 
-  Intermediate           3--9 months                                                                                                                                          Publish interoperable, citable salmon data products
+  Intermediate   Publish interoperable, citable salmon data products
 
-  Advanced               9+ months                                                                                                                                            Lead operational stewardship programs across teams
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Advanced       Lead operational stewardship programs across teams
+  ------------------------------------------------------------------------
 
-### Beginner (0--3 Months): Core Stewardship Literacy
+### Beginner: Core Stewardship Literacy
 
 **Focus:** establish a shared language for governance, metadata, and responsible data use.
 
@@ -25,7 +25,7 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [DMPTool templates](https://dmptool.org/public_templates?page=ALL)
   - [DACI (driver, approver, contributors, informed) decision framework](https://www.atlassian.com/team-playbook/plays/daci)
 
-### Intermediate (3--9 Months): Interoperable Publication and Integration
+### Intermediate: Interoperable Publication and Integration
 
 **Focus:** move from internal data handling to publishable, reusable data products.
 
@@ -43,7 +43,7 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [NPAFC CKAN API example](https://data.npafc.org/api/3/action/package_search?q=salmon)
   - [Zenodo and GitHub citation guidance](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
 
-### Advanced (9+ Months): Operational Stewardship Leadership
+### Advanced: Operational Stewardship Leadership
 
 **Focus:** institutionalize stewardship as an ongoing organizational capability.
 

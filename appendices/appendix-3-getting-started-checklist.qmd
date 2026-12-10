@@ -1,10 +1,12 @@
 ## Appendix 3: Getting Started Checklist
 
-[Spell out in the appendix that the context and perspective matters for what to focus on]{.comment-start id="111" author="Johnson, Brett" date="2026-06-18T09:16:00Z"}[Define project, program, organization too]{.comment-start id="112" author="Johnson, Brett" date="2026-06-18T09:20:00Z"}[Remove the grey shading]{.comment-start id="113" author="Johnson, Brett" date="2026-06-18T09:22:00Z"}[Cross reference the checklist to make sure all ideas are captured in the previous appendices or main text]{.comment-start id="114" author="Johnson, Brett" date="2026-06-18T09:24:00Z"}Use these practical checklists to assess how well your project, program, or organization aligns with the seven best practices. Start with the Project section, then scale to Program and Organization. Within each section, check progress against each practice and note gaps to prioritize.
+Use these practical checklists to assess how well your project, program, or organization aligns with the seven best practices. Start with the Project section, then scale to Program and Organization. Within each section, check progress against each practice and note gaps to prioritize.
+
+A *project* is a single, time-bound study or monitoring effort that produces its own datasets (e.g., a smolt-trapping study). A *program* is a set of related, ongoing projects under shared management (e.g., a regional escapement monitoring program). An *organization* is the agency, Nation, or institution that funds and governs programs and sets data policy. Which items matter most depends on your context and role: a field biologist who starts a new project, a program lead who coordinates several projects, and a manager who sets organizational policy will focus on different items, and some items will not apply in every setting. Use the checklist to choose the next useful step, not as a score to complete.
 
 Tip: For each item, capture a link to the living source (e.g., repository, shared drive, policy page) and the responsible owner.
 
-### Project[[[[]{.comment-end id="114"}]{.comment-end id="113"}]{.comment-end id="112"}]{.comment-end id="111"} Level
+### Project Level
 
 #### Practice 1: Make Data Governance Explicit to Support Trust and Reuse
 
