@@ -7,6 +7,10 @@ project:
 
 toc: false
 
+filters:
+  - filters/review-marks.lua
+  - filters/docx-title-page.lua
+
 manuscript:
   article: index.qmd
   manuscript-url: https://br-johnson.github.io/sdm-paper/

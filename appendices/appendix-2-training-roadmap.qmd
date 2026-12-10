@@ -2,52 +2,56 @@
 
 This roadmap organizes training into three levels so biologists can build stewardship capacity in stages while applying skills directly to current salmon data related responsibilities.
 
-| Level | Suggested timeline | Primary goal |
-|------------------------|------------------------|------------------------|
-| Beginner | 0-3 months | Build core stewardship literacy and governance habits |
-| Intermediate | 3-9 months | Publish interoperable, citable salmon data products |
-| Advanced | 9+ months | Lead operational stewardship programs across teams |
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Level                  [get rid of this timeline]{.comment-start id="106" author="Johnson, Brett" date="2026-06-18T09:10:00Z"}Suggested timeline[]{.comment-end id="106"}   Primary goal
+  ---------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------
+  Beginner               0-3 months                                                                                                                                           Build core stewardship literacy and governance habits
+
+  Intermediate           3-9 months                                                                                                                                           Publish interoperable, citable salmon data products
+
+  Advanced               9+ months                                                                                                                                            Lead operational stewardship programs across teams
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Beginner (0-3 months): Core stewardship literacy
 
 **Focus:** establish a shared language for governance, metadata, and responsible data use.
 
--   **Principles and core readings**
-    -   [FAIR Data Principles](https://www.go-fair.org/fair-principles/)
-    -   [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
-    -   Wilkinson et al. 2016, [FAIR Guiding Principles](https://doi.org/10.1038/sdata.2016.18)
-    -   Carroll et al. 2019, [Indigenous Data Governance](https://doi.org/10.5334/dsj-2019-031)
--   **Governance and planning tools**
-    -   [DMPTool templates](https://dmptool.org/public_templates?page=ALL)
-    -   [DACI framework](https://www.atlassian.com/team-playbook/plays/daci)
+- **Principles and core readings**
+  - [FAIR Data Principles](https://www.go-fair.org/fair-principles/)
+  - [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
+  - Wilkinson et al. 2016, [FAIR Guiding Principles](https://doi.org/10.1038/sdata.2016.18)
+  - Carroll et al. 2019, [Indigenous Data Governance](https://doi.org/10.5334/dsj-2019-031)
+- **Governance and planning tools**
+  - [DMPTool templates](https://dmptool.org/public_templates?page=ALL)
+  - [DACI framework](https://www.atlassian.com/team-playbook/plays/daci)
 
 ### Intermediate (3-9 months): Interoperable publication and integration
 
 **Focus:** move from internal data handling to publishable, reusable data products.
 
--   **Metadata and semantic standards**
-    -   [ISO geospatial metadata overview (FGDC)](https://www.fgdc.gov/metadata/iso-standards)
-    -   [Ecological Metadata Language (EML)](https://eml.ecoinformatics.org/)
-    -   [Darwin Core](https://dwc.tdwg.org/)
--   **Persistent identifiers and credit**
-    -   [DataCite](https://datacite.org)
-    -   [DataCite REST API intro](https://support.datacite.org/docs/api)
-    -   [ORCID](https://orcid.org/)
-    -   [ROR](https://ror.org/)
--   **Repository and API practice**
-    -   [NPAFC data catalogue](https://data.npafc.org)
-    -   [PTAGIS API](https://api.ptagis.org/index.html)
-    -   [NPAFC CKAN API example](https://data.npafc.org/api/3/action/package_search?q=salmon)
-    -   [Zenodo + GitHub citation guidance](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
+- **Metadata and semantic standards**
+  - [ISO geospatial metadata overview (FGDC)](https://www.fgdc.gov/metadata/iso-standards)
+  - [Ecological Metadata Language (EML)](https://eml.ecoinformatics.org/)
+  - [Darwin Core](https://dwc.tdwg.org/)
+- **Persistent identifiers and credit**
+  - [DataCite](https://datacite.org)
+  - [DataCite REST API intro](https://support.datacite.org/docs/api)
+  - [ORCID](https://orcid.org/)
+  - [ROR](https://ror.org/)
+- **Repository and API practice**
+  - [NPAFC data catalogue](https://data.npafc.org)
+  - [PTAGIS API](https://api.ptagis.org/index.html)
+  - [NPAFC CKAN API example](https://data.npafc.org/api/3/action/package_search?q=salmon)
+  - [Zenodo + GitHub citation guidance](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
 
 ### Advanced (9+ months): Operational stewardship leadership
 
 **Focus:** institutionalize stewardship as an ongoing organizational capability.
 
--   **Monitoring, incentives, and reporting**
-    -   [COUNTER metrics](https://www.countermetrics.org/)
-    -   [DataCite API](https://support.datacite.org/docs/api)
--   **Community co-development and governance coordination**
-    -   [RDA Salmon Research and Monitoring Interest Group](https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/)
-    -   [PNAMP/AFS “Fishing for Clarity” workshop example](https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/)
-    -   User-centred design reference ([Interaction Design Foundation](https://www.interaction-design.org/literature/topics/user-centered-design))
+- **Monitoring, incentives, and reporting**
+  - [COUNTER metrics](https://www.countermetrics.org/)
+  - [DataCite API](https://support.datacite.org/docs/api)
+- **Community co-development and governance coordination**
+  - [RDA Salmon Research and Monitoring Interest Group](https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/)
+  - [PNAMP/AFS "Fishing for Clarity" workshop example](https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/)
+  - User-centred design reference ([Interaction Design Foundation](https://www.interaction-design.org/literature/topics/user-centered-design))
