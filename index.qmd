@@ -228,7 +228,7 @@ We thank collaborators and practitioners from Fisheries and Oceans Canada, the P
 
 ### Data Availability
 
-This manuscript is a synthesis and does not report a newly generated primary [biological ]{.insertion author="From 18 June draft" date="2026-12-10T14:00:00Z"}dataset. Datasets referenced as examples are available through the cited repositories, landing pages, and DOIs in the text and appendices. [The visibility audit in @fig-datacite-salmon-visibility uses public DataCite DOI metadata; the cached snapshot, filter audit, retained records, and derived summaries used to generate the figure are included in this repository.]{.insertion author="From 18 June draft" date="2026-12-10T14:00:00Z"}
+This manuscript is a synthesis and does not report a newly generated primary [biological]{.insertion author="From 18 June draft" date="2026-12-10T14:00:00Z"} dataset. Datasets referenced as examples are available through the cited repositories, landing pages, and DOIs in the text and appendices. [The visibility audit in @fig-datacite-salmon-visibility uses public DataCite DOI metadata; the cached snapshot, filter audit, retained records, and derived summaries used to generate the figure are included in this repository.]{.insertion author="From 18 June draft" date="2026-12-10T14:00:00Z"}
 
 ### Code Availability
 
