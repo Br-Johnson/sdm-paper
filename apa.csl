@@ -36,6 +36,7 @@
       <term name="ad"> C.E.</term>
       <term name="bc"> B.C.E.</term>
       <term form="short" name="circa">ca.</term>
+      <term name="dataset">data set</term>
       <term name="guest">
         <single>guest expert</single>
         <multiple>guest experts</multiple>
