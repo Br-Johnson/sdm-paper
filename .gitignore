@@ -33,3 +33,6 @@ docs/todo-list.md
 .cursor/
 
 tmp/
+
+# Private correspondence about the paper (not for the public repo)
+correspondence/
