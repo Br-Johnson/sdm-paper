@@ -1,0 +1,40 @@
+# Lineage of the Pacific sockeye stock–recruitment data set
+
+This folder traces the multistock sockeye spawner–recruit data set from the SFU compilations of 1998–2002 to the DFO GitHub repository of 2026. For each version it records who made it, when, what changed, where it is held, what it came from and how it was looked after. Each fact has a source, a page or section locator and an evidence level in the tables and cards.
+
+## Main lineage
+
+1. **1998–2008.** Peterman's group at SFU builds a spawner–recruit database for sockeye, pink and chum (29 sockeye stocks in 1998). Dorner and Ruggerone update it for MALBEC, and Dorner et al. 2008 analyse 120 stocks of the three species.
+2. **2010–2012.** For the Cohen Commission, Peterman and Dorner add the last decade of agency data: 64 sockeye stocks in TR10 (2011), then Peterman and Dorner 2012. I found no data deposit for either.
+3. **2015.** DFO (Ogden et al.) puts a quality-rated BC database on the Open Data portal and says it replaces the Canadian part of the earlier sets. Malick puts the pink and chum branch on Zenodo under CC0.
+4. **2017–2021.** Brenner (ADF&G), Ruggerone, Connors and NCEAS staff for SASAP deposit merged brood tables on KNB: 48 to 51 stocks, 23 metadata versions and 7 DOIs; CR5RR9 is current. Most sources are agency staff, many of them through Brenner, Ruggerone, Connors and Irvine. None of the five sockeye metadata versions I read names Peterman and Dorner, TR10 or Ogden et al. One DOI in the chain, F1K64G94, resolves to the metadata of another data set.
+5. **2020.** Malick cites F18S4N6X. Connors et al. cite F1891459 and say their data set is updated from Peterman and Dorner 2012.
+6. **2023–2026.** DFO's GitHub repository reuses the KNB source list and adds newer Alaska tables. It has no licence and no release, and I found no DOI.
+
+## Files
+
+- `timeline.csv`: 35 dated rows, T01–T29 for versions and uses and C01–C06 for citing papers. `timeline.md` shows them as a Mermaid timeline.
+- `edges.csv`: 36 typed edges between versions, sources and agents. `graph.md` shows them as a Mermaid graph.
+- `okf/`: 15 cards in OKF 0.2, one for each main version or use. The KNB revisions of 2018 and early 2019 are in the `knb-2017` card, and the Zenodo releases are in the cards that cite them.
+- `private/` is git-ignored and holds the source copies.
+
+Evidence levels are `full-text` (read in the source), `excerpt` (read in a saved part of the source), `metadata` (a repository or registry record), `secondary` (reported by a later source), `abstract-only`, `inferred`, `unverified` and `not-read`. The commons `okf-check.py` gives 15 concepts, 0 errors and 0 warnings on 2026-12-10; it ran in a local Python 3 virtual environment because `uv` fails in the sandbox. The Mermaid diagrams were checked by eye but not rendered.
+
+## Vocabulary
+
+The Salmon Knowledge Commons has three relationship types (`supersedes`, `contradicts`, `depends_on`) and none for lineage, so the edges use W3C PROV terms. In the cards, `prov:wasRevisionOf` becomes `supersedes`, and `prov:wasDerivedFrom` and `prov:hadPrimarySource` become `depends_on`; each note names the PROV term. Ogden et al. replacing the Canadian part of Peterman and Dorner 2012 has no PROV term and uses `supersedes`. The `prov:wasAttributedTo` edges are in `edges.csv` only, because agents have no cards.
+
+## Gaps
+
+| Source or question | What I read | What Brett can do |
+|---|---|---|
+| Peterman and Dorner 2012 supplement, which names the data providers | Nothing | Save the supplement to `~/Downloads` |
+| Ruggerone and Connors 2015 | Abstract only, so its link to Peterman and Dorner 2012 is unverified | Save the PDF to `~/Downloads` |
+| Peterman et al. 1998, Pyper et al. 2001 and 2002, Mueter et al. 2002 and its erratum, Dorner et al. 2008 | Abstracts only | Save the PDFs to `~/Downloads` |
+| Mantua et al. 2007, the MALBEC report (NPAFC Doc. 1060) | Nothing; the MALBEC update is known only from Ogden et al. 2015 (p. 1) | Save it to `~/Downloads` or give a URL |
+| Marmorek et al. 2011 (Cohen TR6, ESSA), which received the TR10 series | A short excerpt; the archive copy failed TLS verification here | Save the PDF to `~/Downloads` |
+| Connors et al. 2020 correction, CJFAS 77(12):1977–1978 | Crossref record only | Save it to `~/Downloads` |
+| Ogden et al. Open Data record | Nothing; the report links only the DFO listing | Give the dataset URL, for its identifier and licence |
+| Zenodo 10.5281/zenodo.3813107 | DataCite record only | Say whether to compare its data with F1891459 |
+| KNB links to Ogden et al. 2015 and from the DFO GitHub repository | Inferred from the source lists; data files not compared | Say whether to compare the files |
+| Candidate reuses C02–C06 | Titles only | Say which to check |

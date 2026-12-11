@@ -1,0 +1,37 @@
+id,subject,prov_term,object,commons_type,note,source,locator,evidence
+E01,sfu-database,prov:wasAttributedTo,agent:sfu-peterman-group,,The database was built by Peterman's group at Simon Fraser University,Ogden et al. 2015,p. 1,secondary
+E02,sfu-database,prov:hadPrimarySource,agency-brood-tables,depends_on,Series came from management agencies; the 1998-2002 papers were read only as abstracts,Peterman et al. 1998; Pyper et al. 2001,abstracts,unverified
+E03,dorner-2008,prov:wasRevisionOf,sfu-database,supersedes,SFU database updated for three species and new series added by Dorner and Ruggerone for MALBEC,Ogden et al. 2015,p. 1,secondary
+E04,dorner-2008,prov:wasAttributedTo,agent:dorner-ruggerone,,Dorner and Ruggerone made the MALBEC update,Ogden et al. 2015,p. 1,secondary
+E05,cohen-tr10,prov:wasDerivedFrom,dorner-2008,depends_on,The statement of work asks for the last decade of data to be added to the Fraser and non-Fraser parts of the Dorner et al. 2008 set,Peterman and Dorner 2011 (TR10),p. 77,full-text
+E06,cohen-tr10,prov:hadPrimarySource,agency-brood-tables,depends_on,"Data by stock number from WDFW, PSC, DFO and ADF&G biologists",Peterman and Dorner 2011 (TR10),"p. 17, Table 1 note 2",full-text
+E07,cohen-tr10,prov:wasAttributedTo,agent:cohen-commission,,Commissioned as Technical Report 10 (contract 10),Peterman and Dorner 2011 (TR10),title page; p. 76,full-text
+E08,agency-brood-tables,prov:wasAttributedTo,agent:psc,,Fraser stocks 2-20 came from the Pacific Salmon Commission,Peterman and Dorner 2011 (TR10),"p. 17, Table 1 note 2",full-text
+E09,agency-brood-tables,prov:wasAttributedTo,agent:dfo,,Other BC stocks came from Fisheries and Oceans Canada,Peterman and Dorner 2011 (TR10),"p. 17, Table 1 note 2",full-text
+E10,agency-brood-tables,prov:wasAttributedTo,agent:adfg,,Alaska stocks came from the Alaska Department of Fish and Game,Peterman and Dorner 2011 (TR10),"p. 17, Table 1 note 2",full-text
+E11,agency-brood-tables,prov:wasAttributedTo,agent:wdfw,,Stock 1 came from the Washington Department of Fish and Wildlife,Peterman and Dorner 2011 (TR10),"p. 17, Table 1 note 2",full-text
+E12,peterman-dorner-2012,prov:wasDerivedFrom,cohen-tr10,depends_on,"Same 64 stocks from brood year 1950, same authors, supported by the Cohen Commission",Peterman and Dorner 2012; Peterman and Dorner 2011,Methods and Acknowledgements; TR10 p. 14,excerpt
+E13,ogden-2015,,peterman-dorner-2012,supersedes,The authors say their BC data replace the Canadian component of earlier databases such as PD2012; PROV has no term for a replacement that was not derived from the older set,Ogden et al. 2015,p. 22,full-text
+E14,ogden-2015,prov:hadPrimarySource,agency-brood-tables,depends_on,Data from regional experts; recruitment calculated with the data providers' guidance,Ogden et al. 2015,p. 2,full-text
+E15,ogden-2015,prov:wasAttributedTo,agent:dfo,,Authors at the DFO Pacific Biological Station,Ogden et al. 2015,title page,full-text
+E16,ruggerone-connors-2015,prov:wasDerivedFrom,peterman-dorner-2012,depends_on,UNVERIFIED: plausible from region and period; the full text was not read,Ruggerone and Connors 2015,abstract,unverified
+E17,pink-chum-database,prov:wasDerivedFrom,dorner-2008,depends_on,The pink and chum series are updated versions of the Dorner et al. 2008 sets,Malick and Cox 2016,Methods,full-text
+E18,zenodo-6478751,prov:wasRevisionOf,zenodo-20354,supersedes,v1.1 (2022) and v1.0 (2015) are versions of one Zenodo concept record (10.5281/zenodo.593879),DataCite records,relatedIdentifiers IsVersionOf and HasVersion,metadata
+E19,knb-2017,prov:hadPrimarySource,agency-brood-tables,depends_on,"Source list names WDFW, ADF&G, DFO, PSC, LGL and university providers, dated 2014-2018, with intermediaries",KNB source list (Brenner et al.),rows 1-12,metadata
+E20,knb-2017,prov:wasDerivedFrom,ogden-2015,depends_on,"INFERRED: source rows 8-10 arrived in 2014 via J. Irvine and name K. English and K. Hyatt; all three are authors of Ogden et al. 2015; files not compared",KNB source list; Ogden et al. 2015,rows 8-10; title page,inferred
+E21,knb-2017,prov:wasAttributedTo,agent:nceas-sasap,,"Creators Clark and Freund (NCEAS) with Brenner (ADF&G), Ruggerone and Connors; SASAP funding",KNB EML,"creator, funding",metadata
+E22,knb-F13F4MTK,prov:wasRevisionOf,knb-2017,supersedes,Reached through 15 intermediate metadata versions in the obsoletes chain,DataONE system metadata,obsoletes and obsoletedBy,metadata
+E23,knb-F1K64G94,prov:wasRevisionOf,knb-F13F4MTK,supersedes,"In the obsoletes chain, but its metadata describe another SASAP data set (ADF&G stream temperature, Kodiak Island)",DataONE system metadata; EML of F1K64G94,obsoletes; title,metadata
+E24,knb-F1NZ85WR,prov:wasRevisionOf,knb-F1K64G94,supersedes,Replaced F1K64G94 about three hours after it was uploaded and restored the sockeye metadata,DataONE system metadata; EML of F1NZ85WR,obsoletes; dateUploaded; title,metadata
+E25,knb-F12805WJ,prov:wasRevisionOf,knb-F1NZ85WR,supersedes,Metadata revision,DataONE system metadata,obsoletes,metadata
+E26,knb-F18S4N6X,prov:wasRevisionOf,knb-F12805WJ,supersedes,Metadata revision,DataONE system metadata,obsoletes,metadata
+E27,knb-F1891459,prov:wasRevisionOf,knb-F18S4N6X,supersedes,Metadata revision with a new data file (51 stocks),DataONE system metadata,obsoletes,metadata
+E28,knb-CR5RR9,prov:wasRevisionOf,knb-F1891459,supersedes,Metadata-only revision (EML 2.2.0); same data file,DataONE system metadata,obsoletes,metadata
+E29,knb-F1891459,prov:wasDerivedFrom,peterman-dorner-2012,depends_on,Connors et al. 2020 say their data set (archived at F1891459) is updated from PD2012; the KNB metadata do not say this,Connors et al. 2020,p. 944; Table S1 note,full-text
+E30,malick-2020,prov:wasDerivedFrom,knb-F18S4N6X,depends_on,The reference list cites the F18S4N6X DOI,Crossref metadata for 10.1111/fog.12469,reference list,metadata
+E31,connors-2020,prov:wasDerivedFrom,knb-F1891459,depends_on,All data archived at F1891459,Connors et al. 2020 supplement,Table S1 note,full-text
+E32,connors-2020,prov:wasDerivedFrom,zenodo-3813107,depends_on,The analysis code and data release that the paper cites,Connors et al. 2020; DataCite record,reference list p. 948,metadata
+E33,connors-2020-correction,prov:wasRevisionOf,connors-2020,,Correction published in December 2020; content not read,Crossref metadata for 10.1139/cjfas-2020-0401,title,not-read
+E34,dfo-github-2026,prov:wasDerivedFrom,knb-F1891459,depends_on,INFERRED: source rows 1-12 match the KNB source list word for word; data files not compared,sockeye_sources.csv; KNB source list,rows 1-12,inferred
+E35,dfo-github-2026,prov:hadPrimarySource,agency-brood-tables,depends_on,"Alaska brood tables with 2023 and 2025 in their file names, and BC files for Skeena, Nass and Somass",GitHub repository tree,data/raw data/sockeye/,metadata
+E36,dfo-github-2026,prov:wasAttributedTo,agent:dfo,,Pacific-salmon-assess (DFO); README names Connors and Greenberg as contacts,GitHub README,README,metadata
