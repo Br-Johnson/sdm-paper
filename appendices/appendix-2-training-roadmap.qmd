@@ -20,7 +20,7 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [FAIR Data Principles](https://www.go-fair.org/fair-principles/)
   - [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
   - [FAIR Guiding Principles](https://doi.org/10.1038/sdata.2016.18) [@wilkinson2016]
-  - [Indigenous Data Governance](https://doi.org/10.5334/dsj-2019-031) [@carroll2019]
+  - [Indigenous Data Governance](https://doi.org/10.5334/dsj-2020-043) [@carroll2020]
 - **Governance and planning tools**
   - [DMPTool templates](https://dmptool.org/public_templates?page=ALL)
   - [DACI (driver, approver, contributors, informed) decision framework](https://www.atlassian.com/team-playbook/plays/daci)
