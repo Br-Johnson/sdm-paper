@@ -1,13 +1,13 @@
-## Appendix 2: Training Roadmap for Biologists Transitioning to Data Stewardship
+## Appendix 2: Training Road Map for Biologists Transitioning to Data Stewardship
 
-This roadmap organizes training into three levels so biologists can build stewardship capacity in stages while applying skills directly to current salmon-data-related responsibilities.
+This road map organizes training into three levels so biologists can build stewardship capacity in stages while applying skills directly to current data responsibilities.
 
   ------------------------------------------------------------------------
   Level          Primary goal
   -------------- ---------------------------------------------------------
   Beginner       Build core stewardship literacy and governance habits
 
-  Intermediate   Publish interoperable, citable salmon data products
+  Intermediate   Publish interoperable, citable data products
 
   Advanced       Lead operational stewardship programs across teams
   ------------------------------------------------------------------------
@@ -17,8 +17,8 @@ This roadmap organizes training into three levels so biologists can build stewar
 **Focus:** establish a shared language for governance, metadata, and responsible data use.
 
 - **Principles and core readings**
-  - [FAIR Data Principles](https://www.go-fair.org/fair-principles/)
-  - [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
+  - [FAIR Data Principles](https://www.gofair.foundation/fair-principles)
+  - [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples)
   - [FAIR Guiding Principles](https://doi.org/10.1038/sdata.2016.18) [@wilkinson2016]
   - [Indigenous Data Governance](https://doi.org/10.5334/dsj-2020-043) [@carroll2020]
 - **Governance and planning tools**
@@ -33,9 +33,9 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [ISO geospatial metadata overview (Federal Geographic Data Committee)](https://www.fgdc.gov/metadata/iso-standards)
   - [Ecological Metadata Language](https://eml.ecoinformatics.org/)
   - [Darwin Core](https://dwc.tdwg.org/)
-  - [Salmon Domain Ontology](https://salmon-data-mobilization.github.io/salmon-domain-ontology/)
-  - [Salmon Data Package specification](https://github.com/salmon-data-mobilization/smn-data-pkg)
-  - [metasalmon R package](https://salmon-data-mobilization.github.io/metasalmon/)
+  - [Salmon Domain Ontology](https://salmon-data-mobilization.github.io/salmon-domain-ontology/) (in development)
+  - [Salmon Data Package specification](https://github.com/salmon-data-mobilization/smn-data-pkg) (in development)
+  - [metasalmon R package](https://salmon-data-mobilization.github.io/metasalmon/) (in development)
 - **Persistent identifiers and credit**
   - [DataCite](https://datacite.org)
   - [ORCID](https://orcid.org/)
@@ -46,7 +46,7 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [NPAFC CKAN API example](https://data.npafc.org/api/3/action/package_search?q=salmon)
   - [Zenodo and GitHub citation guidance](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
 - **Hands-on training**
-  - [Salmon Data Integration Workshop materials](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) from the Research Data Alliance Salmon Ontology Development Working Group
+  - [Salmon Data Standards Workshop materials](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) from the Research Data Alliance Salmon Ontology Development Working Group
 
 ### Advanced: Operational Stewardship Leadership
 
@@ -58,4 +58,4 @@ This roadmap organizes training into three levels so biologists can build stewar
 - **Community co-development and governance coordination**
   - [Research Data Alliance Salmon Research and Monitoring Interest Group](https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/)
   - [Pacific Northwest Aquatic Monitoring Partnership and American Fisheries Society "Fishing for Clarity" workshop](https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/)
-  - User-centered design reference ([Interaction Design Foundation](https://www.interaction-design.org/literature/topics/user-centered-design))
+  - User-centered design reference ([Interaction Design Foundation](https://ixdf.org/literature/topics/user-centered-design))

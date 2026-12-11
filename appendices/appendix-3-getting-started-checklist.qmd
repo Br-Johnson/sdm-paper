@@ -25,7 +25,7 @@ Tip: For each item, capture a link to the living source (e.g., repository, share
 
 #### Practice 3: Make Data, People, Projects, and Outputs Discoverable, Linked, and Citable with Persistent Identifiers
 
-- [ ] Do all contributors have ORCID IDs recorded in metadata?
+- [ ] Do all contributors have ORCID iDs recorded in metadata?
 - [ ] Does the project have a resolvable PID (e.g., DOI for a project page or protocol, internal project ID)?
 - [ ] Are datasets assigned DOIs (or other PIDs) at publication, and are versions tracked?
 - [ ] Are methods/protocols published and citable (e.g., protocol DOI) and linked from dataset metadata?
@@ -62,7 +62,7 @@ Tip: For each item, capture a link to the living source (e.g., repository, share
 #### Practice 1: Make Data Governance Explicit to Support Trust and Reuse
 
 - [ ] Are DMP and charter templates standardized across projects and stored centrally?
-- [ ] Are role definitions for Data Steward, Product Owner, and Maintainer explicit and assigned for priority datasets?
+- [ ] Are role definitions for data steward, product owner, and maintainer explicit and assigned for priority datasets?
 - [ ] Are data sharing agreements, memoranda of understanding, and ethical review pathways documented and reusable?
 
 #### Practice 2: Reuse Proven Infrastructure to Save Time and Increase Interoperability
