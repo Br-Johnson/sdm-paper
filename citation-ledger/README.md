@@ -50,7 +50,7 @@ The agent could not read every source. Each row says what was read and what you 
 
 | Source | What was read | Claims | What you can do |
 |---|---|---|---|
-| Jennings et al. 2023 | The Nature page, which may be partial. Closed. | C24 | Save the PDF as `jennings2023a.pdf`. |
+| Jennings et al. 2023 | The Nature page, which may be partial. Closed. | C24 | Nothing: on 2026-12-10 Brett chose to fix C24 with Carroll et al. 2020 instead of getting this PDF. |
 | Price and Moore 2026 | Abstract only. Closed at the publisher. | C01 (other sources support it) | Low priority: save the PDF as `price_moore_2026_policy_to_practice.pdf`. |
 | Plotkin 2014 | Not read (a book) | C29, C39 | Give the agent the pages from a library copy, or replace the book (problem 14). |
 | Groot and Margolis 1991 | Title only (a book) | C19 | Low risk: accept it, or give the pages. |
@@ -110,7 +110,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 **Wrong or missing citations**
 
 10. **C24.** CARE is cited to Carroll et al. 2019, which only announces the principles.
-    - Fix: cite [@carroll2020], which is already in the bib, with [@jennings2023a].
+    - Fix: cite [@carroll2020], which is already in the bib, with [@jennings2023a]. Brett approved this fix on 2026-12-10. It keeps the reference count the same, because Appendix 2 still cites Carroll et al. 2019 and the main text already cites Carroll et al. 2020.
 11. **C37 (Discussion).** Text: "as noted by reports to the Cohen Commission".
     - Problem: Marmorek et al. 2011, now read in full, support the claim (p. 15 and the Executive Summary). But "reports" is plural, and only one report is cited.
     - Fix: add [@peterman2011] (Cohen Commission Technical Report 10, p. 67), or write "a report".
