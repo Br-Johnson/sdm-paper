@@ -216,7 +216,7 @@ alignment:
 
 # Citation check: Supplement S1
 
-How the claims in Supplement S1, the real-world examples (appendices/appendix-1-real-world-examples.qmd; Appendix 1 before commit 724618e), checked against the pages it links were checked against their sources. The manuscript is "Practical Data Stewardship for Salmon Biologists". Claim IDs match `citation-ledger/claims.csv` (C, U) and `citation-ledger/appendix-claims.csv` (others). Each quote from a source is short and gives its place in the source.
+How the claims in Supplement S1, the real-world examples (supplements/supplement-s1-real-world-examples.qmd; Appendix 1 before commit 724618e), checked against the pages it links were checked against their sources. The manuscript is "Practical Data Stewardship for Salmon Biologists". Claim IDs match `citation-ledger/claims.csv` (C, U) and `citation-ledger/appendix-claims.csv` (others). Each quote from a source is short and gives its place in the source.
 
 ## Claims
 

@@ -4,7 +4,7 @@ okf_version: "0.2"
 
 # Citation ledger for Practical Data Stewardship for Salmon Biologists
 
-Claim-level citation checks for the manuscript in this repository (`index.qmd` and `appendices/`), in the Open Knowledge Format used by the Salmon Knowledge Commons. The CSV files in `citation-ledger/` are the record; `citation-ledger/scripts/build_bundle.py` writes this folder from them. Do not edit it by hand.
+Claim-level citation checks for the manuscript in this repository (`index.qmd`, `appendices/` and `supplements/`), in the Open Knowledge Format used by the Salmon Knowledge Commons. The CSV files in `citation-ledger/` are the record; `citation-ledger/scripts/build_bundle.py` writes this folder from them. Do not edit it by hand.
 
 ## Cards
 

@@ -8,10 +8,10 @@ Run from anywhere, with Python 3.9 or later and no packages:
 It reads, in citation-ledger/: claims.csv and evidence.csv (main-text claims and their source
 passages), appendix-claims.csv (Table 1 and appendix claims, checked against the pages they
 link), references.csv and reference-check.json (registry results). From the manuscript it reads
-index.qmd, appendices/*.qmd and references.bib, and never writes them.
+index.qmd, appendices/*.qmd, supplements/*.qmd and references.bib, and never writes them.
 
 Checks, printed to the terminal:
-  1. every manuscript quote still occurs in index.qmd or appendices/*.qmd;
+  1. every manuscript quote still occurs in index.qmd, appendices/*.qmd or supplements/*.qmd;
   2. every citation key in claims.csv and evidence.csv is in references.bib;
   3. if citation-ledger/private/ exists (it is git-ignored), every quoted source passage occurs
      in the cached source text;
@@ -47,9 +47,9 @@ CARDS = OrderedDict([
     ("coordinated-data-stewardship", ("Coordinated data stewardship", "\"Coordinated Data Stewardship\" in index.qmd (framework for action, the role of salmon data stewards and Box 1)")),
     ("discussion", ("Discussion", "the Discussion of index.qmd")),
     ("table-1", ("Table 1", "Table 1 of index.qmd (the best practices), checked against the pages it links")),
-    ("supplement-s1", ("Supplement S1", "Supplement S1, the real-world examples (appendices/appendix-1-real-world-examples.qmd; Appendix 1 before commit 724618e), checked against the pages it links")),
+    ("supplement-s1", ("Supplement S1", "Supplement S1, the real-world examples (supplements/supplement-s1-real-world-examples.qmd; Appendix 1 before commit 724618e), checked against the pages it links")),
     ("appendix", ("Appendix", "the Appendix, the training road map (appendices/appendix-2-training-roadmap.qmd; Appendix 2 before commit 724618e), checked against the pages it links")),
-    ("supplement-s2", ("Supplement S2", "Supplement S2, the getting-started checklist (appendices/appendix-3-getting-started-checklist.qmd; Appendix 3 before commit 724618e)")),
+    ("supplement-s2", ("Supplement S2", "Supplement S2, the getting-started checklist (supplements/supplement-s2-getting-started-checklist.qmd; Appendix 3 before commit 724618e)")),
 ])
 
 SECTION_CARD = {
@@ -472,7 +472,7 @@ def main():
     counts = Counter(c.vclass for c in claims)
     print("4. Verdicts, all claims:", dict(counts))
     for part, pick in (("main text (C, U)", lambda c: c.id[:1] in "CU"),
-                       ("Table 1 and appendices (A, T)", lambda c: c.id[:1] not in "CU")):
+                       ("Table 1, Appendix and supplements (A, T)", lambda c: c.id[:1] not in "CU")):
         print("   ", part, dict(Counter(c.vclass for c in claims if pick(c))))
 
     # write the bundle
@@ -605,7 +605,7 @@ def main():
     (OKF / "index.md").write_text("\n".join([
         "---", 'okf_version: "0.2"', "---", "",
         "# Citation ledger for Practical Data Stewardship for Salmon Biologists", "",
-        "Claim-level citation checks for the manuscript in this repository (`index.qmd` and `appendices/`), "
+        "Claim-level citation checks for the manuscript in this repository (`index.qmd`, `appendices/` and `supplements/`), "
         "in the Open Knowledge Format used by the Salmon Knowledge Commons. The CSV files in `citation-ledger/` "
         "are the record; `citation-ledger/scripts/build_bundle.py` writes this folder from them. Do not edit it by hand.",
         "", "## Cards", ""] + index_lines + [
@@ -614,13 +614,13 @@ def main():
         "* [log.md](log.md) — what changed, newest first", ""]), encoding="utf-8")
     log = OKF / "log.md"
     if not log.exists():
-        head = subprocess.run(["git", "-C", str(REPO), "log", "-1", "--format=%h", "--", "index.qmd", "appendices"],
+        head = subprocess.run(["git", "-C", str(REPO), "log", "-1", "--format=%h", "--", "index.qmd", "appendices", "supplements"],
                               capture_output=True, text=True).stdout.strip()
         log.write_text("\n".join([
             "# Log", "", f"## {date}", "",
             f"* Built the bundle from the first full check of the manuscript at commit {head}: "
             f"{sum(1 for c in claims if c.id.startswith('C'))} cited claims in the main text, "
-            f"{sum(1 for c in claims if c.id[:1] not in 'CU')} claims in Table 1 and the appendices checked against "
+            f"{sum(1 for c in claims if c.id[:1] not in 'CU')} claims in Table 1, the Appendix and the supplements checked against "
             f"the pages they link, and {sum(1 for c in claims if c.id.startswith('U'))} uncited claims that need a citation.",
             ""]), encoding="utf-8")
     print(f"Wrote {OKF.relative_to(REPO)}: {len(index_lines)} cards, {len(ledger_rows)} ledger rows")

@@ -2,7 +2,7 @@
 
 This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit 5d7d9c8, which applied nine of the fixes below. On 2026-12-10 the ledger was synced again with commits 116fb37, 6ce55e0, f87714e and 69d2f01, and with three sentences from the dataset-lineage session that Brett accepted. An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
 
-Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement S1, Appendix 2 (the training road map) is now the Appendix, and Appendix 3 is now Supplement S2. Row IDs keep their old prefixes: A1-… rows belong to Supplement S1 and A2-… rows to the Appendix. Problems written before the rename keep the old names.
+Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement S1, Appendix 2 (the training road map) is now the Appendix, and Appendix 3 is now Supplement S2. Commit b711ffc moved the two supplements to `supplements/supplement-s1-real-world-examples.qmd` and `supplements/supplement-s2-getting-started-checklist.qmd`; the Appendix stays in `appendices/appendix-2-training-roadmap.qmd`. Row IDs keep their old prefixes: A1-… rows belong to Supplement S1 and A2-… rows to the Appendix. Problems written before the rename keep the old names.
 
 ## Files
 
@@ -209,7 +209,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 15–19 are closed. Commit b9eb393 applied the proposed wording for each row (A1-1.2a, A1-1.4a, A1-2.1a, A1-2.3a, A1-4.1a, A1-4.3d, A1-5.2a, A1-5.3c, A1-6.1a, A1-6.2a, A1-6.4a–c, A1-7.1b, A2-02 and A2-25), and the ledger marks each one supported. A2-04 needed no change. The same commit also added the Yukon Chinook Zenodo example (A1-5.3e, supported) and the IYS dataset DOI (A1-6.4b), linked A2-01 and A2-21 straight to their redirect targets, and marked the Salmon Domain Ontology, the Salmon Data Package and metasalmon "in development".
 
 - Still open: **A1-2.2a.** The Zenodo counts are right (764 views and 359 downloads), but without a comparison they do not show that public infrastructure "can substantially increase discoverability". Fix: "…, illustrating how established public data infrastructure can make a dataset discoverable and reused."
-- Still open: **T1-18.** The linked SSSOM page is titled "A Simple Standard for Sharing Ontology Mappings". Fix: change "Ontological" to "Ontology".
+- Closed: **T1-18.** Commit 4c5d66b changed "Ontological" to "Ontology", as the linked SSSOM page has it.
 
 **Metadata and APA 7** (details in `references.csv`)
 
