@@ -310,7 +310,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C56 (supported); C10 (supported); U24 (partly supported)",
+   "supports_claims": "C06 (supported); C56 (supported); C10 (supported); U24 (supported)",
    "passages": [
     {
      "section_or_page": "p. 22",

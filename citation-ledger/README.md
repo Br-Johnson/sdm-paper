@@ -30,13 +30,13 @@ Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text (51 C rows, including C20, and 23 U rows) | 73 | 1 | 0 | 2 | – |
+| Main text (51 C rows, including C20, and 23 U rows) | 74 | 0 | 0 | 2 | – |
 | Main text, uncited (U04 and U13) | – | – | – | – | 2 |
 | Table 1 (18) | 18 | 0 | 0 | 0 | – |
 | Supplement S1 (72 A1 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
 | Appendix (25 A2 rows) | 25 | 0 | 0 | 0 | – |
 
-- All 193 manuscript quotes occur in the text at commit cee939a (1 differs only in punctuation).
+- All 193 manuscript quotes occur in the text at commit 2c244af (1 differs only in punctuation).
 - All 212 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
 - Not checked in the main text: C19 (Groot and Margolis, not read) and C20 (the Fraser River Panel application blocks scripts).
 - Still open: A1-2.2a. The Zenodo counts are right, but alone they do not show that public infrastructure "can substantially increase discoverability".
@@ -179,7 +179,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 **Added or changed on 2026-12-11**
 
 - **C56 (Case Study, Figure 1 caption).** New figure of the dataset's versions (commit 20f84c8), redrawn in commit 8a6aa17 with a panel of the best practices in place in each version. Supported: each cited key is the version it marks, and each mark comes from a row of `dataset-lineage/timeline.csv` or `edges.csv`.
-- **U17, U18 and U24–U26 (Figure 1, practice panel and alt text).** Supported, except one word in U24. Since commit cee939a a blank in panel A means "not assessed", so "Explicit governance was partly in place only in 2015" says more than the marks show (KNB and Zenodo were not assessed). Fix: drop "only". Optional for U26: the GitHub organization's profile says Fisheries and Oceans Canada, so "no charter or formal agency owner" is safer than "no charter or agency owner". The rest is supported. All 26 practice marks match their lineage rows. The order in which practices were first in place matches the marks (portal 2015, EML and versions 2017, DOI 2018, a paper citing a KNB DOI 2020). The DFO owner comes from the Open Government Portal record, the working-group recommendation from Peterman and Dorner 2011 (Recommendation 2), and the current GitHub facts from its README and API, read on 2026-12-11. The earlier alt-text problem ("no public copy") left the text in commit 8a6aa17.
+- **U17, U18 and U24–U26 (Figure 1, practice panel and alt text).** Supported. All 26 practice marks match their lineage rows. The order in which practices were first in place matches the marks (portal 2015, EML and versions 2017, DOI 2018, a paper citing a KNB DOI 2020). The DFO owner comes from the Open Government Portal record, the working-group recommendation from Peterman and Dorner 2011 (Recommendation 2), and the current GitHub facts from its README and API, read on 2026-12-11. Commit 2c244af dropped "only" from the governance sentence (U24). Waiting for Brett: the current version's governance mark. Either keep "not found" and say "No charter or formal agency owner", or mark it "partly in place" ("DFO GitHub org; no charter"), because the GitHub organization's profile says Fisheries and Oceans Canada.
 - **U19–U22 (Discussion, Figure 2 panel C).** Supported by `data/datacite_salmon_visibility_summary.csv`: 814 of 3,589 records (23%) have no rights or license statement; KNB (447) and EDI (289) give 736 of them (90%); 1,022 (28%) carry a ROR ID. The caption and alt text match the summary and the script.
 - **U23 (Code Availability).** Supported: the lineage script and `dataset-lineage/` are in the repository.
 
