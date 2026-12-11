@@ -113,7 +113,7 @@ We use a retrospective, real-world case study of a cross-jurisdictional Sockeye 
 | Metadata to Enable Integration.** Common             | - Reuse terms from a domain ontology, such as the [Salmon Domain                  |
 | vocabularies, metadata standards, and ontologies     |   Ontology](https://github.com/salmon-data-mobilization/salmon-domain-ontology/). |
 | support integration across systems and preserve      | - Publish explicit mappings between your local terms and shared ones, for example |
-| semantic meaning.                                    |   with the Simple Standard for Sharing Ontological Mappings                       |
+| semantic meaning.                                    |   with the Simple Standard for Sharing Ontology Mappings                          |
 |                                                      |   ([SSSOM](https://mapping-commons.github.io/sssom/)).                            |
 |                                                      | - Model datasets using the Darwin Core Data Package model or the [Salmon          |
 |                                                      |   Data Package](https://github.com/salmon-data-mobilization/smn-data-pkg).        |
