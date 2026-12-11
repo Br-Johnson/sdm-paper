@@ -1,7 +1,7 @@
 # Salmon Data Stewardship Manuscript
 
 Welcome to the GitHub repository for our journal article draft:  
-**"Best practices and practical applications for salmon data mobilization—a guide for salmon biologists assuming responsibility for data stewardship"**
+**"Practical Data Stewardship for Fisheries: Lessons from Salmon"**
 
 This repo hosts the manuscript in Quarto format and provides a transparent, collaborative space to refine the paper before journal submission. You can read the paper here: https://br-johnson.github.io/sdm-paper/ or download the latest version in Word Doc format here: https://github.com/Br-Johnson/sdm-paper/raw/refs/heads/main/docs/index.docx
 
