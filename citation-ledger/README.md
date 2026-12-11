@@ -4,7 +4,7 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 ## Files
 
-- `claims.csv`: one row for each cited claim in the main text (C01–C46; C36 and C37 left the text in commit 116fb37) and for each uncited claim that needs a source (U01–U13; U10 left the text in commit 116fb37). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
+- `claims.csv`: one row for each cited claim in the main text (C01–C46; C36 and C37 left the text in commit 116fb37) and for each uncited claim that needs a source (U01–U15; U10 left the text in commit 116fb37; U11, U14 and U15 are supported without a citation of their own). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
 - `evidence.csv`: the supporting passage for each claim and key (25 words or fewer), with its page or section and how much of the source was read.
 - `appendix-claims.csv`: the Table 1 claims (T1-…) and the Appendix 1–2 claims (A1-…, A2-…), each checked against the page it links.
 - `references.csv`: one row for each `references.bib` entry. It gives whether the entry is cited, its DOI and registry record, metadata that differs from the registry, how much of the source was read, and the APA problem with its fix. `reference-check.json` is the raw registry output.
@@ -28,14 +28,14 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text, cited (44 C rows, and U11 since commit 77477c0) | 42 | 0 | 0 | 3 | – |
+| Main text, cited (44 C rows), and U11, U14 and U15 | 44 | 0 | 0 | 3 | – |
 | Main text, uncited (the other 11 U rows) | – | – | – | – | 11 |
 | Table 1 (17) | 17 | 0 | 0 | 0 | – |
 | Appendix 1 (71) | 50 | 10 | 4 | 7 | – |
 | Appendix 2 (25) | 23 | 1 | 1 | 0 | – |
 
-- All 169 manuscript quotes occur in the current text (1 differs only in punctuation).
-- All 172 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- All 171 manuscript quotes occur in the current text (1 differs only in punctuation).
+- All 173 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
 - `ledger_check.py --from-card` passes 7 cards and fails 2 (Appendix 1 and Appendix 2). The failures are 9 sources that have no passage to quote:
@@ -82,7 +82,7 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 ## Critical: the reference limit
 
-*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). The manuscript cites 39: 36 in the main text and 3 only in Appendix 1. (Commit 6ce55e0 added Evans 2004, and Carroll et al. 2019 is no longer cited, so the count did not change.) The main text, from the Introduction to the end of the Discussion, has about 4,400 words by a rough count that includes Box 1 and leaves out the tables and the in-text citations. The recommended maximum is 4,500. Each fix below that adds a reference therefore needs a swap or a removal. These options keep the count the same:
+*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). The manuscript cites 39: 36 in the main text and 3 only in Appendix 1. (Commit 6ce55e0 added Evans 2004, and Carroll et al. 2019 is no longer cited, so the count did not change.) By the main session's count, the main text has 4,107 words (Introduction to Acknowledgments, without tables, captions, alt text and Box 1), the abstract 288 and Box 1 about 175. The recommended maximum is 4,500. Each fix below that adds a reference therefore needs a swap or a removal. These options keep the count the same:
 
 - **Swaps.** Replace a web page with a peer-reviewed source in the same place: Lin et al. 2020 (TRUST) for `coretrustseal_2022_requirements`, O'Brien et al. 2024 for `LocalContexts2025`, and Mons et al. 2017 for `gofair_a12_auth`.
 - **Removals.** Change these web pages and standards to in-text URLs: `streamnet_cap_about` or `streamnet_funding` (they are in the same sentence), `iso9241_210_2019` and `streamnet_des_2024_1` (both only in Appendix 1), and `noauthor_fraser_2025`.
@@ -136,7 +136,7 @@ U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
 
 - Self-citation: coauthors of this paper wrote A2 (Barnas), A3 (Jones) and A5 (Peacock, Hertz and Carturan). Check the other names.
 - The appendix links to the salmon ontology repositories should stay links. If they become reference entries with Zenodo DOIs, each one uses a slot.
-- The citations add about 4 words each. The main text has about 4,400 of the recommended 4,500 words.
+- The citations add about 4 words each. The main text has 4,107 of the recommended 4,500 words.
 
 ## Problems, most serious first
 
@@ -163,7 +163,10 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 - **C45 (Challenge 3).** New sentence: Peterman and Dorner "could credit the data providers only in their acknowledgments" and a table note. Supported (Acknowledgements; the Supplemental Table S1 note).
 - **C46 (Fragmented Data Landscapes).** New sentence on bounded contexts [@evans2004], from commit 6ce55e0. Supported by the author's own summary of the book.
 - Challenge 2 now says the team rebuilt the dataset "each time requesting new or revised source series". No citation change.
-- **C29** moved to the first sentence of the Introduction (commit 116fb37). Supported: the definition sums up the NRC (2007) scope.
+- **C29** moved to the first sentence of the Introduction (commit 116fb37). Supported: the definition sums up the NRC (2007) scope, and Peng et al. 2018 supports the governance part. Plotkin 2014 was not read.
+- **C34** moved to "documenting consent constraints and access levels in metadata" (commit 116fb37). Supported by Montenegro 2019 (pp. 731, 739); Local Contexts 2025 supports the Labels.
+- **U14 (Case Study).** New sentence: "They compiled this version for the Cohen Commission, Canada's federal inquiry…" (commit 6ce55e0). Supported by TR10, which the previous sentence cites (title page; Introduction: the Commissioner was appointed under the Inquiries Act). Optional: repeat [@peterman2011].
+- **U15 (Discussion).** New sentence on the RDA Salmon Ontology Development Working Group (commit 69d2f01). Supported by the pages that the appendices link: a Recognised and Endorsed RDA Working Group; ontology 0.0.3, Salmon Data Package profile v0.3, metasalmon 0.5.0, workshop pre-alpha.
 
 **Wrong or missing citations**
 

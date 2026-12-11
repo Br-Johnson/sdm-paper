@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Discussion"
-description: "Citation check of Discussion: 3 supported, 2 needs citation, 1 not checked."
+description: "Citation check of Discussion: 4 supported, 2 needs citation, 1 not checked."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -51,6 +51,7 @@ How the claims in the Discussion of index.qmd were checked against their sources
 ## Claims that need a citation
 
 * **U11, supported.** The paper says: "combining bottom trawl surveys run by agencies in the United States and Canada required a dedicated standardization project". Source, Introduction: "Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys".[^ward-surveyjoin-2025] Note: Cited since commit 77477c0, which also dropped the invertebrate and water-quality examples. Ward et al. standardize Fisheries and Oceans Canada and NOAA trawl survey data and name survey protocols that differ across institutions as a challenge. Cite the PeerJ version (see references.csv).
+* **U15, supported.** The paper says: "the Research Data Alliance Salmon Ontology Development Working Group, in which several of us take part, is building a shared vocabulary". Note: Added in commit 69d2f01. No citation; the sentence points to Appendices 1 and 2, which link each item (rows A1-7.1b and A2-22 to A2-25). Checked on 2026-12-10: the RDA page calls the group a 'Recognised and Endorsed Working Group' at the stage 'WG Producing Deliverables'. 'Still in development' fits: the ontology is version 0.0.3, the Salmon Data Package profile v0.3, metasalmon 0.5.0, and the workshop lesson is marked pre-alpha. That several authors take part is the authors' own fact. The workshop name differs from the page (see A1-7.1b).
 * **U12, needs citation.** The paper says: "Historically, the work of managing, documenting, and maintaining data has been diffuse and undervalued". Note: Add a source (see the literature gaps).
 * **U13, needs citation.** The paper says: "A simple public metadata visibility audit illustrates why persistent identifiers and structured metadata matter". Note: The authors' own analysis: the figure, caption and alt text match the repository data (4,259 records; Figshare 1,259, Zenodo 589, Dryad 571, KNB 447; 2025: 576). Archive the script and data (for example on Zenodo) and cite that DOI instead of 'this repository'.
 

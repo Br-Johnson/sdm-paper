@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Case study"
-description: "Citation check of Case study: 17 supported, 5 needs citation."
+description: "Citation check of Case study: 18 supported, 5 needs citation."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -82,6 +82,7 @@ How the claims in the case study in index.qmd ("Case Study: Updating a Sockeye S
 
 ## Claims that need a citation
 
+* **U14, supported.** The paper says: "They compiled this version for the Cohen Commission, Canada's federal inquiry into the decline of Fraser River Sockeye Salmon". Source, Introduction: "appointed Justice Bruce Cohen as a Commissioner under Part I of the Inquiries Act to investigate this decline of sockeye salmon in the Fraser River".[^peterman2011] Note: Added in commit 6ce55e0. The sentence has no citation of its own; the previous sentence cites TR10, which supports it: the title page names the Cohen Commission of Inquiry into the Decline of Sockeye Salmon in the Fraser River, and the Introduction says the Governor General in Council appointed the Commissioner under Part I of the Inquiries Act, so the inquiry was federal. Optional: repeat [@peterman2011] at the end.
 * **U03, needs citation.** The paper says: "In several cases they had to consult the biologists who compiled the data". Note: TR10 p. 16 supports it. Add [@peterman2011].
 * **U04, needs citation.** The paper says: "A 'year' field can mean the return year or the brood year.". Note: Optional: general knowledge; TR10 p. 15 discusses brood years.
 * **U05, needs citation.** The paper says: "However, it has no license, formal release, or persistent identifier". Note: True on 2026-12-10: the GitHub API shows no licence, releases or tags, and DataCite has no DOI for it; a raw file is named as a 2026 data request. Add [@pacificsalmonassess2026].
@@ -94,7 +95,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`peterman2011`](https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf) | fetch (HTTP 200) | yes | p. 67; p. 2; title page; pp. 4, 66 (Recommendation 2) | “Data sets from all four agencies suffered in this regard” |
+| [`peterman2011`](https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf) | fetch (HTTP 200) | yes | p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2) | “Data sets from all four agencies suffered in this regard” |
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | Results and discussion; Acknowledgements | “productivity of most central and western Alaskan sockeye populations (regions 11–17) generally either increased or remained stable, rather than decreased” |
 | [`ogden2015`](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf) | fetch (HTTP 200) | yes | p. 22 | “differs and replaces the Canadian component of previously developed productivity databases” |
 | [`brenner2017`](https://doi.org/10.5063/CR5RR9) | datacite record; DOI resolves | yes | EML abstract; broodTableProcessing.Rmd, Reformatting; DataONE system metadata | “reformated and merged brood tables from Alaska, British Columbia, and Washington” |
@@ -103,7 +104,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`streamnet-cap-about`](https://www.streamnet.org/cap/about-cap/) | fetch (HTTP 200) | yes | About CAP | “CAP is a collaborative process to efficiently share and provide access to standardized derived information” |
 | [`streamnet-funding`](https://www.streamnet.org/about/funding/) | fetch (HTTP 200) | yes | NOAA Fisheries section | “CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments” |
 
-[^peterman2011]: Peterman and Dorner (2011). Fraser River sockeye production dynamics. Checked at: p. 67; p. 2; title page; pp. 4, 66 (Recommendation 2).
+[^peterman2011]: Peterman and Dorner (2011). Fraser River sockeye production dynamics. Checked at: p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2).
 [^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: Results and discussion; Acknowledgements.
 [^ogden2015]: Ogden et al. (2015). Productivity (recruits-per-spawner) data for sockeye, pink, and chum salmon from British Columbia. Checked at: p. 22.
 [^brenner2017]: Brenner et al. (2017). Sockeye salmon brood tables, northeastern Pacific, 1922–2016. Checked at: EML abstract; broodTableProcessing.Rmd, Reformatting; DataONE system metadata.

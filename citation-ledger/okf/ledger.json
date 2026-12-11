@@ -245,11 +245,15 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C04 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported)",
+   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported)",
    "passages": [
     {
      "section_or_page": "p. 67",
      "quote": "Data sets from all four agencies suffered in this regard"
+    },
+    {
+     "section_or_page": "Introduction",
+     "quote": "appointed Justice Bruce Cohen as a Commissioner under Part I of the Inquiries Act to investigate this decline of sockeye salmon in the Fraser River"
     },
     {
      "section_or_page": "p. 2",
