@@ -97,7 +97,7 @@ How the claims in "The Data Stewardship Challenge" in index.qmd (fragmented data
 
 ## Claims that need a citation
 
-* **U08, needs citation.** The paper says: "salmon data collection is largely funded through project-based grants". Note: Add a source (see the literature gaps). Diack et al. note poor funding and staffing for data management (p. 63), not project grants.
+* **U08, needs citation.** The paper says: "salmon data collection is largely funded through project-based grants". Note: Proposed 2026-12-10: 'often depends on episodic, project-based funding [@connors2026; @volk2014]'. Connors 2026 Section 4 para 5; Volk p. 889. No source says 'largely ... grants'.
 
 ## Citation ledger
 

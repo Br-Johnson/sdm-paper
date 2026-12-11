@@ -2,6 +2,7 @@
 
 ## 2026-12-10
 
+* Brett accepted the drop-and-add proposal (D1–D6, A0, A2–A7); the main session applies it. Proposed a source or new wording for U02, U06, U08, U09 and U12, each from a source already in the bib. Checked the Cannon et al. 2024 author names against the publisher's metadata: they match.
 * Added U14 (the Cohen Commission sentence, supported by TR10) and U15 (the RDA working group sentence, supported by the linked pages). Took the word counts from the main session: 4,107 main-text words, abstract 288, Box 1 about 175.
 * Synced the ledger with commits 116fb37, 6ce55e0, f87714e and 69d2f01 and with the three dataset-lineage sentences that Brett accepted. C24 is fixed (Carroll et al. 2020). C36, C37 and U10 left the text. C29 and C34 moved. New rows C44, C45 and C46 (Evans 2004) are supported. Carroll et al. 2019 is no longer cited. Checked the new Table 1 and appendix links (T1-16, T1-17, A1-7.1b, A2-22 to A2-25); the workshop page's name differs from the manuscript's.
 * Read Volk et al. 2014, Montenegro 2019 and Michener and Jones 2012 in full, from PDFs that Brett saved. Synced the ledger with commits 9419459 and 5d7d9c8, which applied nine fixes: C05, C13, C21, C23, C26, C27, C31, C34 and C40 are now supported, and new row C43 covers the trust sentence that now cites Tattersall et al. Updated the gap rows that quote changed text.

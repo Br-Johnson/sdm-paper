@@ -69,7 +69,6 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 **Facts that only the authors can give**
 
-- U09: a source for "landslides caused by deforestation", or drop the example.
 - A1-2.2a: the Salmon Data Library view counts for the Zenodo comparison.
 - A1-6.3b, A1-6.5a and A1-6.5b: confirm that these are your own recommendations.
 - Data and Code Availability: archive a release and give its DOI (problem 13).
@@ -90,7 +89,9 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 ## Proposal: drop and add (2026-12-10)
 
-The paper cites 39 of the 40 allowed references, and the Data Availability DOI needs the last slot. So each new source needs a drop. The agent scored each cited reference by the claims it supports, whether it is the only support, and how much of it was read. Brett decides; nothing below is applied.
+The paper cites 39 of the 40 allowed references, and the Data Availability DOI needs the last slot. So each new source needs a drop. The agent scored each cited reference by the claims it supports, whether it is the only support, and how much of it was read.
+
+**Status.** Brett accepted D1–D6 and A0, A2–A7 on 2026-12-10. The main session applies them with `apply_citation_edits_2026-12-10.py` in the shared notes folder; this ledger changes after that. A1 waits for Brett's Zenodo release. The Cannon et al. 2024 author names in that script match the publisher's own author metadata (checked on the FACETS article page, 2026-12-10).
 
 **Drop or replace.** These add little, because another source in the same place already supports the claim.
 
@@ -122,13 +123,15 @@ The paper cites 39 of the 40 allowed references, and the Data Availability DOI n
 
 **The count.** With D1–D6 and A1–A7 the paper cites 39 references (39 − 6 + 6), and one slot stays free. Without D5 and D6, drop A7 too and reword U06 (below); the count is then 40.
 
-**Uncited claims that no source found supports.** Reword each as the authors' view, or give a source:
+**Uncited claims: proposed sources and wording (2026-12-10).** Each fix uses a source that is in the bib after the accepted edits, so none adds a reference. Brett decides.
 
-- U02: "critical tasks often treated as ad hoc responsibilities rather than core management functions";
-- U06, first part: "the original data contributors often lacked incentives, support, or recognition". C45 now shows that the 2012 paper could credit its data providers only in the acknowledgments, but no source says they lacked incentives;
-- U08: "salmon data collection is largely funded through project-based grants";
-- U09: "landslides caused by deforestation". Give a source, or drop "caused by deforestation";
-- U12: "diffuse and undervalued". Hampton et al. 2017 supports only the "without … training" part (+1).
+| Claim | Now | Proposal | Support |
+|---|---|---|---|
+| U02 (Introduction) | "…with critical tasks often treated as ad hoc responsibilities rather than core management functions." | Keep the wording. Add [@diack2024; @volk2014] at the end. | Diack et al. 2024, p. 63: poor funding and staffing make data management an added burden on those who collect data. Volk et al. 2014, p. 890: in large programs, data roles among team members are often worked out ad hoc. |
+| U06 (Challenge 3) | "Moreover, the original data contributors often lacked incentives, support, or recognition for their efforts---conditions that persist in many data environments today [@gomes2022]." | "Moreover, the agency biologists who supplied the source series were credited only in acknowledgments (Best Practice 6), and data contributors still often lack incentives and recognition for sharing data [@volk2014; @gomes2022]." | C45 (Peterman and Dorner 2012, Acknowledgements). Volk et al. 2014, p. 887: respondents named lack of credit for provided data, in citation and in job performance. Gomes et al. 2022, Lack of incentives: few career incentives to share data and code. No source says that Peterman's contributors lacked incentives, so the proposal says only what C45 shows. |
+| U08 (Lack of Institutional Support) | "First, salmon data collection is largely funded through project-based grants that are limited in scope and duration, leaving little incentive…" | "First, salmon data collection often depends on episodic, project-based funding [@connors2026; @volk2014], leaving little incentive…" | K. Connors et al. 2026, Section 4 (Discussion, paragraph 5): Wild Salmon Policy work gets "pulse injections" of funding and stays episodic. Volk et al. 2014, p. 889: long-term datasets must survive changes in project funding, objectives and personnel. No source says "largely … grants". Option (+1): Inman et al. 2021 (dropped by D2) names short-term funding cycles in community-based salmon monitoring. |
+| U09 (Consequences) | "…where local factors (e.g., landslides caused by deforestation) and global factors (e.g., climate change) increasingly act…" | "…where local factors, such as the 2019 Big Bar landslide on the Fraser River [@eartheconomics2021], and global factors, such as climate change, increasingly act…" | Earth Economics 2021, p. 16: the Big Bar landslide reduced spawning access and raised extinction risk for two-thirds of Fraser River salmon. No source found ties a salmon-relevant landslide to deforestation, so the cause goes. |
+| U12 (Discussion) | "Historically, the work of managing, documenting, and maintaining data has been diffuse and undervalued---often falling to biologists without support, training, or recognition." | Keep the wording. Add [@volk2014; @gomes2022] at the end. | Volk et al. 2014: data roles worked out ad hoc (p. 890), lack of credit (p. 887), and natural resource courses that barely prepare students for data management (p. 892). Gomes et al. 2022, Scooping: data collection gets less credit than new analyses. |
 
 U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
 
@@ -177,12 +180,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
     - U03: [@peterman2011], p. 16;
     - U05 and U07: [@pacificsalmonassess2026];
 
-    These claims need a new source:
-    - U02: "ad hoc responsibilities rather than core management functions". Mons 2018 or Wendelborn et al. 2023 could fit;
-    - U06: "the original data contributors often lacked incentives…". TR10 does not say this. Gomes et al. 2022 (read in full) supports only the closing clause, "conditions that persist in many data environments today". Present the first part as the authors' view, or find a source for it;
-    - U08: "largely funded through project-based grants". Mons 2020 could fit;
-    - U09: "landslides caused by deforestation". No candidate was found;
-    - U12: "diffuse and undervalued". Gomes et al. 2022, Hampton et al. 2017 or Mons 2018 could fit.
+    U02, U06, U08, U09 and U12: see "Uncited claims: proposed sources and wording" in the proposal above. Each fix uses a source already in the bib.
 
     U04 is general knowledge, so a citation is optional. U13, the DataCite audit, is the authors' own analysis, and its figures match the repository data. U11 is done: commit 77477c0 cites Ward et al. and drops the other examples. U10 left the text in commit 116fb37.
 13. **Data Availability and Code Availability.** Both say that the data and code are "included in this repository" but give no URL or DOI, so a reader of the article cannot find them. The journal asks authors to "indicate how they may be accessed" (General Instructions, "Data Availability").

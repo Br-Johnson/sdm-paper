@@ -77,7 +77,7 @@ How the claims in the Introduction of index.qmd were checked against their sourc
 ## Claims that need a citation
 
 * **U01, needs citation.** The paper says: "Collections are often managed by diverse agencies and organizations in isolation". Note: Add a source, for example [@diack2024] (fragmentation, p. 63).
-* **U02, needs citation.** The paper says: "with critical tasks often treated as ad hoc responsibilities rather than core management functions". Note: Add a source on stewardship roles (see the literature gaps).
+* **U02, needs citation.** The paper says: "with critical tasks often treated as ad hoc responsibilities rather than core management functions". Note: Proposed 2026-12-10: keep the wording; add [@diack2024; @volk2014]. Diack p. 63 (added burden); Volk p. 890 (roles worked out ad hoc).
 
 ## Citation ledger
 

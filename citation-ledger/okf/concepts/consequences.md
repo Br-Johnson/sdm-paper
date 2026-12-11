@@ -39,7 +39,7 @@ How the claims in "Consequences of Poor Data Stewardship" in index.qmd were chec
 
 ## Claims that need a citation
 
-* **U09, needs citation.** The paper says: "landslides caused by deforestation". Note: Add a source for the example.
+* **U09, needs citation.** The paper says: "landslides caused by deforestation". Note: Proposed 2026-12-10: 'local factors, such as the 2019 Big Bar landslide on the Fraser River [@eartheconomics2021]'. Earth Economics 2021 p. 16. Drop 'caused by deforestation': no source found.
 
 ## Citation ledger
 

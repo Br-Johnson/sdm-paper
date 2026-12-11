@@ -86,7 +86,7 @@ How the claims in the case study in index.qmd ("Case Study: Updating a Sockeye S
 * **U03, needs citation.** The paper says: "In several cases they had to consult the biologists who compiled the data". Note: TR10 p. 16 supports it. Add [@peterman2011].
 * **U04, needs citation.** The paper says: "A 'year' field can mean the return year or the brood year.". Note: Optional: general knowledge; TR10 p. 15 discusses brood years.
 * **U05, needs citation.** The paper says: "However, it has no license, formal release, or persistent identifier". Note: True on 2026-12-10: the GitHub API shows no licence, releases or tags, and DataCite has no DOI for it; a raw file is named as a 2026 data request. Add [@pacificsalmonassess2026].
-* **U06, needs citation.** The paper says: "the original data contributors often lacked incentives, support, or recognition for their efforts". Note: TR10 does not say this; it thanks the data providers by name. Add a source on incentives for data sharing, or do not attribute this to this team's contributors.
+* **U06, needs citation.** The paper says: "the original data contributors often lacked incentives, support, or recognition for their efforts". Note: Proposed 2026-12-10: say only what C45 shows (credit only in acknowledgments, Best Practice 6), then 'data contributors still often lack incentives and recognition for sharing data [@volk2014; @gomes2022]'. Volk p. 887; Gomes, Lack of incentives.
 * **U07, needs citation.** The paper says: "But no agency formally owns the combined series". Note: Partly shown by the README (ADF&G keeps rights to its data; data come from collaborators) and raw files named as data requests. Add [@pacificsalmonassess2026].
 
 ## Citation ledger
