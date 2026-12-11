@@ -82,7 +82,7 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 ## Critical: the reference limit
 
-*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). Since commit 57fc597 the manuscript cites 38: 36 in the main text and 2 only in Appendix 1 (ISO 9241-210 and the StreamNet DES). The Zenodo release DOI (A1) will make 39. By the main session's count after commit a4fc223, the main text has 4,227 words and the case study 1,189. The recommended maximum for the main text is 4,500.
+*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). Since commit 57fc597 the manuscript cites 38: 36 in the main text and 2 only in Appendix 1 (ISO 9241-210 and the StreamNet DES). The Zenodo release DOI (A1) will make 39. By the main session's count after commit 7979f80, the main text has 4,233 words and the case study 1,193. The recommended maximum for the main text is 4,500.
 
 - **Ask the editor** whether references in the appendices count toward the 40. If they do not, 3 slots are free after A1.
 
@@ -138,7 +138,7 @@ U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
 
 - Self-citation: coauthors of this paper wrote A2 (Barnas), A3 (Jones) and A5 (Peacock, Hertz and Carturan). Check the other names.
 - The appendix links to the salmon ontology repositories should stay links. If they become reference entries with Zenodo DOIs, each one uses a slot.
-- The citations add about 4 words each. The main text has 4,227 of the recommended 4,500 words (commit a4fc223).
+- The citations add about 4 words each. The main text has 4,233 of the recommended 4,500 words (commit 7979f80).
 
 ## Problems, most serious first
 

@@ -44,7 +44,7 @@ How the claims in "Consequences of Poor Data Stewardship" in index.qmd were chec
 
 ## Claims that need a citation
 
-* **U09, supported.** The paper says: "the 2019 Big Bar landslide on the Fraser River". Source, p. 16: "The 2019 Big Bar landslide underscored the vulnerability of many Fraser River salmon populations".[^eartheconomics2021] Note: Reworded in commit a4fc223 (accepted by Brett on 2026-12-10); 'caused by deforestation' is gone. Earth Economics 2021, p. 16: the landslide reduced spawning access and raised extinction risk for two-thirds of Fraser River salmon.
+* **U09, supported.** The paper says: "the Big Bar landslide, found on the Fraser River in 2019". Source, p. 16: "The 2019 Big Bar landslide underscored the vulnerability of many Fraser River salmon populations".[^eartheconomics2021] Note: Reworded in commit a4fc223 and corrected in commit 7979f80 (both accepted by Brett on 2026-12-10). Earth Economics 2021, p. 16, supports the effects: the landslide reduced spawning access and raised extinction risk for two-thirds of Fraser River salmon. It calls it 'the 2019 Big Bar landslide' but gives no date for the slide. The date 'found in 2019' is supported by the BC government incident page (not cited; read 2026-12-10): the landslide was reported on 23 June 2019. The DFO news release of June 2019 timed out twice and was not read.
 
 ## Citation ledger
 
