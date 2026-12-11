@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Discussion"
-description: "Citation check of Discussion: 4 supported, 3 needs citation, 1 not checked, 1 partly supported."
+description: "Citation check of Discussion: 5 supported, 3 needs citation, 1 not checked."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -53,7 +53,7 @@ How the claims in the Discussion of index.qmd were checked against their sources
 * **C37, supported.** The paper says: "as noted by reports to the Cohen Commission investigating the decline of Fraser River Sockeye Salmon". Source, Executive Summary (unnumbered page); p. 15: "In some cases, major data gaps led us to the outcome that no conclusion was possible ... The first challenge is data limitations".[^marmorek2011] Note: Marmorek et al. (2011) synthesize the Commission's technical reports. They list incomplete data and inconsistent methods of measurement (p. 15) and data gaps that blocked conclusions (Executive Summary), and call for coordinated multi-agency data collection and an integrated database, which implies the fragmentation. 'reports' is plural but one report is cited: add [@peterman2011] (Technical Report 10, p. 67), or write 'a report'.
 * **C38, supported.** The paper says: "one of the Pacific Region's most influential salmon productivity syntheses". Source, OpenAlex, 2026-12-10: "cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101".[^peterman2012] Note: OpenAlex: 209 citations, field-weighted citation impact 8.75 (98.8th percentile). 'Most influential' is a judgement that the numbers support.
 * **C39, not checked.** The paper says: "the emergence of the data steward as a professional role". Source: no supporting passage recorded.[^plotkin2014] Note: Book not read (no open copy). Plotkin writes about corporate data governance; a research-data source would fit better (see the literature gaps).
-* **C40, partly supported.** The paper says: "institutionalizing data stewardship roles ensures long-term capacity for data governance, quality control, and interoperability". Source, PDF p. 14: "the appointment of a Government of Canada Chief Data Steward to help coordinate decisions".[^roche2020] Source, PDF p. 13: "stronger governance to ensure that data are managed holistically as a strategic asset".[^roche2020] Note: Roche et al. describe Canada's Data Strategy Roadmap (stronger governance, capacity building) and a Chief Data Steward; they do not say that roles ensure quality control and interoperability. Fix: 'Roche et al. [-@roche2020] describe how Canada's Data Strategy Roadmap calls for stronger data governance and capacity building, including a Government of Canada Chief Data Steward.'
+* **C40, supported.** The paper says: "Canada's federal Data Strategy Roadmap, for example, calls for stronger data governance, capacity building, and a Chief Data Steward". Source, PDF p. 14: "Two key recommendations of the Data Strategy Roadmap are the launch of a digital academy to develop digital and data skills of existing employees and the appointment of a Government of Canada Chief Data Steward to help coordinate decisions".[^roche2020] Source, PDF p. 13: "stronger governance to ensure that data are managed holistically as a strategic asset".[^roche2020] Note: Fixed in commits 9419459 and 5d7d9c8. Roche et al.: the Roadmap calls for 'stronger governance' (PDF p. 13), a digital academy for data skills, and 'a Government of Canada Chief Data Steward' (PDF p. 14).
 
 ## Claims that need a citation
 
@@ -71,7 +71,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | abstract; OpenAlex, 2026-12-10 | “decreasing time trends in productivity have occurred across a large geographic area” |
 | [`marmorek2011`](http://www.cohencommission.ca/) | fetch | yes | Executive Summary (unnumbered page); p. 15 | “In some cases, major data gaps led us to the outcome that no conclusion was possible ... The first challenge is data limitations” |
 | [`plotkin2014`](https://doi.org/10.1016/c2012-0-07057-3) | CrossRef | record only | record only |  |
-| [`roche2020`](https://doi.org/10.1139/facets-2020-0008) | CrossRef | yes | PDF p. 14; PDF p. 13 | “the appointment of a Government of Canada Chief Data Steward to help coordinate decisions” |
+| [`roche2020`](https://doi.org/10.1139/facets-2020-0008) | CrossRef | yes | PDF p. 14; PDF p. 13 | “Two key recommendations of the Data Strategy Roadmap are the launch of a digital academy to develop digital and data skills of existing employees and the appointment of a Government of Canada Chief Data Steward to help coordinate decisions” |
 | [`ward-surveyjoin-2025`](https://doi.org/10.1101/2025.03.14.643022) | CrossRef | yes | Introduction | “Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys” |
 
 [^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: abstract; OpenAlex, 2026-12-10.

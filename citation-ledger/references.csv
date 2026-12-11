@@ -19,12 +19,12 @@ cousijn2018,no,article-journal,10.1038/sdata.2018.259,crossref,yes,,page missing
 roche2020,yes,article-journal,10.1139/facets-2020-0008,crossref,yes,,,full text (Zenodo author copy),Capitalize the first word after the colon: 'A federal Canadian perspective'.
 environm2007,yes,book,10.17226/12017,crossref,yes,,,pp. 41–42 read as page images in the free Read Online edition; the rest not read,
 peng2018,yes,article-journal,10.5334/dsj-2018-015,crossref,yes,,,full text (JATS XML),
-volk2014,yes,article-journal,10.1007/s00267-014-0258-2,crossref,yes,,,abstract only (Europe PMC); Springer blocks scripts,
+volk2014,yes,article-journal,10.1007/s00267-014-0258-2,crossref,yes,,,full text (the PDF that Brett saved); Springer blocks scripts,
 noaadatagovernancecommittee2024,no,article-journal,,,,403,,,Not cited; Appendix 1 links the handbook by URL instead.
 ward_surveyjoin_2025,yes,(none),10.1101/2025.03.14.643022,crossref,yes,,,published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts,"Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
 noauthor_fraser_2025,yes,(none),,,,202,,not read: the built-in browser refused tool access to psc1.shinyapps.io,
 carroll2020,yes,article-journal,10.5334/dsj-2020-043,crossref,yes,,page missing in bib (registry '43'),full text (journal galley),"Add the article number: Data Science Journal, 19, Article 43."
-montenegro2019,yes,article-journal,10.1108/jd-08-2018-0124,crossref,yes,,title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty',abstract only (OpenAlex); Emerald blocks scripts,Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'.
+montenegro2019,yes,article-journal,10.1108/jd-08-2018-0124,crossref,yes,,title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty',full text (the PDF that Brett saved); Emerald blocks scripts,Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'.
 LocalContexts2025,yes,webpage,,,,200,,full text (web page),
 metasalmon,no,webpage,,,,200,,,
 smn_data_pkg_spec,no,webpage,,,,200,,,Not cited; Appendix 1 row 4.2 links the Salmon Data Package by URL instead.

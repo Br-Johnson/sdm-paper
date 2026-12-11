@@ -1,6 +1,6 @@
 # Citation ledger
 
-This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit cb331c0, which gives the paper its new title, "Practical Data Stewardship for Fisheries: Lessons from Salmon". An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
+This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit 5d7d9c8, which applied nine of the fixes below. An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
 
 ## Files
 
@@ -28,14 +28,14 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text, cited (C01–C42, and U11 since commit 77477c0) | 31 | 8 | 1 | 3 | – |
+| Main text, cited (C01–C43, and U11 since commit 77477c0) | 41 | 0 | 0 | 3 | – |
 | Main text, uncited (the other 12 U rows) | – | – | – | – | 12 |
 | Table 1 (15) | 15 | 0 | 0 | 0 | – |
 | Appendix 1 (70) | 50 | 9 | 4 | 7 | – |
 | Appendix 2 (21) | 20 | 0 | 1 | 0 | – |
 
-- All 161 manuscript quotes occur in the current text (1 differs only in punctuation).
-- All 163 quoted source passages occur in the cached source texts (22 only after punctuation and spacing are normalized).
+- All 162 manuscript quotes occur in the current text (1 differs only in punctuation).
+- All 164 quoted source passages occur in the cached source texts (21 only after punctuation and spacing are normalized).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
 - `ledger_check.py --from-card` passes 7 cards and fails 2 (Appendix 1 and Appendix 2). The failures are 9 sources that have no passage to quote:
@@ -50,8 +50,6 @@ The agent could not read every source. Each row says what was read and what you 
 
 | Source | What was read | Claims | What you can do |
 |---|---|---|---|
-| Volk et al. 2014 | Abstract only. Closed at Springer, and the NOAA repository has no copy. | C21 (partly supported) | Save the PDF as `volk2014.pdf`. Katie Barnas, a coauthor of this paper, appears to be one of its authors, so ask her. |
-| Montenegro 2019 | Abstract only. Closed at Emerald. | C34 (partly supported) | Save the PDF as `montenegro2019.pdf`. |
 | Jennings et al. 2023 | The Nature page, which may be partial. Closed. | C24 | Save the PDF as `jennings2023a.pdf`. |
 | Price and Moore 2026 | Abstract only. Closed at the publisher. | C01 (other sources support it) | Low priority: save the PDF as `price_moore_2026_policy_to_practice.pdf`. |
 | Plotkin 2014 | Not read (a book) | C29, C39 | Give the agent the pages from a library copy, or replace the book (problem 14). |
@@ -70,7 +68,6 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 **Facts that only the authors can give**
 
-- C13: a source, or your own knowledge, for "no formal plan existed for sustaining or updating the dataset".
 - U09: a source for "landslides caused by deforestation", or drop the example.
 - A1-2.2a: the Salmon Data Library view counts for the Zenodo comparison.
 - A1-6.3b, A1-6.5a and A1-6.5b: confirm that these are your own recommendations.
@@ -80,7 +77,7 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 - The search used OpenAlex, Crossref and DataCite only. The agent has no access to Web of Science, Scopus or Google Scholar. A manual search of the NOAA repository found a salmon data paper that the search had missed (Katz et al. 2019, *Ecosphere*). Run a Web of Science or Scopus search and export the results as RIS or CSV, so that the agent can screen them.
 - Grey literature is under-covered: DFO research documents, NPAFC bulletins, PSC technical reports and agency data strategies. Ask your coauthors which reports a reviewer would expect to see.
-- The agent read 8 of the top 10 candidates, and Katz et al. 2019, in full (see the last section). Michener and Jones 2012 is free on eScholarship, but the site blocks scripts: save it as `michener_jones_2012.pdf`, or ask Matt Jones. The other 31 candidates were judged from abstracts, and 2 of them from titles only. 26 of the 31 are open access, so the agent can read them in full. The other 5 are closed: Broman and Woo 2018, Poisot et al. 2019, Hughes et al. 2017, Mueter et al. 2002 and Dorner et al. 2008.
+- The agent read 9 of the top 10 candidates, and Katz et al. 2019, in full (see the last section). Only Mons 2018, a closed book, was not read. The other 31 candidates were judged from abstracts, and 2 of them from titles only. 26 of the 31 are open access, so the agent can read them in full. The other 5 are closed: Broman and Woo 2018, Poisot et al. 2019, Hughes et al. 2017, Mueter et al. 2002 and Dorner et al. 2008.
 
 ## Critical: the reference limit
 
@@ -94,33 +91,21 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 Each item gives the claim ID, the exact text and the fix. The full fix wording is in `claims.csv` or `appendix-claims.csv`.
 
-**Claims that their sources do not fully support**
+**Fixed in the manuscript**
 
-1. **C05 (Case Study).** Text: "found common trends in declining productivity across the North American range of Sockeye Salmon" [@peterman2012].
-   - Problem: productivity declined from Washington to the Yakutat Peninsula. In most of central and western Alaska it "generally either increased or remained stable" (full text, Results and discussion; TR10 p. 2).
-   - Fix: "…found declining productivity from Washington through British Columbia and Southeast Alaska to the Yakutat Peninsula, but not in central and western Alaska".
-2. **C23.** Text: "how data are managed is as important as the data themselves" [@wilkinson2016; @diack2024].
-   - Problem: neither source says this.
-   - Fix: "good data management is the key conduit to discovery [@wilkinson2016], and data management practices have not permeated deeply into salmon research culture [@diack2024]".
-3. **C21.** Text: "systemic lack of support for data stewardship in natural resources management" [@volk2014; @diack2024].
-   - Problem (Volk et al.: abstract only): Volk et al. report problems with data sharing (unclear requests, poor documentation), not a lack of institutional support. Diack et al. support the salmon part.
-4. **C40 (Discussion).** Text: "institutionalizing data stewardship roles ensures long-term capacity for data governance, quality control, and interoperability" [@roche2020].
-   - Problem: Roche et al. describe Canada's Data Strategy Roadmap and a Chief Data Steward. They do not discuss quality control or interoperability.
-   - Fix: limit the claim to governance and capacity, and drop "ensures".
-5. **C13 (Challenge 3).** Text: "no formal plan existed for sustaining or updating the dataset" [@peterman2011].
-   - Problem: TR10 recommends a formal working group (pp. 4, 66), but it does not say that no plan existed.
-6. **C31.** Text: "complex jurisdictional and cultural boundaries" [@ward_surveyjoin_2025].
-   - Problem: Ward et al. discuss jurisdiction, not culture.
-   - Fix: drop "and cultural", or add a source for it.
-7. **C34.** Text: "enforce access restrictions via repository user roles" [@LocalContexts2025; @montenegro2019].
-   - Problem (Montenegro: abstract only): both sources support recording rights in metadata. Neither discusses user roles.
-   - Fix: present the user-roles part as the authors' recommendation.
-8. **C27 (Consequences of Poor Data Stewardship).** Text: "large-scale adaptive management urgently needed".
-   - Problem: both sources were read in full, and neither says this. Bull et al. call for immediate action and stronger links between data, models and policies (p. 1445), but they never use the word "adaptive". Marmorek et al. 2011 only ask whether "rigorous adaptive management approaches" are feasible (p. 107).
-   - Fix: drop "adaptive" ("…large-scale management responses urgently needed…"), which Bull et al. support, or cite a source that makes this call.
-9. **C26 (Lack of Institutional Support).** Text: "these principles can seemingly be at odds with each other where implementing both presents an inherent challenge" [@tattersall_2025_ids_open_data].
-   - Problem (now read in full): Tattersall et al. tie FAIR to open data and CARE to Indigenous data sovereignty, and they describe "possible tensions" between the two (abstract). That supports "seemingly at odds". But they also say that both "can be implemented iteratively" (p. 2667), so "an inherent challenge" overstates the source.
-   - Fix: "…these principles can seemingly be at odds with each other, and implementing both takes deliberate effort". Tattersall et al. also support the next sentence, on trust (p. 2664), so cite them there too. Cannon et al. 2024 describe the same tension (see the papers to consider, item 3).
+Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim supported. The numbers stay the same, so that the other items keep their numbers.
+
+1. **C05 (Case Study).** The declines now run "from Washington through British Columbia and Southeast Alaska to the Yakutat Peninsula, but not in central and western Alaska", as the full text says.
+2. **C23.** Now "not yet deeply embedded in the culture of salmon research and conservation" [@diack2024] and "the key route to discovery and reuse" [@wilkinson2016].
+3. **C21.** Now "requests are unclear and documentation is poor" [@volk2014]. The full text, now read, supports this (abstract, p. 883).
+   - Optional: the full text also supports a sentence closer to the heading "Lack of Institutional Support". Survey respondents named "lack of resources, agency politics" as obstacles, and the authors say that natural resource coursework prepares students poorly for data management (p. 892).
+4. **C40 (Discussion).** Now the Data Strategy Roadmap sentence [@roche2020], which the source supports (PDF pp. 13–14).
+5. **C13 (Challenge 3).** The claim that no plan existed is gone. TR10 Recommendation 2 supports the rest (pp. 4, 66).
+6. **C31.** "and cultural" is gone.
+7. **C34.** The citations now sit after "metadata fields", so the user-roles part reads as the authors' recommendation. Montenegro, now read in full, supports the metadata part: TK Labels are digital tags added as metadata (p. 739).
+   - Optional: Montenegro also describes the Mukurtu CMS, which lets communities "define privacy settings and levels of access" by cultural protocol (p. 731). Cite it after "user roles" if you want a source there.
+8. **C27.** "adaptive" and the Marmorek citation are gone.
+9. **C26.** Now "they can be implemented iteratively", as the source says (p. 2667). The trust sentence now cites Tattersall et al. too (new row C43, supported, p. 2664).
 
 **Wrong or missing citations**
 
@@ -195,9 +180,9 @@ Each item gives the claim ID, the exact text and the fix. The full fix wording i
 
 ## Papers the manuscript should consider citing
 
-From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved at Crossref or DataCite. The agent read 9 of these 11 in full. Coauthors of this paper appear among the authors of four of them, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), Katz et al. 2019 (Barnas), and Michener and Jones 2012 and Hampton et al. 2017 (Jones). Check that the names are the same people. Change the titles to sentence case before you use them.
+From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved at Crossref or DataCite. The agent read 10 of these 11 in full. Only Mons 2018 was not read. Coauthors of this paper appear among the authors of four of them, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), Katz et al. 2019 (Barnas), and Michener and Jones 2012 and Hampton et al. 2017 (Jones). The second author of Michener and Jones 2012 is Matthew B. Jones of NCEAS. Check the other names. Change the titles to sentence case before you use them.
 
-1. **Michener and Jones 2012** (not read; see "The literature search"). For the domain-specific conventions in Fragmented Data Landscapes. Four of the paper's own references cite it.
+1. **Michener and Jones 2012** (read, the author copy on eScholarship). For "Each uses its own domain-specific conventions, workflows, standards, and metadata…" (Fragmented Data Landscapes), which has no citation now. It says that ecological data differ partly because of "a lack of standard protocols for acquiring, organizing and describing data" and cultural differences across disciplines (p. 86). It also says that disciplines have "very different cultures with respect to data sharing, development and adoption of standards" (Box 3, p. 91). Four of the paper's own references cite it. Caveat: it is about ecology in general.
 2. **Gomes et al. 2022** (read). For the end of the Challenge 3 sentence: "conditions that persist in many data environments today". It does not support the claim about Peterman's contributors, so put the citation at the end of the sentence.
 3. **Cannon et al. 2024** (read). For the CARE sentence ("CARE principles are particularly salient in salmon data contexts…"): add it to the two sources there. It also describes the tension between open data and data sovereignty (C26), and First Nations' distrust of DFO when DFO withheld data (the sentence on trust). It covers British Columbia only.
 4. **Roche et al. 2015** (read; partly fits). It shows that 64% of studies archived their data in a way that prevented reuse. That supports "usable", but not "findable", in "data that are not findable or usable…". It fits better the sentence on biologists who act as "*de facto* data stewards without training".
@@ -206,7 +191,7 @@ From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved
 7. **Mons 2018** (a closed book; not read). For C39.
 8. **Hampton et al. 2017** (read). For "support and upskill biologists" (Discussion) and the Appendix 2 training roadmap. It does not discuss a data-steward role.
 9. **Robinson-Garcia et al. 2017** (read, the accepted manuscript on arXiv). For "These counts are a partial trace…" (Framework for Action): many DataCite records lack values in many fields. Cite it for the kind of gap, not for current figures, because its records are from 2016.
-10. **K. Connors et al. 2026** (read; partly fits). For "a systemic lack of support", it is about access to DFO data more than support for stewardship work. It fits the first Fragmented Data Landscapes paragraph fully: key DFO datasets are spread across many portals, under inconsistent policies.
+10. **K. Connors et al. 2026** (read; partly fits). For the Lack of Institutional Support paragraph, it is about access to DFO data more than support for stewardship work. It fits the first Fragmented Data Landscapes paragraph fully: key DFO datasets are spread across many portals, under inconsistent policies.
 11. **Katz et al. 2019** (read; found by a manual search). For "**Deep interoperability** demands precise definitions…" (Framework for Action), which has no citation now. The same 49,619 salmon habitat-restoration records gave different answers under three classifications. It also fits the first Fragmented Data Landscapes paragraph. Caveat: these are restoration project records, not fish data.
 
 The paper already covers CARE and Indigenous data sovereignty, FAIR basics, the decline in monitoring, and the rebuilds of the stock-recruitment dataset well.

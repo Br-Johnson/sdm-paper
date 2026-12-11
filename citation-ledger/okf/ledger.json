@@ -172,7 +172,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C04 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C13 (partly supported); C15 (supported)",
+   "supports_claims": "C04 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C13 (supported); C15 (supported)",
    "passages": [
     {
      "section_or_page": "p. 67",
@@ -199,8 +199,8 @@
      "quote": "Everyone appears to rely too heavily on independently managed \"flat\" Excel spreadsheets."
     },
     {
-     "section_or_page": "p. 66",
-     "quote": "A formal working group could coordinate data collection and sharing of methods of analysis"
+     "section_or_page": "pp. 4, 66 (Recommendation 2)",
+     "quote": "All agencies in Canada and the U.S.A. that manage or conduct research on sockeye salmon should create and actively participate in a formal, long-term working group"
     },
     {
      "section_or_page": "p. 67",
@@ -226,11 +226,15 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "",
+   "supports_claims": "C05 (supported); C05 (supported)",
    "passages": [
     {
      "section_or_page": "Results and discussion",
      "quote": "productivity of most central and western Alaskan sockeye populations (regions 11–17) generally either increased or remained stable, rather than decreased"
+    },
+    {
+     "section_or_page": "Results and discussion",
+     "quote": "shared causal mechanisms across Washington, B.C., southeast Alaska, and the Yakutat region of Alaska"
     }
    ],
    "passage_located": true,
@@ -478,11 +482,11 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C21 (partly supported)",
+   "supports_claims": "C21 (supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
-     "quote": "The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request"
+     "section_or_page": "abstract, p. 883",
+     "quote": "The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data"
     }
    ],
    "passage_located": true,
@@ -491,8 +495,8 @@
    "retrieved_title": "Why is Data Sharing in Collaborative Natural Resource Efforts so Hard and What can We Do to Improve it?",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (Europe PMC); Springer blocks scripts",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the PDF that Brett saved); Springer blocks scripts",
    "note": ""
   },
   {
@@ -504,7 +508,7 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C21 (partly supported); C22 (supported); C23 (partly supported)",
+   "supports_claims": "C21 (supported); C22 (supported); C23 (supported)",
    "passages": [
     {
      "section_or_page": "p. 63",
@@ -564,7 +568,7 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C23 (partly supported); C24 (supported)",
+   "supports_claims": "C23 (supported); C24 (supported)",
    "passages": [
     {
      "section_or_page": "p. 1",
@@ -698,11 +702,15 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C26 (partly supported)",
+   "supports_claims": "C26 (supported); C43 (supported)",
    "passages": [
     {
      "section_or_page": "abstract; Section 4.1.2, p. 2667",
      "quote": "creating possible tensions in collaborations ... the FAIR principles for open data ... and the CARE Principles of IDS ... can be implemented iteratively"
+    },
+    {
+     "section_or_page": "Section 3, p. 2664",
+     "quote": "Exclusively adopting open data policies while failing to consider IDS for wildlife data may exacerbate historical conflicts and result in a loss of trust between collaborators"
     }
    ],
    "passage_located": true,
@@ -724,7 +732,7 @@
    "cards": [
     "consequences.md"
    ],
-   "supports_claims": "C27 (partly supported)",
+   "supports_claims": "C27 (supported)",
    "passages": [
     {
      "section_or_page": "p. 1445 (abstract)",
@@ -740,32 +748,6 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (published version, Bournemouth University repository copy, eprints.bournemouth.ac.uk/39392)",
    "note": ""
-  },
-  {
-   "source_id": "marmorek2011",
-   "resource": "http://www.cohencommission.ca/",
-   "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "consequences.md"
-   ],
-   "supports_claims": "C27 (partly supported)",
-   "passages": [
-    {
-     "section_or_page": "p. 107",
-     "quote": "Are rigorous adaptive management approaches feasible for key management uncertainties?"
-    }
-   ],
-   "passage_located": true,
-   "url": "http://www.cohencommission.ca/",
-   "doi": "",
-   "retrieved_title": "",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "peterman2012",
@@ -901,7 +883,7 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C30 (supported); C31 (partly supported)",
+   "supports_claims": "C30 (supported); C31 (supported)",
    "passages": [
     {
      "section_or_page": "Introduction (PeerJ version)",
@@ -1061,7 +1043,7 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C34 (partly supported)",
+   "supports_claims": "C34 (supported)",
    "passages": [
     {
      "section_or_page": "page text",
@@ -1087,11 +1069,11 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C34 (partly supported)",
+   "supports_claims": "C34 (supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
-     "quote": "Introduction of the TK labels and their implementation are put forward as an alternative method to such limitations in metadata standards"
+     "section_or_page": "p. 739",
+     "quote": "The TK labels are a set of 17 digital tags (see Figure 1) that can be included as associated metadata ... As a largely educational extra-legal initiative"
     }
    ],
    "passage_located": true,
@@ -1100,8 +1082,8 @@
    "retrieved_title": "Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); Emerald blocks scripts",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the PDF that Brett saved); Emerald blocks scripts",
    "note": "Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'."
   },
   {
@@ -1242,11 +1224,11 @@
    "cards": [
     "discussion.md"
    ],
-   "supports_claims": "C40 (partly supported); C40 (partly supported)",
+   "supports_claims": "C40 (supported); C40 (supported)",
    "passages": [
     {
      "section_or_page": "PDF p. 14",
-     "quote": "the appointment of a Government of Canada Chief Data Steward to help coordinate decisions"
+     "quote": "Two key recommendations of the Data Strategy Roadmap are the launch of a digital academy to develop digital and data skills of existing employees and the appointment of a Government of Canada Chief Data Steward to help coordinate decisions"
     },
     {
      "section_or_page": "PDF p. 13",
