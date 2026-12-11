@@ -1,13 +1,13 @@
 claim_id,key,passage,locator,evidence
-C01,atkinson_2025_monitoring_fisheries_or_fish,Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023,abstract,abstract
+C01,atkinson_2025_monitoring_fisheries_or_fish,Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023 ... the very same surveys are inconsistently updated in NuSEDS,abstract; Discussion,full text
 C01,diack2024,most datasets tend to remain inaccessible to the broader research community,p. 63,full text
 C01,inman2021,Opportunities and impediments for use of local data in the management of salmon fisheries,title,full text
-C01,marmorek2011,,,none
+C01,marmorek2011,"incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement",p. 15,full text
 C01,price_moore_2026_policy_to_practice,Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release,abstract,abstract
 C02,diack2024,"To address this, we present a strategy for Salmon Data Mobilization (SDM).","p. 61, abstract",full text
-C03,peterman2012,We used data on 64 stocks of sockeye salmon,abstract,abstract
+C03,peterman2012,We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America,abstract; Introduction,full text
 C04,peterman2011,Data sets from all four agencies suffered in this regard,p. 67,full text
-C05,peterman2012,"ranging from Washington, B.C., southeast Alaska, and up through the Yakutat peninsula, Alaska, but not in central and western Alaska",abstract,abstract
+C05,peterman2012,"productivity of most central and western Alaskan sockeye populations (regions 11–17) generally either increased or remained stable, rather than decreased",Results and discussion,full text
 C05,peterman2011,"western Alaskan sockeye populations have generally increased in productivity over the same period, rather than decreased",p. 2,full text
 C06,ogden2015,differs and replaces the Canadian component of previously developed productivity databases,p. 22,full text
 C06,brenner2017,"reformated and merged brood tables from Alaska, British Columbia, and Washington",EML abstract,full text
@@ -32,7 +32,7 @@ C19,groot1991,,title,metadata
 C20,noauthor_fraser_2025,,,none
 C21,volk2014,The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request,abstract,abstract
 C21,diack2024,poor funding and staffing for DM means it gets insufficient,p. 63,full text
-C22,marmorek2011,,,none
+C22,marmorek2011,"The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage",Executive Summary (unnumbered page); Section 5.2,full text
 C22,diack2024,Policy leadership in the area of SDM would help,p. 66,full text
 C23,wilkinson2016,"Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation",p. 1,full text
 C23,diack2024,have not permeated deeply into the culture of salmon research and conservation,"p. 61, abstract",full text
@@ -42,13 +42,13 @@ C24,jennings2023a,Applying the 'CARE Principles for Indigenous Data Governance' 
 C25,eartheconomics2021,The Sociocultural Significance of Pacific Salmon to Tribes and First Nations,title page,full text
 C25,ween2013,"This paper compares two rivers, Tana River in Northern Norway and Columbia River on the northwest coast",abstract,full text
 C26,tattersall_2025_ids_open_data,"These two philosophies offer distinct approaches to data sovereignty, creating possible tensions in collaborations between Western scientists and Indigenous Peoples",abstract,abstract
-C27,bull2022,"require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies",abstract,abstract
-C27,marmorek2011,,,none
-C28,peterman2012,decreasing time trends in productivity have occurred across a large geographic area,abstract,abstract
-C29,environm2007,,,none
+C27,bull2022,"require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies",p. 1445 (abstract),full text
+C27,marmorek2011,Are rigorous adaptive management approaches feasible for key management uncertainties?,p. 107,full text
+C28,peterman2012,the large spatial scale of similar time trends in productivity for over 25 stocks in both relatively pristine and heavily disturbed habitats,Results and discussion,full text
+C29,environm2007,"Data stewardship encompasses all activities that preserve and improve the information content, accessibility, and usability of data and metadata",p. 41,full text
 C29,peng2018,"clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources",text,full text
 C29,plotkin2014,,,none
-C30,bull2022,existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks,abstract,abstract
+C30,bull2022,existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks,p. 1445 (abstract),full text
 C30,ward_surveyjoin_2025,Combining data across jurisdictions can help address these challenges,Introduction (PeerJ version),full text
 C31,ward_surveyjoin_2025,"differences in data collection methods, priorities, and governance structures",Introduction (PeerJ version),full text
 C32,carroll2020,The CARE Principles for Indigenous Data Governance,title,full text
@@ -60,11 +60,12 @@ C34,LocalContexts2025,"Local Contexts Labels and Notices were created to ground 
 C34,montenegro2019,Introduction of the TK labels and their implementation are put forward as an alternative method to such limitations in metadata standards,abstract,abstract
 C35,carroll_2021_operationalizing_care_fair,The CARE Principles should not be thought of as only applying to Indigenous Knowledge or Traditional Knowledge but also scientific data,text,full text
 C35,gbif_2020_sensitive_species_best_practices,Current Best Practices for Generalizing Sensitive Species Occurrence Data,title,full text
-C36,peterman2012,decreasing time trends in productivity have occurred across a large geographic area,abstract,abstract
-C37,marmorek2011,,,none
+C36,peterman2012,decreasing time trends in productivity have occurred across a large geographic area,abstract,full text
+C37,marmorek2011,"In some cases, major data gaps led us to the outcome that no conclusion was possible ... The first challenge is data limitations",Executive Summary (unnumbered page); p. 15,full text
 C38,peterman2012,cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101,"OpenAlex, 2026-12-10",metadata
 C39,plotkin2014,,,none
 C40,roche2020,the appointment of a Government of Canada Chief Data Steward to help coordinate decisions,PDF p. 14,full text
 C40,roche2020,stronger governance to ensure that data are managed holistically as a strategic asset,PDF p. 13,full text
 C41,coretrustseal_2022_requirements,CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025,title page,full text
 C42,iso9241_210_2019,,title,metadata
+U11,ward_surveyjoin_2025,Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys,Introduction,full text

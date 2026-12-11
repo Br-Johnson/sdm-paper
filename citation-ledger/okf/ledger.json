@@ -15,8 +15,8 @@
    "supports_claims": "C01 (supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
-     "quote": "Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023"
+     "section_or_page": "abstract; Discussion",
+     "quote": "Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023 ... the very same surveys are inconsistently updated in NuSEDS"
     }
    ],
    "passage_located": true,
@@ -25,8 +25,8 @@
    "retrieved_title": "Monitoring for fisheries or for fish? Declines in monitoring of salmon spawners continue despite a conservation crisis",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text read in the built-in browser (publisher page, CC BY 4.0); excerpts saved",
    "note": ""
   },
   {
@@ -95,16 +95,21 @@
     "introduction.md"
    ],
    "supports_claims": "C01 (supported)",
-   "passages": [],
-   "passage_located": false,
+   "passages": [
+    {
+     "section_or_page": "p. 15",
+     "quote": "incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement"
+    }
+   ],
+   "passage_located": true,
    "url": "http://www.cohencommission.ca/",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=500",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
-   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+   "resolution_status": "resolved",
+   "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "price-moore-2026-policy-to-practice",
@@ -144,8 +149,8 @@
    "supports_claims": "C03 (supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
-     "quote": "We used data on 64 stocks of sockeye salmon"
+     "section_or_page": "abstract; Introduction",
+     "quote": "We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America"
     }
    ],
    "passage_located": true,
@@ -154,8 +159,8 @@
    "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
    "note": ""
   },
   {
@@ -210,7 +215,7 @@
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": true,
    "fulltext_how": "full text (watershedwatch.ca copy of Cohen Commission Exhibit 748)",
-   "note": "The URL is a third-party copy (watershedwatch.ca, Exhibit 748). Prefer an official or archived copy if one exists."
+   "note": "The URL is a third-party copy (watershedwatch.ca, Exhibit 748). Use the official Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF"
   },
   {
    "source_id": "peterman2012",
@@ -224,8 +229,8 @@
    "supports_claims": "",
    "passages": [
     {
-     "section_or_page": "abstract",
-     "quote": "ranging from Washington, B.C., southeast Alaska, and up through the Yakutat peninsula, Alaska, but not in central and western Alaska"
+     "section_or_page": "Results and discussion",
+     "quote": "productivity of most central and western Alaskan sockeye populations (regions 11–17) generally either increased or remained stable, rather than decreased"
     }
    ],
    "passage_located": true,
@@ -234,8 +239,8 @@
    "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
    "note": ""
   },
   {
@@ -461,7 +466,7 @@
    "resolution_status": "resolved",
    "resolution_method": "fetch, status=202",
    "fulltext_obtained": false,
-   "fulltext_how": "not read (Shiny app needs JavaScript)",
+   "fulltext_how": "not read: the built-in browser refused tool access to psc1.shinyapps.io",
    "note": ""
   },
   {
@@ -499,7 +504,7 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C21 (partly supported); C22 (partly supported); C23 (partly supported)",
+   "supports_claims": "C21 (partly supported); C22 (supported); C23 (partly supported)",
    "passages": [
     {
      "section_or_page": "p. 63",
@@ -533,17 +538,22 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C22 (partly supported)",
-   "passages": [],
-   "passage_located": false,
+   "supports_claims": "C22 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Executive Summary (unnumbered page); Section 5.2",
+     "quote": "The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage"
+    }
+   ],
+   "passage_located": true,
    "url": "http://www.cohencommission.ca/",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=500",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
-   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+   "resolution_status": "resolved",
+   "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "wilkinson2016",
@@ -717,7 +727,7 @@
    "supports_claims": "C27 (partly supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
+     "section_or_page": "p. 1445 (abstract)",
      "quote": "require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies"
     }
    ],
@@ -727,8 +737,8 @@
    "retrieved_title": "The likely suspects framework: the need for a life cycle approach for managing Atlantic salmon ( Salmo salar ) stocks across multiple scales",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); OUP blocks scripts although the article is CC BY",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (published version, Bournemouth University repository copy, eprints.bournemouth.ac.uk/39392)",
    "note": ""
   },
   {
@@ -741,16 +751,21 @@
     "consequences.md"
    ],
    "supports_claims": "C27 (partly supported)",
-   "passages": [],
-   "passage_located": false,
+   "passages": [
+    {
+     "section_or_page": "p. 107",
+     "quote": "Are rigorous adaptive management approaches feasible for key management uncertainties?"
+    }
+   ],
+   "passage_located": true,
    "url": "http://www.cohencommission.ca/",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=500",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
-   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+   "resolution_status": "resolved",
+   "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "peterman2012",
@@ -764,8 +779,8 @@
    "supports_claims": "C28 (supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
-     "quote": "decreasing time trends in productivity have occurred across a large geographic area"
+     "section_or_page": "Results and discussion",
+     "quote": "the large spatial scale of similar time trends in productivity for over 25 stocks in both relatively pristine and heavily disturbed habitats"
     }
    ],
    "passage_located": true,
@@ -774,8 +789,8 @@
    "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
    "note": ""
   },
   {
@@ -787,16 +802,21 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C29 (partly supported)",
-   "passages": [],
-   "passage_located": false,
+   "supports_claims": "C29 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 41",
+     "quote": "Data stewardship encompasses all activities that preserve and improve the information content, accessibility, and usability of data and metadata"
+    }
+   ],
+   "passage_located": true,
    "url": "http://dx.doi.org/10.17226/12017",
    "doi": "10.17226/12017",
    "retrieved_title": "Environmental Data Management at NOAA: Archiving, Stewardship, and Access",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": false,
-   "fulltext_how": "not obtained (nationalacademies.org blocks scripts)",
+   "fulltext_how": "pp. 41–42 read as page images in the free Read Online edition; the rest not read",
    "note": ""
   },
   {
@@ -808,7 +828,7 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C29 (partly supported)",
+   "supports_claims": "C29 (supported)",
    "passages": [
     {
      "section_or_page": "text",
@@ -834,7 +854,7 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C29 (partly supported)",
+   "supports_claims": "C29 (supported)",
    "passages": [],
    "passage_located": false,
    "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
@@ -858,7 +878,7 @@
    "supports_claims": "C30 (supported)",
    "passages": [
     {
-     "section_or_page": "abstract",
+     "section_or_page": "p. 1445 (abstract)",
      "quote": "existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks"
     }
    ],
@@ -868,8 +888,8 @@
    "retrieved_title": "The likely suspects framework: the need for a life cycle approach for managing Atlantic salmon ( Salmo salar ) stocks across multiple scales",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); OUP blocks scripts although the article is CC BY",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (published version, Bournemouth University repository copy, eprints.bournemouth.ac.uk/39392)",
    "note": ""
   },
   {
@@ -1162,8 +1182,8 @@
    "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
    "note": ""
   },
   {
@@ -1175,17 +1195,22 @@
    "cards": [
     "discussion.md"
    ],
-   "supports_claims": "",
-   "passages": [],
-   "passage_located": false,
+   "supports_claims": "C37 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Executive Summary (unnumbered page); p. 15",
+     "quote": "In some cases, major data gaps led us to the outcome that no conclusion was possible ... The first challenge is data limitations"
+    }
+   ],
+   "passage_located": true,
    "url": "http://www.cohencommission.ca/",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=500",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
-   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+   "resolution_status": "resolved",
+   "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
+   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "plotkin2014",
@@ -1237,6 +1262,32 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (Zenodo author copy)",
    "note": "Capitalize the first word after the colon: 'A federal Canadian perspective'."
+  },
+  {
+   "source_id": "ward-surveyjoin-2025",
+   "resource": "https://doi.org/10.1101/2025.03.14.643022",
+   "citation": "Ward et al. (2025). surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "U11 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Introduction",
+     "quote": "Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
+   "doi": "10.1101/2025.03.14.643022",
+   "retrieved_title": "’ surveyjoin ’: A Standardized Database of Fisheries Bottom Trawl Surveys in the Northeast Pacific Ocean",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts",
+   "note": "Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
   },
   {
    "source_id": "github-com-salmon-data-mobilization-salmon-domai",

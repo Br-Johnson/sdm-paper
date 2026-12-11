@@ -69,7 +69,7 @@ How the claims in Table 1 of index.qmd (the best practices), checked against the
 
 ## Claims
 
-* **T1-01, supported.** The paper says: "Reuse terms defined in the Salmon Domain Ontology.". Linked page, repository description: "Shared salmon interoperability ontology for cross-organization data integration".[^github-com-salmon-data-mobilization-salmon-domai] Note: the only linked item in Table 1; resolves to the ontology repository
+* **T1-01, supported.** The paper says: "Reuse terms from a domain ontology, such as the Salmon Domain Ontology.". Linked page, repository description: "Shared salmon interoperability ontology for cross-organization data integration".[^github-com-salmon-data-mobilization-salmon-domai] Note: the only linked item in Table 1; resolves to the ontology repository
 * **T1-02, supported.** The paper says: "Knowledge Network for Biocomplexity". Page checked (named, not linked), KNB node API: "<name>KNB Data Repository</name>".[^knb-ecoinformatics-org-knb-d1-mn-v2-node]
 * **T1-03, supported.** The paper says: "Zenodo". Page checked (named, not linked), page title: "Zenodo".[^zenodo-org]
 * **T1-04, supported.** The paper says: "Encourage ORCID use for researchers.". Page checked (named, not linked), page title: "ORCID".[^orcid-org]
@@ -83,7 +83,7 @@ How the claims in Table 1 of index.qmd (the best practices), checked against the
 * **T1-12, supported.** The paper says: "Use GitHub for transparent collaboration and GitHub with Zenodo for DOI assignment and preservation.". Page checked (named, not linked), page title: "Issuing a persistent identifier for your repository with Zenodo".[^docs-github-com-en-repositories-archiving-a-gith]
 * **T1-13, supported.** The paper says: "License data under CC BY 4.0.". Page checked (named, not linked), page title: "Deed - Attribution 4.0 International - Creative Commons".[^creativecommons-org-licenses-by-4-0-deed-en]
 * **T1-14, supported.** The paper says: "Use COUNTER metrics and DataCite APIs to monitor reuse.". Page checked (named, not linked), page title: "Home - COUNTER Metrics".[^countermetrics-org] Note: COUNTER and DataCite REST API documentation pages load
-* **T1-15, supported.** The paper says: "Participate in the Research Data Alliance Salmon Research and Monitoring Interest Group.". Page checked (named, not linked), page title: "Salmon Research and Monitoring IG Members".[^rd-alliance-org-groups-salmon-research-and-monit]
+* **T1-15, supported.** The paper says: "Join a community of practice for your domain, such as the Research Data Alliance Salmon Research and Monitoring Interest Group.". Page checked (named, not linked), page title: "Salmon Research and Monitoring IG Members".[^rd-alliance-org-groups-salmon-research-and-monit]
 
 ## Citation ledger
 

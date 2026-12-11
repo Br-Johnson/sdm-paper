@@ -54,9 +54,9 @@ How the claims in the Introduction of index.qmd were checked against their sourc
 
 ## Claims
 
-* **C01, supported.** The paper says: "data remain fragmented, inconsistently measured, and incomplete across time, space, and life history stages". Source, abstract: "Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023".[^atkinson-2025-monitoring-fisheries-or-fish] Source, p. 63: "most datasets tend to remain inaccessible to the broader research community".[^diack2024] Source, title: "Opportunities and impediments for use of local data in the management of salmon fisheries".[^inman2021] Source: no supporting passage recorded.[^marmorek2011] Source, abstract: "Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release".[^price-moore-2026-policy-to-practice] Note: Atkinson, Price & Moore and Diack support it. Inman et al. is about impediments to using local data, a weaker fit. Marmorek 2011 not read (no open copy).
+* **C01, supported.** The paper says: "data remain fragmented, inconsistently measured, and incomplete across time, space, and life history stages". Source, abstract; Discussion: "Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023 ... the very same surveys are inconsistently updated in NuSEDS".[^atkinson-2025-monitoring-fisheries-or-fish] Source, p. 63: "most datasets tend to remain inaccessible to the broader research community".[^diack2024] Source, title: "Opportunities and impediments for use of local data in the management of salmon fisheries".[^inman2021] Source, p. 15: "incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement".[^marmorek2011] Source, abstract: "Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release".[^price-moore-2026-policy-to-practice] Note: Marmorek et al. (2011, p. 15) list incomplete time series within each life stage and over years, incomplete spatial coverage and inconsistent methods of measurement, which matches this sentence closely. Atkinson et al. (full text) report missing estimates and surveys that are inconsistently updated in NuSEDS, for spawner data only. Price & Moore (abstract) and Diack support it. Inman et al. is about impediments to using local data, a weaker fit.
 * **C02, supported.** The paper says: "set out why salmon data should be mobilized and what that requires; this paper addresses how". Source, p. 61, abstract: "To address this, we present a strategy for Salmon Data Mobilization (SDM).".[^diack2024]
-* **C03, supported.** The paper says: "retrospective, real-world case study of a cross-jurisdictional Sockeye Salmon". Source, abstract: "We used data on 64 stocks of sockeye salmon".[^peterman2012]
+* **C03, supported.** The paper says: "retrospective, real-world case study of a cross-jurisdictional Sockeye Salmon". Source, abstract; Introduction: "We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America".[^peterman2012]
 
 ## Claims that need a citation
 
@@ -69,16 +69,16 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`atkinson-2025-monitoring-fisheries-or-fish`](https://doi.org/10.1139/cjfas-2024-0387) | CrossRef | abstract only | abstract | “Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023” |
+| [`atkinson-2025-monitoring-fisheries-or-fish`](https://doi.org/10.1139/cjfas-2024-0387) | CrossRef | yes | abstract; Discussion | “Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023 ... the very same surveys are inconsistently updated in NuSEDS” |
 | [`diack2024`](https://doi.org/10.23849/npafcb7/x3rlpo23a) | CrossRef | yes | p. 63; p. 61, abstract | “most datasets tend to remain inaccessible to the broader research community” |
 | [`inman2021`](https://doi.org/10.5751/ES-12117-260226) | CrossRef | yes | title | “Opportunities and impediments for use of local data in the management of salmon fisheries” |
-| [`marmorek2011`](http://www.cohencommission.ca/) | unresolved |  |  |  |
+| [`marmorek2011`](http://www.cohencommission.ca/) | fetch | yes | p. 15 | “incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement” |
 | [`price-moore-2026-policy-to-practice`](https://doi.org/10.1139/cjfas-2025-0123) | CrossRef | abstract only | abstract | “Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release” |
-| [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | abstract only | abstract | “We used data on 64 stocks of sockeye salmon” |
+| [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | abstract; Introduction | “We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America” |
 
-[^atkinson-2025-monitoring-fisheries-or-fish]: Atkinson et al. (2025). Monitoring for fisheries or for fish? Declines in monitoring of salmon spawners continue despite a conservation crisis. Checked at: abstract.
+[^atkinson-2025-monitoring-fisheries-or-fish]: Atkinson et al. (2025). Monitoring for fisheries or for fish? Declines in monitoring of salmon spawners continue despite a conservation crisis. Checked at: abstract; Discussion.
 [^diack2024]: Diack et al. (2024). Salmon Data Mobilization. Checked at: p. 63; p. 61, abstract.
 [^inman2021]: Inman et al. (2021). Opportunities and impediments for use of local data in the management of salmon fisheries. Checked at: title.
-[^marmorek2011]: Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts. No passage located.
+[^marmorek2011]: Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts. Checked at: p. 15.
 [^price-moore-2026-policy-to-practice]: Price and Moore (2026). From policy to practice: Declines in monitoring and Pacific salmon conservation in Canada. Checked at: abstract.
-[^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: abstract.
+[^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: abstract; Introduction.

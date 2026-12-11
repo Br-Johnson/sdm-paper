@@ -39,8 +39,8 @@ How the claims in "Consequences of Poor Data Stewardship" in index.qmd were chec
 
 ## Claims
 
-* **C27, partly supported.** The paper says: "large-scale adaptive management urgently needed to respond to these compounding pressures". Source, abstract: "require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies".[^bull2022] Source: no supporting passage recorded.[^marmorek2011] Note: Bull et al. (abstract, Atlantic salmon) call for immediate action and stronger links between data, models and policies; 'adaptive management' is not in the abstract. Marmorek 2011 not read.
-* **C28, supported.** The paper says: "datasets can reveal understanding that no single dataset could provide alone". Source, abstract: "decreasing time trends in productivity have occurred across a large geographic area".[^peterman2012]
+* **C27, partly supported.** The paper says: "large-scale adaptive management urgently needed to respond to these compounding pressures". Source, p. 1445 (abstract): "require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies".[^bull2022] Source, p. 107: "Are rigorous adaptive management approaches feasible for key management uncertainties?".[^marmorek2011] Note: Both full texts read. Bull et al. call for immediate action and stronger links between data, models and policies (p. 1445), but never use the word 'adaptive'. Marmorek et al. only ask whether 'rigorous adaptive management approaches' are feasible (p. 107). Neither says that large-scale adaptive management is urgently needed. Fix: cite a source that says so, or drop 'adaptive' ('…the fast, well-informed, large-scale management responses urgently needed…'), which Bull et al. support.
+* **C28, supported.** The paper says: "datasets can reveal understanding that no single dataset could provide alone". Source, Results and discussion: "the large spatial scale of similar time trends in productivity for over 25 stocks in both relatively pristine and heavily disturbed habitats".[^peterman2012]
 
 ## Claims that need a citation
 
@@ -52,10 +52,10 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`bull2022`](https://doi.org/10.1093/icesjms/fsac099) | CrossRef | abstract only | abstract | “require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies” |
-| [`marmorek2011`](http://www.cohencommission.ca/) | unresolved |  |  |  |
-| [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | abstract only | abstract | “decreasing time trends in productivity have occurred across a large geographic area” |
+| [`bull2022`](https://doi.org/10.1093/icesjms/fsac099) | CrossRef | yes | p. 1445 (abstract) | “require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies” |
+| [`marmorek2011`](http://www.cohencommission.ca/) | fetch | yes | p. 107 | “Are rigorous adaptive management approaches feasible for key management uncertainties?” |
+| [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | Results and discussion | “the large spatial scale of similar time trends in productivity for over 25 stocks in both relatively pristine and heavily disturbed habitats” |
 
-[^bull2022]: Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\emphSalmo salar) stocks across multiple scales. Checked at: abstract.
-[^marmorek2011]: Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts. No passage located.
-[^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: abstract.
+[^bull2022]: Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\emphSalmo salar) stocks across multiple scales. Checked at: p. 1445 (abstract).
+[^marmorek2011]: Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts. Checked at: p. 107.
+[^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: Results and discussion.
