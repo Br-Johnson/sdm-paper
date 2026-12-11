@@ -26,7 +26,7 @@ timeline
         2019-11 : F1891459, 51 stocks, 1922–2017
         2021-08 : CR5RR9, metadata only, current
     section Reuse
-        2020 : Malick cites F18S4N6X : Connors et al. cite F1891459 and archive code on Zenodo
+        2020 : Malick cites F18S4N6X : Connors et al. cite F1891459 and archive code on Zenodo : Correction, code fix V1.1.0 on GitHub only
     section DFO GitHub
         2023-08 : Repository created
         2023–2026 : Alaska brood tables dated 2023 and 2025 added

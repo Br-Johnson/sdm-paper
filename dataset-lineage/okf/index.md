@@ -23,7 +23,7 @@ One card for each version, use or primary source of the multistock sockeye spawn
 * [KNB version 10.5063/F1891459 (2019-11-12)](concepts/knb-f1891459.md) — 51 stocks; cited by Connors et al. 2020.
 * [KNB version 10.5063/CR5RR9 (2021-08-12, current)](concepts/knb-cr5rr9.md) — metadata only.
 * [Malick 2020 (Fisheries Oceanography)](concepts/malick-2020.md) — cites F18S4N6X.
-* [Connors et al. 2020 (CJFAS)](concepts/connors-2020.md) — 47 stocks; code on Zenodo.
+* [Connors et al. 2020 (CJFAS)](concepts/connors-2020.md) — 47 stocks; code on Zenodo; the corrected code only on GitHub.
 * [DFO spawner–recruit repository on GitHub (2023–2026)](concepts/dfo-github-2026.md) — no licence, release or DOI.
 
 ## Log

@@ -8,7 +8,7 @@ This folder traces the multistock sockeye spawner–recruit data set from the SF
 2. **2010–2012.** Before its June 2010 workshop, the PSC sends all presenters productivity data for 18 Fraser stocks. For the Cohen Commission, Peterman and Dorner expand that set to 64 sockeye stocks in TR10 (2011), and ESSA reuses it in TR6 (2011). Peterman and Dorner 2012 names the data providers by stock number in its supplement. I found no data deposit for any of them.
 3. **2015.** DFO (Ogden et al.) puts a quality-rated BC database on the Open Data portal and says it replaces the Canadian part of the earlier sets. Ruggerone and Connors analyse 36 of the Peterman and Dorner stocks, with Fraser data from PSC staff, and deposit no data. Malick puts the pink and chum branch on Zenodo under CC0.
 4. **2017–2021.** Brenner (ADF&G), Ruggerone, Connors and NCEAS staff for SASAP deposit merged brood tables on KNB: 48 to 51 stocks, 23 metadata versions and 7 DOIs; CR5RR9 is current. Most sources are agency staff, many of them through Brenner, Ruggerone, Connors and Irvine. None of the five sockeye metadata versions I read names Peterman and Dorner, TR10 or Ogden et al. One DOI in the chain, F1K64G94, resolves to the metadata of another data set.
-5. **2020.** Malick cites F18S4N6X. Connors et al. cite F1891459 and say their data set is updated from Peterman and Dorner 2012.
+5. **2020.** Malick cites F18S4N6X. Connors et al. cite F1891459 and say their data set is updated from Peterman and Dorner 2012. Their correction says the code was archived as version 1.1, but the Zenodo DOI that the paper cites still gives V1.0.0, and the fix is only on GitHub.
 6. **2023–2026.** DFO's GitHub repository reuses the KNB source list and adds newer Alaska tables. It has no licence and no release, and I found no DOI.
 
 ## Files
@@ -32,8 +32,7 @@ The Salmon Knowledge Commons has three relationship types (`supersedes`, `contra
 | Peterman et al. 1998, Pyper et al. 2001 and 2002, Mueter et al. 2002 and its erratum, Dorner et al. 2008 | Abstracts only | Save the PDFs to `~/Downloads` |
 | Mantua et al. 2007, the MALBEC report (NPAFC Doc. 1060) | Nothing; the MALBEC update is known only from Ogden et al. 2015 (p. 1) | Save it to `~/Downloads` or give a URL |
 | The 2010 PSC workshop data and the TR6 database | Both reports in full; neither states a data deposit | Ask PSC staff whether the 2010 workshop files are kept, and Library and Archives Canada whether it holds the Cohen Commission data |
-| Connors et al. 2020 correction, CJFAS 77(12):1977–1978 | Crossref record only | Save it to `~/Downloads` |
 | Ogden et al. Open Data record | Nothing; the report links only the DFO listing | Give the dataset URL, for its identifier and licence |
-| Zenodo 10.5281/zenodo.3813107 | DataCite record only | Say whether to compare its data with F1891459 |
+| Zenodo 10.5281/zenodo.3813107 | DataCite and Zenodo records, and the GitHub comparison of V1.0.0 and V1.1.0 (code files only); the data files were not read | Say whether to compare its data with F1891459 |
 | KNB links to Ogden et al. 2015 and from the DFO GitHub repository | Inferred from the source lists; data files not compared | Say whether to compare the files |
 | Candidate reuses C02–C06 | Titles only | Say which to check |
