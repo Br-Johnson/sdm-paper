@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+* Recorded commit 8a6aa17: Figure 1 now has a best-practice panel. Rewrote C56, U17 and U18, and added U24–U26 (DFO owner of the portal copy, the 2011 working-group recommendation, the current GitHub version). All 26 practice marks match the lineage rows; the GitHub and portal records were read again on 2026-12-11.
+
 * Recorded commit 20f84c8: Figure 1 (C56, U17, U18), Figure 2 panel C and its two new sentences (U19–U22), and the Code Availability sentence (U23). U17 is partly supported: its alt text should say that no public copy of the data was found.
 
 * Recorded commit b711ffc: Supplements S1 and S2 now live in `supplements/`. The build reads that folder, and the card descriptions give the new paths. All Supplement S1 quotes still match.

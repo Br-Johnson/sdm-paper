@@ -206,7 +206,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C56 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported); U03 (supported)",
+   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C56 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported); U03 (supported); U25 (supported)",
    "passages": [
     {
      "section_or_page": "p. 67",
@@ -247,6 +247,10 @@
     {
      "section_or_page": "p. 16",
      "quote": "The latter was necessary in several cases because of the lack of adequate \"meta-data\", i.e., background descriptions of the column headings and quantitative data in spreadsheets"
+    },
+    {
+     "section_or_page": "pp. 4, 66 (Recommendation 2)",
+     "quote": "should create and actively participate in a formal, long-term working group"
     }
    ],
    "passage_located": true,
@@ -306,7 +310,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C56 (supported); C10 (supported)",
+   "supports_claims": "C06 (supported); C56 (supported); C10 (supported); U24 (supported)",
    "passages": [
     {
      "section_or_page": "p. 22",
@@ -315,6 +319,10 @@
     {
      "section_or_page": "p. 22",
      "quote": "a preliminary comparison of the two sets of data demonstrated some major differences"
+    },
+    {
+     "section_or_page": "Open Government Portal record, package_show (organization, owner_org), read 2026-12-11",
+     "quote": "\"org_title_at_publication\": {\"en\": \"Fisheries and Oceans Canada\""
     }
    ],
    "passage_located": true,
@@ -370,7 +378,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C56 (supported); C12 (supported); C14 (supported); U05 (supported); U07 (supported)",
+   "supports_claims": "C06 (supported); C56 (supported); C12 (supported); C14 (supported); U05 (supported); U07 (supported); U26 (supported); U26 (supported); U26 (supported); U26 (supported)",
    "passages": [
     {
      "section_or_page": "README",
@@ -391,6 +399,22 @@
     {
      "section_or_page": "README",
      "quote": "Note that ADF&G retains intellectual property rights to data collected by or for ADF&G"
+    },
+    {
+     "section_or_page": "GitHub API repository record, read 2026-12-11",
+     "quote": "\"license\":null"
+    },
+    {
+     "section_or_page": "README, Data Folders & Files",
+     "quote": "'stock_info' (including stock metadata)"
+    },
+    {
+     "section_or_page": "README; GitHub API: 0 releases, 0 tags",
+     "quote": "Check you are using the most recent release"
+    },
+    {
+     "section_or_page": "README",
+     "quote": "any dissemination of the data provided by ADF&G must credit ADF&G as the source"
     }
    ],
    "passage_located": true,

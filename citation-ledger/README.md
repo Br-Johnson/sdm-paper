@@ -6,7 +6,7 @@ Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement
 
 ## Files
 
-- `claims.csv`: one row for each cited claim in the main text (C01–C56; C36 and C37 left the text in commit 116fb37, and C52 in commit 4e1889d; C20 moved to `appendix-claims.csv`) and for each uncited claim that needs a source or a check (U01–U23; U10 left the text in commit 116fb37; U11, U14 and U15 are supported without a citation of their own; U16 is cited since commit d0f9277; U17–U23 cover the figures' alt text and the new sentences on Figure 2 and in Code Availability, checked against the repository's own data and lineage files). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
+- `claims.csv`: one row for each cited claim in the main text (C01–C56; C36 and C37 left the text in commit 116fb37, and C52 in commit 4e1889d; C20 moved to `appendix-claims.csv`) and for each uncited claim that needs a source or a check (U01–U26; U10 left the text in commit 116fb37; U11, U14 and U15 are supported without a citation of their own; U16 is cited since commit d0f9277; U17–U26 cover the figures' alt text and the new sentences on Figure 2 and in Code Availability, checked against the repository's own data and lineage files). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
 - `evidence.csv`: the supporting passage for each claim and key (25 words or fewer), with its page or section and how much of the source was read.
 - `appendix-claims.csv`: the Table 1 claims (T1-…), the Supplement S1 claims (A1-…) and the Appendix claims (A2-…), each checked against the page it links. C20 is here too, because the main text now links its source instead of citing it.
 - `references.csv`: one row for each `references.bib` entry. It gives whether the entry is cited, its DOI and registry record, metadata that differs from the registry, how much of the source was read, and the APA problem with its fix. `reference-check.json` is the raw registry output.
@@ -30,14 +30,14 @@ Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text (51 C rows, including C20, and 20 U rows) | 70 | 1 | 0 | 2 | – |
+| Main text (51 C rows, including C20, and 23 U rows) | 74 | 0 | 0 | 2 | – |
 | Main text, uncited (U04 and U13) | – | – | – | – | 2 |
 | Table 1 (18) | 18 | 0 | 0 | 0 | – |
 | Supplement S1 (72 A1 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
 | Appendix (25 A2 rows) | 25 | 0 | 0 | 0 | – |
 
-- All 190 manuscript quotes occur in the text at commit 20f84c8 (1 differs only in punctuation).
-- All 206 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- All 193 manuscript quotes occur in the text at commit 8a6aa17 (1 differs only in punctuation).
+- All 212 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
 - Not checked in the main text: C19 (Groot and Margolis, not read) and C20 (the Fraser River Panel application blocks scripts).
 - Still open: A1-2.2a. The Zenodo counts are right, but alone they do not show that public infrastructure "can substantially increase discoverability".
 - U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
@@ -178,9 +178,8 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 **Added or changed on 2026-12-11**
 
-- **C56 (Case Study, Figure 1 caption).** New figure of the dataset's versions (commit 20f84c8). Supported: each cited key is the version it marks, and each mark comes from a row of `dataset-lineage/timeline.csv` or `edges.csv`. Small point: the Ogden et al. point sits at mid-2015 because lineage row T10 gives only the year, though T10 also records a portal release date of 2015-10-29.
-- **U17 (Figure 1 alt text).** Partly supported. "No public copy was found for Peterman and Dorner's 2011 report or 2012 paper" can be read as saying that the report and paper are not public, but both are. Fix: "No public copy of the data was found for Peterman and Dorner's 2011 report or 2012 paper."
-- **U18 (Figure 1 alt text).** Supported: seven KNB DOIs from 2018-08-27, the Zenodo DOI, the GitHub repository with no licence, release or DOI, the five arrows and the five triangles all match the lineage rows. Optional: "held public versions from 2017 to 2021" → "updated its public copy from 2017 to 2021", since KNB still holds them.
+- **C56 (Case Study, Figure 1 caption).** New figure of the dataset's versions (commit 20f84c8), redrawn in commit 8a6aa17 with a panel of the best practices in place in each version. Supported: each cited key is the version it marks, and each mark comes from a row of `dataset-lineage/timeline.csv` or `edges.csv`.
+- **U17, U18 and U24–U26 (Figure 1, practice panel and alt text).** Supported. All 26 practice marks match their lineage rows. The order in which practices were first in place matches the marks (portal 2015, EML and versions 2017, DOI 2018, a paper citing a KNB DOI 2020). The DFO owner comes from the Open Government Portal record, the working-group recommendation from Peterman and Dorner 2011 (Recommendation 2), and the current GitHub facts from its README and API, read on 2026-12-11. The earlier alt-text problem ("no public copy") left the text in commit 8a6aa17.
 - **U19–U22 (Discussion, Figure 2 panel C).** Supported by `data/datacite_salmon_visibility_summary.csv`: 814 of 3,589 records (23%) have no rights or license statement; KNB (447) and EDI (289) give 736 of them (90%); 1,022 (28%) carry a ROR ID. The caption and alt text match the summary and the script.
 - **U23 (Code Availability).** Supported: the lineage script and `dataset-lineage/` are in the repository.
 

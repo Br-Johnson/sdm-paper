@@ -102,3 +102,9 @@ C56,ogden2015,differs and replaces the Canadian component of previously develope
 C56,brenner2017,obsoletes doi:10.5063/F1891459,DataONE system metadata,metadata
 C56,connors2020,This dataset is updated from that described in Peterman and Dorner (2012),p. 944,full text
 C56,pacificsalmonassess2026,"""license"":null",GitHub API repository record,metadata
+U24,ogden2015,"""org_title_at_publication"": {""en"": ""Fisheries and Oceans Canada""","Open Government Portal record, package_show (organization, owner_org), read 2026-12-11",metadata
+U25,peterman2011,"should create and actively participate in a formal, long-term working group","pp. 4, 66 (Recommendation 2)",full text
+U26,pacificsalmonassess2026,"""license"":null","GitHub API repository record, read 2026-12-11",metadata
+U26,pacificsalmonassess2026,'stock_info' (including stock metadata),"README, Data Folders & Files",full text
+U26,pacificsalmonassess2026,Check you are using the most recent release,"README; GitHub API: 0 releases, 0 tags",full text
+U26,pacificsalmonassess2026,any dissemination of the data provided by ADF&G must credit ADF&G as the source,README,full text
