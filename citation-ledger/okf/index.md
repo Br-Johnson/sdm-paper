@@ -15,7 +15,7 @@ Claim-level citation checks for the manuscript in this repository (`index.qmd` a
 * [Coordinated data stewardship](concepts/coordinated-data-stewardship.md) — 9 supported.
 * [Discussion](concepts/discussion.md) — 6 supported, 1 needs citation.
 * [Table 1](concepts/table-1.md) — 17 supported, 1 partly supported.
-* [Appendix 1](concepts/appendix-1.md) — 66 supported, 6 not checked, 1 partly supported.
+* [Appendix 1](concepts/appendix-1.md) — 67 supported, 6 not checked, 1 partly supported.
 * [Appendix 2](concepts/appendix-2.md) — 25 supported.
 
 ## Ledger

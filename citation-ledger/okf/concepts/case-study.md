@@ -33,7 +33,6 @@ sources:
     resource: "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository"
     title: "Northeast Pacific salmon spawner-recruitment repository"
     author: "Pacific-salmon-assess"
-    published: "2026"
   - id: connors2020
     resource: "https://doi.org/10.1139/cjfas-2019-0422"
     title: "Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean"
@@ -107,7 +106,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`peterman2011`](https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF) | fetch (HTTP 200) | yes | p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2); p. 16 | “Data sets from all four agencies suffered in this regard” |
+| [`peterman2011`](https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF) | fetch | yes | p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2); p. 16 | “Data sets from all four agencies suffered in this regard” |
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | Results and discussion; Acknowledgements | “productivity of most central and western Alaskan sockeye populations (regions 11–17) generally either increased or remained stable, rather than decreased” |
 | [`ogden2015`](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf) | fetch (HTTP 200) | yes | p. 22 | “differs and replaces the Canadian component of previously developed productivity databases” |
 | [`brenner2017`](https://doi.org/10.5063/CR5RR9) | datacite record; DOI resolves | yes | EML abstract; broodTableProcessing.Rmd, Reformatting; DataONE system metadata | “reformated and merged brood tables from Alaska, British Columbia, and Washington” |
@@ -122,7 +121,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: Results and discussion; Acknowledgements.
 [^ogden2015]: Ogden et al. (2015). Productivity (recruits-per-spawner) data for sockeye, pink, and chum salmon from British Columbia. Checked at: p. 22.
 [^brenner2017]: Brenner et al. (2017). Sockeye salmon brood tables, northeastern Pacific, 1922–2016. Checked at: EML abstract; broodTableProcessing.Rmd, Reformatting; DataONE system metadata.
-[^pacificsalmonassess2026]: Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository. Checked at: README; GitHub API repository record.
+[^pacificsalmonassess2026]: Northeast Pacific salmon spawner-recruitment repository. Checked at: README; GitHub API repository record.
 [^connors2020]: Connors et al. (2020). Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean. Checked at: Supplement, Table S1, note 1; p. 944.
 [^streamnet-funding]: Funding. Checked at: Funding partners section; NOAA Fisheries section.
 [^kleppmann2017]: Kleppmann (2017). Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems. No passage located.

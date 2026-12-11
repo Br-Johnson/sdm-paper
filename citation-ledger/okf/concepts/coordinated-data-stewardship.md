@@ -15,7 +15,7 @@ sources:
     author: "Bull et al."
     published: "2022"
   - id: ward-surveyjoin-2025
-    resource: "https://doi.org/10.1101/2025.03.14.643022"
+    resource: "https://doi.org/10.7717/peerj.19964"
     title: "surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean"
     author: "Ward et al."
     published: "2025"
@@ -101,7 +101,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
 | [`bull2022`](https://doi.org/10.1093/icesjms/fsac099) | CrossRef | yes | p. 1445 (abstract) | “existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks” |
-| [`ward-surveyjoin-2025`](https://doi.org/10.1101/2025.03.14.643022) | CrossRef | yes | Introduction (PeerJ version) | “Combining data across jurisdictions can help address these challenges” |
+| [`ward-surveyjoin-2025`](https://doi.org/10.7717/peerj.19964) | CrossRef | yes | Introduction (PeerJ version) | “Combining data across jurisdictions can help address these challenges” |
 | [`carroll2020`](https://doi.org/10.5334/dsj-2020-043) | CrossRef | yes | title | “The CARE Principles for Indigenous Data Governance” |
 | [`johnson2024`](https://doi.org/10.23849/npafcb7/6a4ddpde4) | CrossRef | yes | p. 51 | “are moving towards open science and open data” |
 | [`wilkinson2016`](https://doi.org/10.1038/sdata.2016.18) | CrossRef | yes | title | “The FAIR Guiding Principles for scientific data management and stewardship” |

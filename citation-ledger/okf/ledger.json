@@ -65,7 +65,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (NPAFC PDF)",
-   "note": "Add pages 61–76."
+   "note": "Fixed in commit ee6aa0a: pages 61–76."
   },
   {
    "source_id": "marmorek2011",
@@ -84,14 +84,14 @@
     }
    ],
    "passage_located": true,
-   "url": "http://www.cohencommission.ca/",
+   "url": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
    "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
    "fulltext_obtained": true,
    "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "note": "The URL is a homepage that returns HTTP 403 (500 on an earlier check). Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
+   "note": "Fixed in commit ee6aa0a: the URL is the Library and Archives Canada copy. curl cannot check it: the LAC certificate chain includes a self-signed certificate (curl exit 60). The appendix review session opened it in the app's browser on 2026-12-11: a PDF of the right report. Also: Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "peterman2012",
@@ -117,7 +117,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "environm2007",
@@ -250,14 +250,14 @@
     }
    ],
    "passage_located": true,
-   "url": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
+   "url": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
-   "resolution_method": "fetch, status=200",
+   "resolution_method": "fetch of another copy: full text (watershedwatch.ca copy of Cohen Commission Exhibit 748)",
    "fulltext_obtained": true,
    "fulltext_how": "full text (watershedwatch.ca copy of Cohen Commission Exhibit 748)",
-   "note": "The URL is a third-party copy (watershedwatch.ca, Exhibit 748). Use the official Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF"
+   "note": "Fixed in commit ee6aa0a: the URL is the Library and Archives Canada copy. curl cannot check it: the LAC certificate chain includes a self-signed certificate (curl exit 60). The appendix review session opened it in the app's browser on 2026-12-11: a PDF of the right report."
   },
   {
    "source_id": "peterman2012",
@@ -291,7 +291,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "ogden2015",
@@ -360,7 +360,7 @@
   {
    "source_id": "pacificsalmonassess2026",
    "resource": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository",
-   "citation": "Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository",
+   "citation": "Northeast Pacific salmon spawner-recruitment repository",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -397,7 +397,7 @@
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": true,
    "fulltext_how": "README, file tree and commit history (GitHub API)",
-   "note": "The author is a GitHub organization handle, and the repository has no release. Add a retrieval date or a commit (the bib urldate is not rendered)."
+   "note": "Fixed in commit a8de5d8: the year is gone, so apa.csl prints (n.d.) and 'Retrieved December 10, 2026, from' the URL. The author stays the GitHub organization name."
   },
   {
    "source_id": "connors2020",
@@ -548,14 +548,14 @@
    "supports_claims": "",
    "passages": [],
    "passage_located": false,
-   "url": "https://books.google.ca/books?id=I_S0xCME0CYC",
+   "url": "https://openlibrary.org/works/OL18343999W",
    "doi": "",
-   "retrieved_title": "",
+   "retrieved_title": "Pacific salmon life histories",
    "resolution_status": "resolved",
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": false,
    "fulltext_how": "not obtained (book)",
-   "note": "Groot and Margolis are editors: use the bib editor field so APA prints '(Eds.)'; drop the Google Books URL and the note 'Pages: 602'."
+   "note": "Fixed in commit ee6aa0a: the editors render as '(Eds.)'; the Google Books URL and 'Pages: 602' are gone. Title, editors, year and publisher match the Open Library record (ISBN 978-0-7748-0359-5)."
   },
   {
    "source_id": "evans2004",
@@ -666,7 +666,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (NPAFC PDF)",
-   "note": "Add pages 61–76."
+   "note": "Fixed in commit ee6aa0a: pages 61–76."
   },
   {
    "source_id": "marmorek2011",
@@ -685,14 +685,14 @@
     }
    ],
    "passage_located": true,
-   "url": "http://www.cohencommission.ca/",
+   "url": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
    "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
    "fulltext_obtained": true,
    "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "note": "The URL is a homepage that returns HTTP 403 (500 on an earlier check). Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
+   "note": "Fixed in commit ee6aa0a: the URL is the Library and Archives Canada copy. curl cannot check it: the LAC certificate chain includes a self-signed certificate (curl exit 60). The appendix review session opened it in the app's browser on 2026-12-11: a PDF of the right report. Also: Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "wilkinson2016",
@@ -748,7 +748,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "Nature page text (may be partial)",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "carroll2020",
@@ -774,7 +774,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (journal page, fetched again on 2026-12-10; the earlier private copy was a listing page)",
-   "note": "Add the article number: Data Science Journal, 19, Article 43."
+   "note": "Fixed in commit ee6aa0a: renders '19, Article 43' (pages = {Article 43}, because pandoc maps no bib field to CSL number for an article). Also: Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "eartheconomics2021",
@@ -800,7 +800,7 @@
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": true,
    "fulltext_how": "full text (PSC PDF)",
-   "note": "The URL is a fragile PSC 'preview_files' address with a hash. Use a stable report page if PSC has one."
+   "note": "Braces fixed in commit ee6aa0a. Still open: the URL is a fragile PSC 'preview_files' address with a hash; no stable report page is known."
   },
   {
    "source_id": "ween2013",
@@ -826,7 +826,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (MDPI PDF)",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "cannon2024",
@@ -964,7 +964,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (published version, Bournemouth University repository copy, eprints.bournemouth.ac.uk/39392)",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "peterman2012",
@@ -990,7 +990,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "eartheconomics2021",
@@ -1016,7 +1016,7 @@
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": true,
    "fulltext_how": "full text (PSC PDF)",
-   "note": "The URL is a fragile PSC 'preview_files' address with a hash. Use a stable report page if PSC has one."
+   "note": "Braces fixed in commit ee6aa0a. Still open: the URL is a fragile PSC 'preview_files' address with a hash; no stable report page is known."
   },
   {
    "source_id": "bull2022",
@@ -1042,11 +1042,11 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (published version, Bournemouth University repository copy, eprints.bournemouth.ac.uk/39392)",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "ward-surveyjoin-2025",
-   "resource": "https://doi.org/10.1101/2025.03.14.643022",
+   "resource": "https://doi.org/10.7717/peerj.19964",
    "citation": "Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
@@ -1065,14 +1065,14 @@
     }
    ],
    "passage_located": true,
-   "url": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
-   "doi": "10.1101/2025.03.14.643022",
-   "retrieved_title": "’ surveyjoin ’: A Standardized Database of Fisheries Bottom Trawl Surveys in the Northeast Pacific Ocean",
+   "url": "https://doi.org/10.7717/peerj.19964",
+   "doi": "10.7717/peerj.19964",
+   "retrieved_title": "surveyjoin: a standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts",
-   "note": "Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
+   "note": "Fixed in commit ee6aa0a: cites the published PeerJ article, 13, Article e19964 (Crossref match, 3 September 2025). The ledger already quotes the PeerJ text."
   },
   {
    "source_id": "carroll2020",
@@ -1098,7 +1098,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (journal page, fetched again on 2026-12-10; the earlier private copy was a listing page)",
-   "note": "Add the article number: Data Science Journal, 19, Article 43."
+   "note": "Fixed in commit ee6aa0a: renders '19, Article 43' (pages = {Article 43}, because pandoc maps no bib field to CSL number for an article). Also: Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "johnson2024",
@@ -1124,7 +1124,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (NPAFC PDF)",
-   "note": "Add pages 51–60."
+   "note": "Fixed in commit ee6aa0a: pages 51–60."
   },
   {
    "source_id": "wilkinson2016",
@@ -1210,7 +1210,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (the PDF that Brett saved); Emerald blocks scripts",
-   "note": "Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'."
+   "note": "Fixed in commit ee6aa0a: the subtitle is added."
   },
   {
    "source_id": "carroll-2021-operationalizing-care-fair",
@@ -1236,7 +1236,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (JATS XML)",
-   "note": "Add issue and article number: Scientific Data, 8(1), Article 108."
+   "note": "Fixed in commit ee6aa0a: renders '8(1), Article 108'."
   },
   {
    "source_id": "gbif-2020-sensitive-species-best-practices",
@@ -1370,7 +1370,7 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
-   "note": ""
+   "note": "Fixed in commit ee6aa0a: braces now protect the proper nouns in the title, so a newer pandoc keeps their capitals (Quarto 1.x with pandoc 3.6.3 already kept them)."
   },
   {
    "source_id": "peng2018",
@@ -1426,11 +1426,11 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (Zenodo author copy)",
-   "note": "Capitalize the first word after the colon: 'A federal Canadian perspective'."
+   "note": "Fixed in commit ee6aa0a: 'A federal Canadian perspective' now has a capital after the colon, and braces protect 'Canadian'."
   },
   {
    "source_id": "ward-surveyjoin-2025",
-   "resource": "https://doi.org/10.1101/2025.03.14.643022",
+   "resource": "https://doi.org/10.7717/peerj.19964",
    "citation": "Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
@@ -1445,14 +1445,14 @@
     }
    ],
    "passage_located": true,
-   "url": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
-   "doi": "10.1101/2025.03.14.643022",
-   "retrieved_title": "’ surveyjoin ’: A Standardized Database of Fisheries Bottom Trawl Surveys in the Northeast Pacific Ocean",
+   "url": "https://doi.org/10.7717/peerj.19964",
+   "doi": "10.7717/peerj.19964",
+   "retrieved_title": "surveyjoin: a standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts",
-   "note": "Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
+   "note": "Fixed in commit ee6aa0a: cites the published PeerJ article, 13, Article e19964 (Crossref match, 3 September 2025). The ledger already quotes the PeerJ text."
   },
   {
    "source_id": "volk2014",
@@ -2928,6 +2928,32 @@
    "note": ""
   },
   {
+   "source_id": "doi-org-10-5281-zenodo-22668714",
+   "resource": "https://doi.org/10.5281/zenodo.22668714",
+   "citation": "Web page linked from the manuscript: doi.org/10.5281/zenodo.22668714",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.3e (supported)",
+   "passages": [
+    {
+     "section_or_page": "Zenodo records API, record 22668715 (concept DOI 10.5281/zenodo.22668714; published 2026-09-09)",
+     "quote": "Pacific-salmon-assess/Yukon-Chinook-stock-assessment-2025: 2025 CSAS Research Document archive"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.5281/zenodo.22668714",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
    "source_id": "github-com-pacific-salmon-assess-yukon-chinook-s",
    "resource": "https://github.com/Pacific-salmon-assess/Yukon-Chinook-stock-assessment-2025",
    "citation": "Web page linked from the manuscript: github.com/Pacific-salmon-assess/Yukon-Chinook-stock-assessment-2025",
@@ -3136,9 +3162,9 @@
    "note": ""
   },
   {
-   "source_id": "npafc-org-wp-content-uploads-public-documents-bu",
-   "resource": "https://www.npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf",
-   "citation": "Web page named in the manuscript: npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf",
+   "source_id": "doi-org-10-21966-81jn-6p63",
+   "resource": "https://doi.org/10.21966/81jn-6p63",
+   "citation": "Web page linked from the manuscript: doi.org/10.21966/81jn-6p63",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -3152,7 +3178,7 @@
     }
    ],
    "passage_located": true,
-   "url": "https://www.npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf",
+   "url": "https://doi.org/10.21966/81jn-6p63",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
@@ -3594,9 +3620,9 @@
    "note": ""
   },
   {
-   "source_id": "go-fair-org-fair-principles",
-   "resource": "https://www.go-fair.org/fair-principles/",
-   "citation": "Web page linked from the manuscript: go-fair.org/fair-principles/",
+   "source_id": "gofair-foundation-fair-principles",
+   "resource": "https://www.gofair.foundation/fair-principles",
+   "citation": "Web page linked from the manuscript: gofair.foundation/fair-principles",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -3610,7 +3636,7 @@
     }
    ],
    "passage_located": true,
-   "url": "https://www.go-fair.org/fair-principles/",
+   "url": "https://www.gofair.foundation/fair-principles",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
@@ -4109,9 +4135,9 @@
    "note": ""
   },
   {
-   "source_id": "interaction-design-org-literature-topics-user-ce",
-   "resource": "https://www.interaction-design.org/literature/topics/user-centered-design",
-   "citation": "Web page linked from the manuscript: interaction-design.org/literature/topics/user-centered-design",
+   "source_id": "ixdf-org-literature-topics-user-centered-design",
+   "resource": "https://ixdf.org/literature/topics/user-centered-design",
+   "citation": "Web page linked from the manuscript: ixdf.org/literature/topics/user-centered-design",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -4125,7 +4151,7 @@
     }
    ],
    "passage_located": true,
-   "url": "https://www.interaction-design.org/literature/topics/user-centered-design",
+   "url": "https://ixdf.org/literature/topics/user-centered-design",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",

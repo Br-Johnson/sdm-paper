@@ -9,9 +9,9 @@ generated:
   by: claude-code/2026-12-10
   at: 2026-12-10T00:00:00Z
 sources:
-  - id: go-fair-org-fair-principles
-    resource: "https://www.go-fair.org/fair-principles/"
-    title: "Web page linked from the manuscript: go-fair.org/fair-principles/"
+  - id: gofair-foundation-fair-principles
+    resource: "https://www.gofair.foundation/fair-principles"
+    title: "Web page linked from the manuscript: gofair.foundation/fair-principles"
   - id: gida-global-org-careprinciples
     resource: "https://www.gida-global.org/careprinciples"
     title: "Web page linked from the manuscript: gida-global.org/careprinciples"
@@ -69,9 +69,9 @@ sources:
   - id: pnamp-org-event-workshop-fishing-for-clarity-kno
     resource: "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/"
     title: "Web page linked from the manuscript: pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizat"
-  - id: interaction-design-org-literature-topics-user-ce
-    resource: "https://www.interaction-design.org/literature/topics/user-centered-design"
-    title: "Web page linked from the manuscript: interaction-design.org/literature/topics/user-centered-design"
+  - id: ixdf-org-literature-topics-user-centered-design
+    resource: "https://ixdf.org/literature/topics/user-centered-design"
+    title: "Web page linked from the manuscript: ixdf.org/literature/topics/user-centered-design"
   - id: salmon-data-mobilization-github-io-salmon-domain
     resource: "https://salmon-data-mobilization.github.io/salmon-domain-ontology/"
     title: "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-domain-ontology/"
@@ -99,7 +99,7 @@ How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), check
 
 ## Claims
 
-* **A2-01, supported.** The paper says: "FAIR Data Principles". Linked page, page title (after redirects): "FAIR | GO FAIR Foundation".[^go-fair-org-fair-principles] Note: Note: update the link to https://www.gofair.foundation/fair-principles.
+* **A2-01, supported.** The paper says: "FAIR Data Principles". Linked page, page title (after redirects): "FAIR | GO FAIR Foundation".[^gofair-foundation-fair-principles] Note: Changed in commit b9eb393: the link now goes straight to the redirect target.
 * **A2-02, supported.** The paper says: "CARE Principles for Indigenous Data Governance". Linked page, page title: "The CARE Principles for Indigenous Data Governance".[^gida-global-org-careprinciples] Note: Fixed in commit b9eb393: the link now goes to the CARE principles page (HTTP 200).
 * **A2-03, supported.** The paper says: "FAIR Guiding Principles [@wilkinson2016]". Linked page, page title (after redirects): "The FAIR Guiding Principles for scientific data management and stewardship".[^doi-org-10-1038-sdata-2016-18]
 * **A2-04, supported.** The paper says: "Indigenous Data Governance [@carroll2020]". Linked page, page title (after redirects): "The CARE Principles for Indigenous Data Governance".[^doi-org-10-5334-dsj-2020-043] Note: Changed in commit f87714e from Carroll et al. (2019) to Carroll et al. (2020). Optional: make the link text 'CARE Principles for Indigenous Data Governance', the paper's title.
@@ -119,7 +119,7 @@ How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), check
 * **A2-18, supported.** The paper says: "DataCite REST API". Linked page, page title (after redirects): "DataCite REST API".[^support-datacite-org-docs-api]
 * **A2-19, supported.** The paper says: "Research Data Alliance Salmon Research and Monitoring Interest Group". Linked page, page title (after redirects): "Salmon Research and Monitoring IG Members".[^rd-alliance-org-groups-salmon-research-and-monit-2] Note: Note: redirects (302) to the group's member list.
 * **A2-20, supported.** The paper says: "Pacific Northwest Aquatic Monitoring Partnership and American Fisheries Society 'Fishing for Clarity' workshop". Linked page, page title (after redirects): "WA-BC AFS Workshop - Fishing for Clarity: Knowledge Modeling to Support Cross-Organizational Collaboration".[^pnamp-org-event-workshop-fishing-for-clarity-kno]
-* **A2-21, supported.** The paper says: "User-centered design reference (Interaction Design Foundation)". Linked page, page title (after redirects): "What is User Centered Design (UCD)? — updated 2026 | IxDF".[^interaction-design-org-literature-topics-user-ce] Note: Note: update the link to https://ixdf.org/literature/topics/user-centered-design.
+* **A2-21, supported.** The paper says: "User-centered design reference (Interaction Design Foundation)". Linked page, page title (after redirects): "What is User Centered Design (UCD)? — updated 2026 | IxDF".[^ixdf-org-literature-topics-user-centered-design] Note: Changed in commit b9eb393: the link now goes straight to the redirect target.
 * **A2-22, supported.** The paper says: "Salmon Domain Ontology". Linked page, ontology documentation page (WIDOCO), version 0.0.3: "Salmon Domain Ontology: Overview".[^salmon-data-mobilization-github-io-salmon-domain] Note: Added in commit 69d2f01.
 * **A2-23, supported.** The paper says: "Salmon Data Package specification". Linked page, repository description: "A salmon data specific profile of the Frictionless Data Package specification".[^github-com-salmon-data-mobilization-smn-data-pkg] Note: Added in commit 69d2f01.
 * **A2-24, supported.** The paper says: "metasalmon R package". Linked page, page title: "metasalmon: Salmon Data Package Utilities".[^salmon-data-mobilization-github-io-metasalmon] Note: Added in commit 69d2f01.
@@ -131,7 +131,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`go-fair-org-fair-principles`](https://www.go-fair.org/fair-principles/) | fetch (HTTP 200) | yes | page title (after redirects) | “FAIR \| GO FAIR Foundation” |
+| [`gofair-foundation-fair-principles`](https://www.gofair.foundation/fair-principles) | fetch (HTTP 200) | yes | page title (after redirects) | “FAIR \| GO FAIR Foundation” |
 | [`gida-global-org-careprinciples`](https://www.gida-global.org/careprinciples) | fetch (HTTP 200) | yes | page title | “The CARE Principles for Indigenous Data Governance” |
 | [`doi-org-10-1038-sdata-2016-18`](https://doi.org/10.1038/sdata.2016.18) | CrossRef | yes | page title (after redirects) | “The FAIR Guiding Principles for scientific data management and stewardship” |
 | [`doi-org-10-5334-dsj-2020-043`](https://doi.org/10.5334/dsj-2020-043) | CrossRef | yes | page title (after redirects) | “The CARE Principles for Indigenous Data Governance” |
@@ -151,13 +151,13 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`support-datacite-org-docs-api`](https://support.datacite.org/docs/api) | fetch (HTTP 200) | yes | page title (after redirects) | “DataCite REST API” |
 | [`rd-alliance-org-groups-salmon-research-and-monit-2`](https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/) | fetch (HTTP 200) | yes | page title (after redirects) | “Salmon Research and Monitoring IG Members” |
 | [`pnamp-org-event-workshop-fishing-for-clarity-kno`](https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/) | fetch (HTTP 200) | yes | page title (after redirects) | “WA-BC AFS Workshop - Fishing for Clarity: Knowledge Modeling to Support Cross-Organizational Collaboration” |
-| [`interaction-design-org-literature-topics-user-ce`](https://www.interaction-design.org/literature/topics/user-centered-design) | fetch (HTTP 200) | yes | page title (after redirects) | “What is User Centered Design (UCD)? — updated 2026 \| IxDF” |
+| [`ixdf-org-literature-topics-user-centered-design`](https://ixdf.org/literature/topics/user-centered-design) | fetch (HTTP 200) | yes | page title (after redirects) | “What is User Centered Design (UCD)? — updated 2026 \| IxDF” |
 | [`salmon-data-mobilization-github-io-salmon-domain`](https://salmon-data-mobilization.github.io/salmon-domain-ontology/) | fetch (HTTP 200) | yes | ontology documentation page (WIDOCO), version 0.0.3 | “Salmon Domain Ontology: Overview” |
 | [`github-com-salmon-data-mobilization-smn-data-pkg`](https://github.com/salmon-data-mobilization/smn-data-pkg) | fetch (HTTP 200) | yes | repository description | “A salmon data specific profile of the Frictionless Data Package specification” |
 | [`salmon-data-mobilization-github-io-metasalmon`](https://salmon-data-mobilization.github.io/metasalmon/) | fetch (HTTP 200) | yes | page title | “metasalmon: Salmon Data Package Utilities” |
 | [`salmon-data-mobilization-github-io-salmon-data-s`](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) | fetch (HTTP 200) | yes | page title | “Salmon Data Standards Workshop: Summary and Setup” |
 
-[^go-fair-org-fair-principles]: Web page, https://www.go-fair.org/fair-principles/. Checked at: page title (after redirects).
+[^gofair-foundation-fair-principles]: Web page, https://www.gofair.foundation/fair-principles. Checked at: page title (after redirects).
 [^gida-global-org-careprinciples]: Web page, https://www.gida-global.org/careprinciples. Checked at: page title.
 [^doi-org-10-1038-sdata-2016-18]: Web page, https://doi.org/10.1038/sdata.2016.18. Checked at: page title (after redirects).
 [^doi-org-10-5334-dsj-2020-043]: Web page, https://doi.org/10.5334/dsj-2020-043. Checked at: page title (after redirects).
@@ -177,7 +177,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^support-datacite-org-docs-api]: Web page, https://support.datacite.org/docs/api. Checked at: page title (after redirects).
 [^rd-alliance-org-groups-salmon-research-and-monit-2]: Web page, https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/. Checked at: page title (after redirects).
 [^pnamp-org-event-workshop-fishing-for-clarity-kno]: Web page, https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/. Checked at: page title (after redirects).
-[^interaction-design-org-literature-topics-user-ce]: Web page, https://www.interaction-design.org/literature/topics/user-centered-design. Checked at: page title (after redirects).
+[^ixdf-org-literature-topics-user-centered-design]: Web page, https://ixdf.org/literature/topics/user-centered-design. Checked at: page title (after redirects).
 [^salmon-data-mobilization-github-io-salmon-domain]: Web page, https://salmon-data-mobilization.github.io/salmon-domain-ontology/. Checked at: ontology documentation page (WIDOCO), version 0.0.3.
 [^github-com-salmon-data-mobilization-smn-data-pkg]: Web page, https://github.com/salmon-data-mobilization/smn-data-pkg. Checked at: repository description.
 [^salmon-data-mobilization-github-io-metasalmon]: Web page, https://salmon-data-mobilization.github.io/metasalmon/. Checked at: page title.

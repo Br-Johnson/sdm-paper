@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+* Recorded commits b9eb393 and ee6aa0a from the appendix review session. Added A1-5.3e (the Yukon Chinook Zenodo archive, supported) and gave A1-6.4b and A2-01 and A2-21 their new links. Problems 15–22 and 25 are closed (22 by commit a8de5d8 too), and 23 is closed in part. Ran the reference check again after the bib changes and added the Open Library record for Groot and Margolis, whose URL is gone.
+
 * Recorded commit ce40088: C51 (Evans 2004, shared language) is supported; C52 (Kleppmann 2017, derived data) is not checked, because the book is closed and O'Reilly blocks scripts; T1-18 (SSSOM link) is partly supported, because the page says "Ontology Mappings". Synced 19 appendix rows with commit b9eb393, which applied the ledger fixes; A1-2.2a stays partly supported. Checked the four proposed sources (Conant and Ashby, Meadows, Gruber, Ostrom) and the four reference-to-link swaps; verdicts are in the README.
 
 ## 2026-12-10

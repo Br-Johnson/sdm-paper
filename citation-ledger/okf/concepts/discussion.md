@@ -25,7 +25,7 @@ sources:
     author: "Roche et al."
     published: "2020"
   - id: ward-surveyjoin-2025
-    resource: "https://doi.org/10.1101/2025.03.14.643022"
+    resource: "https://doi.org/10.7717/peerj.19964"
     title: "surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean"
     author: "Ward et al."
     published: "2025"
@@ -74,7 +74,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | OpenAlex, 2026-12-10 | “cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101” |
 | [`peng2018`](https://doi.org/10.5334/dsj-2018-015) | CrossRef | yes | Enterprise Scientific Data Stewardship Framework; Table 3 | “These stewards are domain subject matter experts (SMEs) with an ethos of continuously improving institutional data assets that were initially produced by others (Table 3)” |
 | [`roche2020`](https://doi.org/10.1139/facets-2020-0008) | CrossRef | yes | PDF p. 14; PDF p. 13 | “Two key recommendations of the Data Strategy Roadmap are the launch of a digital academy to develop digital and data skills of existing employees and the appointment of a Government of Canada Chief Data Steward to help coordinate decisions” |
-| [`ward-surveyjoin-2025`](https://doi.org/10.1101/2025.03.14.643022) | CrossRef | yes | Introduction | “Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys” |
+| [`ward-surveyjoin-2025`](https://doi.org/10.7717/peerj.19964) | CrossRef | yes | Introduction | “Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys” |
 | [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | p. 892; p. 887 | “Traditional natural resource coursework focuses on ecological principles, minimally preparing students for the sophisticated and rapidly evolving data management and software tools” |
 | [`gomes2022`](https://doi.org/10.1098/rspb.2022.1113) | CrossRef | yes | Disincentives: Scooping | “Giving disproportionate credit to new analyses, rather than new data collection efforts is limiting our knowledge” |
 

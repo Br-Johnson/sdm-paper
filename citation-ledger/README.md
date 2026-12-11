@@ -31,13 +31,12 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 | Main text, cited (48 C rows and 12 U rows) | 57 | 0 | 0 | 3 | – |
 | Main text, uncited (U04 and U13) | – | – | – | – | 2 |
 | Table 1 (18) | 17 | 1 | 0 | 0 | – |
-| Appendix 1 (71 rows, plus C41 and C42) | 66 | 1 | 0 | 6 | – |
+| Appendix 1 (72 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
 | Appendix 2 (25) | 25 | 0 | 0 | 0 | – |
 
-- All 178 manuscript quotes occur in the text at commit ce40088 (1 differs only in punctuation).
-- All 193 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- All 179 manuscript quotes occur in the text at commit a8de5d8 (1 differs only in punctuation).
+- All 194 quoted source passages occur in the cached source texts (19 only after punctuation and spacing are normalized).
 - Not checked in the main text: C19 (Groot and Margolis, not read), C20 (the PSC app blocks scripts) and C52 (Kleppmann 2017: no copy of the book).
-- Still open in Table 1 and the appendices: T1-18 (SSSOM's name: the linked page says "Ontology Mappings") and A1-2.2a (the Zenodo counts are right, but alone they do not show "substantially increase discoverability").
 - U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
@@ -194,57 +193,28 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 **Table 1 and the appendices: wrong facts and broken links**
 
-15. **A1-6.1a.** Text: "All data accessible through the NPAFC data catalog are licensed under Creative Commons Attribution 4.0".
-    - Problem: 87 of 89 datasets have this licence. The other 2 are CC0.
-    - Fix: "Nearly all…".
-16. **A1-6.4a and A1-6.4b.**
-    - Problem: "Highlights of the 2022 International Year of the Salmon Pan-Pacific Winter Expedition" is the title of one article in NPAFC Bulletin 7, not the title of the Bulletin. Also, "began citing datasets" is not shown.
-    - Fix: replace the sentence with the wording in the CSV.
-17. **A1-4.3d.** Text: "The Fish Passage Center has defined metadata that can be used across" ODFW and WDFW.
-    - Problem: the Fish Passage Center publishes one metadata document for its compiled counts.
-18. **Broken links.**
-    - A1-5.2a and A1-6.2a: the NPAFC dataset link with `?local=en` returns HTTP 404. Drop `?local=en`.
-    - A1-5.3c (`bookdown.org/salmonwatersheds/1_nuseds_collation/`) returns HTTP 403. Use the GitHub Pages copy.
-    - A2-02 (`gida-global.org/care`) returns HTTP 404. Use `gida-global.org/careprinciples`.
-19. **Wording fixes for partly supported rows:**
-    - A1-1.2a (the NWIFC site);
-    - A1-1.4a (InPort roles);
-    - A1-2.1a (the OBIS dataset);
-    - A1-2.3a (DFO hosting guidance);
-    - A1-4.1a (the PSF submission form);
-    - A1-6.4c (the concept DOI against version 3);
-    - A1-7.1b and A2-25: the workshop page is titled "Salmon Data Standards Workshop", not "Salmon Data Integration Workshop". Use the page's name in both places, or rename the lesson;
-    - A2-04 (optional): make the link text "CARE Principles for Indigenous Data Governance", the title of Carroll et al. 2020.
+15–19 are closed. Commit b9eb393 applied the proposed wording for each row (A1-1.2a, A1-1.4a, A1-2.1a, A1-2.3a, A1-4.1a, A1-4.3d, A1-5.2a, A1-5.3c, A1-6.1a, A1-6.2a, A1-6.4a–c, A1-7.1b, A2-02 and A2-25), and the ledger marks each one supported. A2-04 needed no change. The same commit also added the Yukon Chinook Zenodo example (A1-5.3e, supported) and the IYS dataset DOI (A1-6.4b), linked A2-01 and A2-21 straight to their redirect targets, and marked the Salmon Domain Ontology, the Salmon Data Package and metasalmon "in development".
+
+- Still open: **A1-2.2a.** The Zenodo counts are right (764 views and 359 downloads), but without a comparison they do not show that public infrastructure "can substantially increase discoverability". Fix: "…, illustrating how established public data infrastructure can make a dataset discoverable and reused."
+- Still open: **T1-18.** The linked SSSOM page is titled "A Simple Standard for Sharing Ontology Mappings". Fix: change "Ontological" to "Ontology".
 
 **Metadata and APA 7** (details in `references.csv`)
 
-20. **`ward_surveyjoin_2025`.** It cites the bioRxiv preprint, but the paper is now published.
-    - Fix: cite PeerJ 13, e19964, https://doi.org/10.7717/peerj.19964.
-21. **Missing parts of references:**
-    - Montenegro 2019: the subtitle is missing (": The TK labels as a tool to promote Indigenous data sovereignty");
-    - Diack et al. 2024: pages 61–76;
-    - Johnson et al. 2024: pages 51–60;
-    - Carroll et al. 2020: Article 43;
-    - Carroll et al. 2021: 8(1), Article 108.
-22. **Format problems:**
-    - Groot and Margolis: mark them as editors ("(Eds.)"), and drop the Google Books URL and "Pages: 602";
-    - `pacificsalmonassess2026`: the author is a GitHub organization handle, and the repository has no release. Name a commit, or add a retrieval date. Its `urldate` does not render, because `apa.csl` prints a retrieval date only for an entry with no date.
-23. **Fragile URLs:**
-    - the Marmorek URL returns HTTP 500, and Peterman and Dorner 2011 points to a third-party copy. Library and Archives Canada keeps both reports, and `references.csv` gives the URLs;
-    - Earth Economics points to a PSC "preview_files" address.
-24. **Uncited bib entries.** 20 of the 58 entries in `references.bib` are not cited, so they do not render. Commit 57fc597 added 7 of them, and Inman 2021 and GO FAIR are among those. Some fit a gap, but each one costs a reference slot:
+Commits ee6aa0a and a8de5d8 applied 20, 21, 22 and 25 in full, and 23 in part. The reference check was run again afterwards: the only differences left are format-only ("Article 43" against the registry's "43"), and the DataCite records for the two NPAFC articles have no pages.
+
+20. **`ward_surveyjoin_2025`.** Closed: the bib cites PeerJ 13, Article e19964.
+21. **Missing parts of references.** Closed: the Montenegro subtitle, the Diack and Johnson page ranges and the Carroll article numbers are in. Pandoc maps no bib field to the CSL article number, so the article numbers are in `pages = {Article N}`.
+22. **Format problems.**
+    - Groot and Margolis: closed. They are editors, and the URL and page count are gone. The Open Library record matches.
+    - `pacificsalmonassess2026`: closed in commit a8de5d8. The year is gone, so the reference shows (n.d.) and "Retrieved December 10, 2026, from" the repository URL, the APA 7 form for a source that changes and has no archived version. The author stays the GitHub organization name, as the repository shows it.
+23. **Fragile URLs.**
+    - Marmorek et al. 2011 and Peterman and Dorner 2011: closed. Both point to the Library and Archives Canada copies. curl cannot check them (a self-signed certificate in the chain), so the appendix review session opened both in the app's browser: each is a PDF of the right report.
+    - Still open: Earth Economics points to a PSC "preview_files" address. No stable URL is known.
+24. **Uncited bib entries.** 20 of the 59 entries in `references.bib` are not cited, so they do not render. Commit 57fc597 added 7 of them, and Inman 2021 and GO FAIR are among those. Some fit a gap, but each one costs a reference slot:
     - `fnigc_ocap_2022`: the CARE sentence;
     - `data_citation_synthesis_group_2014_jddcp` and `cousijn2018`: Table 1, "Encourage dataset citation".
-25. **Lowercased proper nouns (found 2026-12-10).** Rendered with pandoc and `apa.csl`, 8 titles lose capitals because the bib has no braces around their proper nouns. Add braces, for example `{Atlantic}`:
-    - `bull2022`: "atlantic salmon";
-    - `carroll2020` and `jennings2023a`: "indigenous data governance";
-    - `ween2013`: "indigenous rights";
-    - `eartheconomics2021`: "pacific salmon to tribes and first nations";
-    - `marmorek2011`: "Cohen commission technical report 6: Fraser river";
-    - `peterman2012`: "western north america";
-    - `roche2020`: "federal canadian perspective".
+25. **Lowercased proper nouns.** Closed: braces protect the proper nouns in all 8 titles, and Roche et al. 2020 has a capital after the colon. Quarto's own pandoc (3.6.3) already kept the capitals; the braces protect the titles from a later pandoc (3.11 lowercases them). With pandoc 3.11, Wilkinson et al. 2016 renders "The FAIR guiding principles…", which is correct APA sentence case.
 
-Problems 15–25 went to the appendix review session on 2026-12-10, with the exact fixes, in `appendix-and-reference-fixes-2026-12-10.md` in the shared notes folder.
 
 ## Papers the manuscript should consider citing
 

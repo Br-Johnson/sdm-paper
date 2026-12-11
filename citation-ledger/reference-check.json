@@ -77,7 +77,8 @@
     "relation": []
    },
    "mismatches": [
-    "volume in bib ('7') but not in registry record"
+    "volume in bib ('7') but not in registry record",
+    "page in bib ('51-60') but not in registry record"
    ]
   },
   {
@@ -121,11 +122,11 @@
    ],
    "bib_type": "report",
    "doi": null,
-   "url": "http://www.cohencommission.ca/",
+   "url": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF",
    "registry": null,
    "mismatches": [],
-   "url_status": 403,
-   "url_final": "http://www.cohencommission.ca/"
+   "url_status": "error: curl exit 60: curl: (60) SSL certificate problem: self signed certificate in certificate chain\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the",
+   "url_final": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "key": "wilkinson2016",
@@ -440,11 +441,16 @@
    ],
    "bib_type": "book",
    "doi": null,
-   "url": "https://books.google.ca/books?id=I_S0xCME0CYC",
-   "registry": null,
+   "url": "https://openlibrary.org/works/OL18343999W",
+   "registry": {
+    "registry": "openlibrary",
+    "title": "Pacific salmon life histories",
+    "publisher": "UBC Press",
+    "isbn_13": "9780774803595"
+   },
    "mismatches": [],
    "url_status": 200,
-   "url_final": "https://books.google.ca/books?id=I_S0xCME0CYC"
+   "note": "added by hand on 2026-12-11 from the Open Library record (editors C. Groot and L. Margolis, 1991)"
   },
   {
    "key": "inman2021",
@@ -562,7 +568,8 @@
     "relation": []
    },
    "mismatches": [
-    "volume in bib ('7') but not in registry record"
+    "volume in bib ('7') but not in registry record",
+    "page in bib ('61-76') but not in registry record"
    ]
   },
   {
@@ -813,16 +820,16 @@
    "cited_in": [
     "index.qmd"
    ],
-   "bib_type": "(none)",
-   "doi": "10.1101/2025.03.14.643022",
-   "url": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
+   "bib_type": "article-journal",
+   "doi": "10.7717/peerj.19964",
+   "url": "https://doi.org/10.7717/peerj.19964",
    "doi_resolves": true,
-   "doi_target": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
+   "doi_target": "https://peerj.com/articles/19964",
    "registry": {
     "registry": "crossref",
-    "type": "posted-content",
-    "title": "’\n                  <i>surveyjoin</i>\n                  ’: A Standardized Database of Fisheries Bottom Trawl Surveys in the Northeast Pacific Ocean",
-    "container": "",
+    "type": "journal-article",
+    "title": "<i>surveyjoin</i>: a standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
+    "container": "PeerJ",
     "authors": [
      "ward",
      "english",
@@ -840,21 +847,21 @@
     "author_count": 12,
     "year_issued": 2025,
     "year_print": null,
-    "year_online": null,
-    "volume": null,
+    "year_online": 2025,
+    "volume": "13",
     "issue": null,
-    "page": null,
-    "publisher": "openRxiv",
+    "page": "e19964",
+    "publisher": "PeerJ",
     "license": [
-     "http://creativecommons.org/licenses/by/4.0/"
+     "https://creativecommons.org/publicdomain/zero/1.0/"
     ],
     "has_abstract": true,
     "update_to": [],
     "relation": []
    },
-   "mismatches": [],
-   "url_status": 403,
-   "url_final": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022"
+   "mismatches": [
+    "page: bib 'Article e19964', registry 'e19964'"
+   ]
   },
   {
    "key": "noauthor_fraser_2025",
@@ -917,7 +924,7 @@
     "relation": []
    },
    "mismatches": [
-    "page missing in bib (registry '43')"
+    "page: bib 'Article 43', registry '43'"
    ]
   },
   {
@@ -953,9 +960,7 @@
     "update_to": [],
     "relation": []
    },
-   "mismatches": [
-    "title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty'"
-   ]
+   "mismatches": []
   },
   {
    "key": "LocalContexts2025",
@@ -1139,7 +1144,7 @@
     "relation": []
    },
    "mismatches": [
-    "issue missing in bib (registry '1')"
+    "page: bib 'Article 108', registry '108'"
    ],
    "url_status": 200,
    "url_final": "https://www.nature.com/articles/s41597-021-00892-0?error=cookies_not_supported&code=2a70954b-a01e-4dc4-904f-00af3df982df"
@@ -1400,11 +1405,11 @@
    ],
    "bib_type": "report",
    "doi": null,
-   "url": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
+   "url": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF",
    "registry": null,
    "mismatches": [],
-   "url_status": 200,
-   "url_final": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf"
+   "url_status": "error: curl exit 60: curl: (60) SSL certificate problem: self signed certificate in certificate chain\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the",
+   "url_final": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF"
   },
   {
    "key": "ogden2015",
