@@ -211,20 +211,27 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
     - Montenegro 2019: the subtitle is missing (": The TK labels as a tool to promote Indigenous data sovereignty");
     - Diack et al. 2024: pages 61–76;
     - Johnson et al. 2024: pages 51–60;
-    - Inman et al. 2021: Article 26;
     - Carroll et al. 2020: Article 43;
     - Carroll et al. 2021: 8(1), Article 108.
 22. **Format problems:**
     - Groot and Margolis: mark them as editors ("(Eds.)"), and drop the Google Books URL and "Pages: 602";
-    - GO FAIR: remove "Web page." and update the URL to www.gofair.foundation. The page has no date, so it needs a retrieval date, but the access date is in a bib note, which does not render. Move the date to `urldate`;
-    - Roche et al.: capitalize the word after the colon;
     - `pacificsalmonassess2026`: the author is a GitHub organization handle, and the repository has no release. Name a commit, or add a retrieval date. Its `urldate` does not render, because `apa.csl` prints a retrieval date only for an entry with no date.
 23. **Fragile URLs:**
     - the Marmorek URL returns HTTP 500, and Peterman and Dorner 2011 points to a third-party copy. Library and Archives Canada keeps both reports, and `references.csv` gives the URLs;
     - Earth Economics points to a PSC "preview_files" address.
-24. **Uncited bib entries.** 13 entries in `references.bib` are not cited (Carroll et al. 2019 joined them in commit f87714e), so they do not render. Some fit a gap, but each one costs a reference slot:
+24. **Uncited bib entries.** 20 of the 58 entries in `references.bib` are not cited, so they do not render. Commit 57fc597 added 7 of them, and Inman 2021 and GO FAIR are among those. Some fit a gap, but each one costs a reference slot:
     - `fnigc_ocap_2022`: the CARE sentence;
     - `data_citation_synthesis_group_2014_jddcp` and `cousijn2018`: Table 1, "Encourage dataset citation".
+25. **Lowercased proper nouns (found 2026-12-10).** Rendered with pandoc and `apa.csl`, 8 titles lose capitals because the bib has no braces around their proper nouns. Add braces, for example `{Atlantic}`:
+    - `bull2022`: "atlantic salmon";
+    - `carroll2020` and `jennings2023a`: "indigenous data governance";
+    - `ween2013`: "indigenous rights";
+    - `eartheconomics2021`: "pacific salmon to tribes and first nations";
+    - `marmorek2011`: "Cohen commission technical report 6: Fraser river";
+    - `peterman2012`: "western north america";
+    - `roche2020`: "federal canadian perspective".
+
+Problems 15–25 went to the appendix review session on 2026-12-10, with the exact fixes, in `appendix-and-reference-fixes-2026-12-10.md` in the shared notes folder.
 
 ## Papers the manuscript should consider citing
 
