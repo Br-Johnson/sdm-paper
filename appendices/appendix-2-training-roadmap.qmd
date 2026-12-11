@@ -33,6 +33,9 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [ISO geospatial metadata overview (Federal Geographic Data Committee)](https://www.fgdc.gov/metadata/iso-standards)
   - [Ecological Metadata Language](https://eml.ecoinformatics.org/)
   - [Darwin Core](https://dwc.tdwg.org/)
+  - [Salmon Domain Ontology](https://salmon-data-mobilization.github.io/salmon-domain-ontology/)
+  - [Salmon Data Package specification](https://github.com/salmon-data-mobilization/smn-data-pkg)
+  - [metasalmon R package](https://salmon-data-mobilization.github.io/metasalmon/)
 - **Persistent identifiers and credit**
   - [DataCite](https://datacite.org)
   - [ORCID](https://orcid.org/)
@@ -42,6 +45,8 @@ This roadmap organizes training into three levels so biologists can build stewar
   - [PTAGIS API](https://api.ptagis.org/index.html)
   - [NPAFC CKAN API example](https://data.npafc.org/api/3/action/package_search?q=salmon)
   - [Zenodo and GitHub citation guidance](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
+- **Hands-on training**
+  - [Salmon Data Integration Workshop materials](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) from the Research Data Alliance Salmon Ontology Development Working Group
 
 ### Advanced: Operational Stewardship Leadership
 
