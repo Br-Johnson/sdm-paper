@@ -39,7 +39,7 @@ w3c_prov_dm_2013,no,(none),,,,200,,,
 coretrustseal_2022_requirements,yes,(none),10.5281/zenodo.7051096,datacite,yes,,,full text (Zenodo PDF),Minor: DataCite names the author as the CoreTrustSeal Standards and Certification Board.
 gbif_2020_sensitive_species_best_practices,yes,(none),10.15468/doc-5jp4-5g10,datacite,yes,,,full text (GBIF documentation page),
 iso9241_210_2019,yes,report,,,,403,,not obtained (paywalled standard; iso.org blocks scripts),
-tattersall_2025_ids_open_data,yes,article-journal,10.1002/pan3.70161,crossref,yes,,,abstract only (OpenAlex); Wiley blocks scripts,
+tattersall_2025_ids_open_data,yes,article-journal,10.1002/pan3.70161,crossref,yes,,,"full text (the open-access PDF, which Brett saved from Wiley)",
 atkinson_2025_monitoring_fisheries_or_fish,yes,article-journal,10.1139/cjfas-2024-0387,crossref,yes,,,"full text read in the built-in browser (publisher page, CC BY 4.0); excerpts saved",
 price_moore_2026_policy_to_practice,yes,article-journal,10.1139/cjfas-2025-0123,crossref,yes,,,abstract only (OpenAlex); publisher blocks scripts,
 streamnet_des_2024_1,yes,webpage,,,,200,,full text (DES 2024.1 PDF in a ZIP),

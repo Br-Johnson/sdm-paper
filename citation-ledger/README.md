@@ -1,6 +1,6 @@
 # Citation ledger
 
-This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit 77477c0, which reframed the paper for fisheries in general. An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
+This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit cb331c0, which gives the paper its new title, "Practical Data Stewardship for Fisheries: Lessons from Salmon". An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
 
 ## Files
 
@@ -50,8 +50,7 @@ The agent could not read every source. Each row says what was read and what you 
 
 | Source | What was read | Claims | What you can do |
 |---|---|---|---|
-| Tattersall et al. 2025 | Abstract only. The article is open access, but Wiley shows the agent a bot check. | C26 (not supported) | Save the free PDF as `tattersall_2025_ids_open_data.pdf`, or open it in the app's browser and pass the check yourself. |
-| Volk et al. 2014 | Abstract only. Closed at Springer, and the NOAA repository has no copy. | C21 (not supported) | Save the PDF as `volk2014.pdf`. |
+| Volk et al. 2014 | Abstract only. Closed at Springer, and the NOAA repository has no copy. | C21 (partly supported) | Save the PDF as `volk2014.pdf`. Katie Barnas, a coauthor of this paper, appears to be one of its authors, so ask her. |
 | Montenegro 2019 | Abstract only. Closed at Emerald. | C34 (partly supported) | Save the PDF as `montenegro2019.pdf`. |
 | Jennings et al. 2023 | The Nature page, which may be partial. Closed. | C24 | Save the PDF as `jennings2023a.pdf`. |
 | Price and Moore 2026 | Abstract only. Closed at the publisher. | C01 (other sources support it) | Low priority: save the PDF as `price_moore_2026_policy_to_practice.pdf`. |
@@ -81,7 +80,7 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 - The search used OpenAlex, Crossref and DataCite only. The agent has no access to Web of Science, Scopus or Google Scholar. A manual search of the NOAA repository found a salmon data paper that the search had missed (Katz et al. 2019, *Ecosphere*). Run a Web of Science or Scopus search and export the results as RIS or CSV, so that the agent can screen them.
 - Grey literature is under-covered: DFO research documents, NPAFC bulletins, PSC technical reports and agency data strategies. Ask your coauthors which reports a reviewer would expect to see.
-- The 41 candidates were judged from abstracts, and 4 of them from titles only. 35 are open access, so the agent can read them in full. The other 6 are closed: Mons 2018 (a "should cite" candidate), Broman and Woo 2018, Poisot et al. 2019, Hughes et al. 2017, Mueter et al. 2002 and Dorner et al. 2008.
+- The agent read 8 of the top 10 candidates in full (see the last section). Michener and Jones 2012 is free on eScholarship, but the site blocks scripts: save it as `michener_jones_2012.pdf`, or ask Matt Jones. The other 31 candidates were judged from abstracts, and 2 of them from titles only. 26 of the 31 are open access, so the agent can read them in full. The other 5 are closed: Broman and Woo 2018, Poisot et al. 2019, Hughes et al. 2017, Mueter et al. 2002 and Dorner et al. 2008.
 
 ## Critical: the reference limit
 
@@ -95,33 +94,33 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 Each item gives the claim ID, the exact text and the fix. The full fix wording is in `claims.csv` or `appendix-claims.csv`.
 
-**Claims that their sources do not support**
+**Claims that their sources do not fully support**
 
 1. **C05 (Case Study).** Text: "found common trends in declining productivity across the North American range of Sockeye Salmon" [@peterman2012].
    - Problem: productivity declined from Washington to the Yakutat Peninsula. In most of central and western Alaska it "generally either increased or remained stable" (full text, Results and discussion; TR10 p. 2).
    - Fix: "…found declining productivity from Washington through British Columbia and Southeast Alaska to the Yakutat Peninsula, but not in central and western Alaska".
-2. **C26 (Lack of Institutional Support).** Text: "these principles can seemingly be at odds with each other" [@tattersall_2025_ids_open_data].
-   - Problem (from the abstract only): the source describes a tension between open data and Indigenous data sovereignty, not between FAIR and CARE. The sentence also conflicts with the paper's own point that FAIR does not require openness.
-   - Fix: "open-data expectations and Indigenous data sovereignty can pull in different directions".
-3. **C23.** Text: "how data are managed is as important as the data themselves" [@wilkinson2016; @diack2024].
+2. **C23.** Text: "how data are managed is as important as the data themselves" [@wilkinson2016; @diack2024].
    - Problem: neither source says this.
    - Fix: "good data management is the key conduit to discovery [@wilkinson2016], and data management practices have not permeated deeply into salmon research culture [@diack2024]".
-4. **C21.** Text: "systemic lack of support for data stewardship in natural resources management" [@volk2014; @diack2024].
+3. **C21.** Text: "systemic lack of support for data stewardship in natural resources management" [@volk2014; @diack2024].
    - Problem (Volk et al.: abstract only): Volk et al. report problems with data sharing (unclear requests, poor documentation), not a lack of institutional support. Diack et al. support the salmon part.
-5. **C40 (Discussion).** Text: "institutionalizing data stewardship roles ensures long-term capacity for data governance, quality control, and interoperability" [@roche2020].
+4. **C40 (Discussion).** Text: "institutionalizing data stewardship roles ensures long-term capacity for data governance, quality control, and interoperability" [@roche2020].
    - Problem: Roche et al. describe Canada's Data Strategy Roadmap and a Chief Data Steward. They do not discuss quality control or interoperability.
    - Fix: limit the claim to governance and capacity, and drop "ensures".
-6. **C13 (Challenge 3).** Text: "no formal plan existed for sustaining or updating the dataset" [@peterman2011].
+5. **C13 (Challenge 3).** Text: "no formal plan existed for sustaining or updating the dataset" [@peterman2011].
    - Problem: TR10 recommends a formal working group (pp. 4, 66), but it does not say that no plan existed.
-7. **C31.** Text: "complex jurisdictional and cultural boundaries" [@ward_surveyjoin_2025].
+6. **C31.** Text: "complex jurisdictional and cultural boundaries" [@ward_surveyjoin_2025].
    - Problem: Ward et al. discuss jurisdiction, not culture.
    - Fix: drop "and cultural", or add a source for it.
-8. **C34.** Text: "enforce access restrictions via repository user roles" [@LocalContexts2025; @montenegro2019].
+7. **C34.** Text: "enforce access restrictions via repository user roles" [@LocalContexts2025; @montenegro2019].
    - Problem (Montenegro: abstract only): both sources support recording rights in metadata. Neither discusses user roles.
    - Fix: present the user-roles part as the authors' recommendation.
-9. **C27 (Consequences of Poor Data Stewardship).** Text: "large-scale adaptive management urgently needed".
+8. **C27 (Consequences of Poor Data Stewardship).** Text: "large-scale adaptive management urgently needed".
    - Problem: both sources were read in full, and neither says this. Bull et al. call for immediate action and stronger links between data, models and policies (p. 1445), but they never use the word "adaptive". Marmorek et al. 2011 only ask whether "rigorous adaptive management approaches" are feasible (p. 107).
    - Fix: drop "adaptive" ("…large-scale management responses urgently needed…"), which Bull et al. support, or cite a source that makes this call.
+9. **C26 (Lack of Institutional Support).** Text: "these principles can seemingly be at odds with each other where implementing both presents an inherent challenge" [@tattersall_2025_ids_open_data].
+   - Problem (now read in full): Tattersall et al. tie FAIR to open data and CARE to Indigenous data sovereignty, and they describe "possible tensions" between the two (abstract). That supports "seemingly at odds". But they also say that both "can be implemented iteratively" (p. 2667), so "an inherent challenge" overstates the source.
+   - Fix: "…these principles can seemingly be at odds with each other, and implementing both takes deliberate effort". Tattersall et al. also support the next sentence, on trust (p. 2664), so cite them there too. Cannon et al. 2024 describe the same tension (see the papers to consider, item 3).
 
 **Wrong or missing citations**
 
@@ -137,7 +136,7 @@ Each item gives the claim ID, the exact text and the fix. The full fix wording i
 
     These claims need a new source:
     - U02: "ad hoc responsibilities rather than core management functions". Mons 2018 or Wendelborn et al. 2023 could fit;
-    - U06: "the original data contributors often lacked incentives…". TR10 does not say this. Gomes et al. 2022 fits;
+    - U06: "the original data contributors often lacked incentives…". TR10 does not say this. Gomes et al. 2022 (read in full) supports only the closing clause, "conditions that persist in many data environments today". Present the first part as the authors' view, or find a source for it;
     - U08: "largely funded through project-based grants". Mons 2020 could fit;
     - U09: "landslides caused by deforestation". No candidate was found;
     - U10: "often not accounted for". TR10 p. 67 shows the effort in one case;
@@ -196,18 +195,17 @@ Each item gives the claim ID, the exact text and the fix. The full fix wording i
 
 ## Papers the manuscript should consider citing
 
-From `literature-gaps.csv`. Every DOI resolved at Crossref or DataCite. The candidates were judged from their abstracts, and items 1 and 9 from their titles only. None was read in full. All but Mons 2018 are open access, so the agent can read them in full before you choose. Change the titles to sentence case before you use them.
+From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved at Crossref or DataCite. The agent read 8 of these 10 in full. Some have coauthors of this paper among their authors, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), and Michener and Jones 2012 and Hampton et al. 2017 if their Jones is Matt Jones. Change the titles to sentence case before you use them.
 
-1. **Michener and Jones 2012** (title only). For the domain-specific conventions in Fragmented Data Landscapes. Four of the paper's own references cite it.
-2. **Gomes et al. 2022.** For U06, the missing incentives for contributors.
-3. **Cannon et al. 2024.** For the CARE sentence. It is salmon-specific work on Indigenous data sovereignty, and its absence is the gap that a reviewer is most likely to raise on that theme.
-4. **Roche et al. 2015.** For "data that are not findable or usable…".
-5. **Lin et al. 2020.** For trusted repositories. It can be a swap.
-6. **Yenni et al. 2019.** For versioned releases of data that are updated regularly.
-7. **Mons 2018** (a closed book). For C39.
-8. **Hampton et al. 2017.** For training and upskilling biologists.
-9. **Robinson-Garcia et al. 2017** (title only). For what DataCite metadata can show (U13).
-10. **K. Connors et al. 2026.** Recent Pacific salmon evidence for "a systemic lack of support".
+1. **Michener and Jones 2012** (not read; see "The literature search"). For the domain-specific conventions in Fragmented Data Landscapes. Four of the paper's own references cite it.
+2. **Gomes et al. 2022** (read). For the end of the Challenge 3 sentence: "conditions that persist in many data environments today". It does not support the claim about Peterman's contributors, so put the citation at the end of the sentence.
+3. **Cannon et al. 2024** (read). For the CARE sentence ("CARE principles are particularly salient in salmon data contexts…"): add it to the two sources there. It also describes the tension between open data and data sovereignty (C26), and First Nations' distrust of DFO when DFO withheld data (the sentence on trust). It covers British Columbia only.
+4. **Roche et al. 2015** (read; partly fits). It shows that 64% of studies archived their data in a way that prevented reuse. That supports "usable", but not "findable", in "data that are not findable or usable…". It fits better the sentence on biologists who act as "*de facto* data stewards without training".
+5. **Lin et al. 2020** (read). For "route suitable datasets through trusted repositories" (Framework for Action). It can replace `coretrustseal_2022_requirements` in Appendix 1 ("requires more than file hosting"), because it names CoreTrustSeal as one certification route.
+6. **Yenni et al. 2019** (read). For the Best Practice 5 remedy in Challenge 2 (versioned releases). Caveat: each release gets a Zenodo DOI, but analysts do not get the data through an API. It also fits Appendix 1 sections 5.3 and 5.5 and Table 1 row 5.
+7. **Mons 2018** (a closed book; not read). For C39.
+8. **Hampton et al. 2017** (read). For "support and upskill biologists" (Discussion) and the Appendix 2 training roadmap. It does not discuss a data-steward role.
+9. **Robinson-Garcia et al. 2017** (read, the accepted manuscript on arXiv). For "These counts are a partial trace…" (Framework for Action): many DataCite records lack values in many fields. Cite it for the kind of gap, not for current figures, because its records are from 2016.
+10. **K. Connors et al. 2026** (read; partly fits). For "a systemic lack of support", it is about access to DFO data more than support for stewardship work. It fits the first Fragmented Data Landscapes paragraph fully: key DFO datasets are spread across many portals, under inconsistent policies.
 
 The paper already covers CARE and Indigenous data sovereignty, FAIR basics, the decline in monitoring, and the rebuilds of the stock-recruitment dataset well.
-
