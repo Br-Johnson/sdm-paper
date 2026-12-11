@@ -1,0 +1,125 @@
+---
+title: 'Supplement S2 to "Practical Data Stewardship for Fisheries: Lessons from Salmon": Getting Started Checklist'
+tbl-colwidths: [16, 23, 21, 20, 20]
+brand:
+  typography:
+    base: Aptos
+    headings: Aptos
+format:
+  typst:
+    papersize: us-letter
+    fontsize: 10pt
+    margin:
+      x: 1in
+      y: 1in
+    include-in-header:
+      - text: |
+          #set page(flipped: true)
+          #set text(hyphenate: false)
+          #show table: set par(justify: false)
+          #set list(marker: box(width: 0.75em, height: 0.75em, stroke: 0.5pt, baseline: 0.05em))
+          #show "☐ ": none
+  docx:
+    reference-doc: landscape-reference.docx
+---
+
+Use these practical checklists to assess how well your project, program, or organization aligns with the seven best practices. Start with the Project column, then scale to Program and Organization. Within each column, check progress against each practice and note gaps to prioritize.
+
+A *project* is a single, time-bound study or monitoring effort that produces its own datasets (e.g., a smolt-trapping study). A *program* is a set of related, ongoing projects under shared management (e.g., a regional escapement monitoring program). An *organization* is the agency, Nation, or institution that funds and governs programs and sets data policy. Which items matter most depends on your context and role: a field biologist who starts a new project, a program lead who coordinates several projects, and a manager who sets organizational policy will focus on different items, and some items will not apply in every setting. Use the checklist to choose the next useful step, not as a score to complete.
+
+Tip: For each item, capture a link to the living source (e.g., repository, shared drive, policy page) and the responsible owner.
+
+**Table S2.1:** Getting started checklist for each best practice at the project, program, and organization levels.
+
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| **Practice**                 | **Project**                                    | **Program**                              | **Organization**                       | **Evidence to collect**              |
++==============================+================================================+==========================================+========================================+======================================+
+| Practice 1: Make Data        | - [ ] Do you have a Data Management Plan (DMP) | - [ ] Are DMP and charter templates      | - [ ] Does a governance policy exist   | Data management plan, RACI table,    |
+| Governance Explicit to       |   covering scope, sensitive data, retention,   |   standardized across projects and       |   that sets minimum requirements for   | data product charters, data sharing  |
+| Support Trust and Reuse      |   and sharing? (link)                          |   stored centrally?                      |   DMPs, RACI, retention, IDS, and      | agreements, governance review        |
+|                              | - [ ] Is there a responsible, accountable,     | - [ ] Are role definitions for data      |   release reviews?                     | records.                             |
+|                              |   consulted, informed (RACI) table for key     |   steward, product owner, and maintainer | - [ ] Is there a standing review forum |                                      |
+|                              |   tasks? (owner)                               |   explicit and assigned for priority     |   (e.g., monthly data governance       |                                      |
+|                              | - [ ] Are Indigenous Knowledge holders or      |   datasets?                              |   check-in) and a registry of governed |                                      |
+|                              |   community members involved in the project?   | - [ ] Are data sharing agreements,       |   data products?                       |                                      |
+|                              | - [ ] Are Indigenous Data Sovereignty (IDS)    |   memoranda of understanding, and        |                                        |                                      |
+|                              |   requirements identified and documented (who  |   ethical review pathways documented and |                                        |                                      |
+|                              |   to consult, approvals needed)?               |   reusable?                              |                                        |                                      |
+|                              | - [ ] Is a data product charter written for    |                                          |                                        |                                      |
+|                              |   each dataset or analysis product with        |                                          |                                        |                                      |
+|                              |   purpose, audience, quality thresholds,       |                                          |                                        |                                      |
+|                              |   publish plan?                                |                                          |                                        |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| Practice 2: Reuse Proven     | - [ ] Have you researched the existing data    | - [ ] Is there a preferred technology    | - [ ] Are enterprise services          | Repository URLs, infrastructure      |
+| Infrastructure to Save Time  |   sharing infrastructure and data storage      |   stack list (code and data storage,     |   available and documented (data lake, | inventory, intake criteria, backup   |
+| and Increase                 |   options specific to your data and context    |   metadata catalog, workflow runner,     |   object store, catalog/portal,        | and disaster recovery documentation. |
+| Interoperability             |   (e.g., Ocean Biodiversity Information        |   packaging, data standards)?            |   archival repository)?                |                                      |
+|                              |   System, Global Biodiversity Information      | - [ ] Do projects consistently deposit   | - [ ] Is there a deprecation strategy  |                                      |
+|                              |   Facility, Knowledge Network for              |   finalized data in approved             |   for legacy systems and a migration   |                                      |
+|                              |   Biocomplexity, Zenodo, or Dataverse)?        |   repositories with clear intake         |   plan for priority datasets?          |                                      |
+|                              | - [ ] Is your code in version control (e.g.,   |   criteria?                              |                                        |                                      |
+|                              |   Git) with an issue tracker and releases?     |                                          |                                        |                                      |
+|                              | - [ ] Are you using an approved repository or  |                                          |                                        |                                      |
+|                              |   data store rather than creating a new silo?  |                                          |                                        |                                      |
+|                              |   (where)                                      |                                          |                                        |                                      |
+|                              | - [ ] Do you use existing organization         |                                          |                                        |                                      |
+|                              |   authentication/authorization and backup      |                                          |                                        |                                      |
+|                              |   processes?                                   |                                          |                                        |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| Practice 3: Make Data,       | - [ ] Do all contributors have ORCID iDs       | - [ ] Is there guidance on when to mint  | - [ ] Is there a PID policy and a      | ORCID list, PID policy, DOI records, |
+| People, Projects, and        |   recorded in metadata?                        |   PIDs, by whom, and where they resolve? |   provider/registrar configured (e.g., | resolver links in the catalog.       |
+| Outputs Discoverable,        | - [ ] Does the project have a resolvable PID   | - [ ] Are projects linked to             |   DataCite) with a documented          |                                      |
+| Linked, and Citable with     |   (e.g., DOI for a project page or protocol,   |   organizational identifiers (e.g., ROR  |   workflow?                            |                                      |
+| Persistent Identifiers       |   internal project ID)?                        |   for institutions) in metadata?         | - [ ] Are PID linkages automated in    |                                      |
+|                              | - [ ] Are datasets assigned DOIs (or other     |                                          |   the catalog (people ↔ projects ↔     |                                      |
+|                              |   PIDs) at publication, and are versions       |                                          |   datasets ↔ publications)?            |                                      |
+|                              |   tracked?                                     |                                          |                                        |                                      |
+|                              | - [ ] Are methods/protocols published and      |                                          |                                        |                                      |
+|                              |   citable (e.g., protocol DOI) and linked from |                                          |                                        |                                      |
+|                              |   dataset metadata?                            |                                          |                                        |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| Practice 4: Use Shared Data  | - [ ] Which metadata profile is used (e.g.,    | - [ ] Do projects use a shared schema    | - [ ] Is there an endorsed             | Metadata profiles, data dictionary,  |
+| Models, Vocabularies, and    |   ISO 19115, EML)? Is the minimum profile      |   and code lists across datasets to      |   organization-wide controlled         | code lists, schema validators,       |
+| Metadata to Enable           |   complete and machine-readable?               |   enable easy joins?                     |   vocabulary or ontology?              | mapping documentation.               |
+| Integration                  | - [ ] Are core entities modeled consistently   | - [ ] Are controlled vocabularies        | - [ ] Are mappings to external         |                                      |
+|                              |   (stock/population IDs, locations, temporal   |   established, reused from existing      |   standards maintained (e.g.,          |                                      |
+|                              |   coverage, age/brood year semantics)?         |   standards where possible, or mapped to |   taxonomic, geospatial, hydrological  |                                      |
+|                              | - [ ] Are controlled vocabularies/code lists   |   broader standards?                     |   registries)?                         |                                      |
+|                              |   applied for key fields (e.g., species codes, | - [ ] Are validation checks in           |                                        |                                      |
+|                              |   gear, life stage, age type)?                 |   continuous integration (schema         |                                        |                                      |
+|                              | - [ ] Is a data dictionary included with       |   validation, vocab checks) standardized |                                        |                                      |
+|                              |   definitions, units, allowed values, and      |   across repositories?                   |                                        |                                      |
+|                              |   provenance for each variable?                |                                          |                                        |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| Practice 5: Store and        | - [ ] Are raw data immutable and separated     | - [ ] Do projects follow a common repo   | - [ ] Are security, backup/retention,  | Workflow definition, environment     |
+| Analyze Data in Ways That    |   from processed/analysis outputs?             |   layout and release process (tags,      |   and audit requirements defined and   | files, container references, QA/QC   |
+| Others Can Easily Access,    | - [ ] Is there a fully reproducible workflow   |   changelog, signed artifacts)?          |   routinely verified?                  | reports, storage/backup settings.    |
+| Use, and Trust               |   (scripts/notebooks + environment +           | - [ ] Are standard storage classes,      | - [ ] Is there a trusted long-term     |                                      |
+|                              |   parameters) that runs end-to-end?            |   lifecycle policies, and archival rules |   archive with fixity checking and     |                                      |
+|                              | - [ ] Is the computational environment         |   applied?                               |   preservation metadata?               |                                      |
+|                              |   captured (renv, container image) and         |                                          |                                        |                                      |
+|                              |   versioned?                                   |                                          |                                        |                                      |
+|                              | - [ ] Are quality assurance and quality        |                                          |                                        |                                      |
+|                              |   control (QA/QC) checks automated with logs   |                                          |                                        |                                      |
+|                              |   and thresholds documented?                   |                                          |                                        |                                      |
+|                              | - [ ] Are access controls and sensitive data   |                                          |                                        |                                      |
+|                              |   handling documented and implemented?         |                                          |                                        |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| Practice 6: Incentivize and  | - [ ] Is a clear citation and license          | - [ ] Are common metrics dashboards      | - [ ] Do policies require citation     | LICENSE, CITATION, reuse dashboard   |
+| Track Data Sharing and Reuse |   statement included in metadata and README?   |   available for your published datasets  |   guidance and permissive, appropriate | link, policy excerpts, sample        |
+|                              | - [ ] Can you track downloads or citations     |   and updated automatically?             |   licensing where possible?            | citations in reports.                |
+|                              |   wherever you publish your data?              | - [ ] Are data citations tracked in      | - [ ] Are automated reports of reuse   |                                      |
+|                              | - [ ] Do release notes document what changed   |   assessments, reports, and staff        |   (e.g., via DOI provider APIs)        |                                      |
+|                              |   and implications for users?                  |   evaluations?                           |   delivered to product owners and      |                                      |
+|                              |                                                |                                          |   leadership?                          |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+
+| Practice 7: Build Community  | - [ ] Are stakeholders identified, including   | - [ ] Do cross-project working groups    | - [ ] Is there an endorsed governance  | Stakeholder map, engagement records, |
+| Through Co-Development and   |   First Nations/Tribes/Indigenous partners,    |   exist for models, vocabularies, and    |   body or community of practice with   | roadmap, working group notes,        |
+| Mutual Benefit               |   and engagement needs documented?             |   tooling with regular cadence and       |   decision records?                    | decision log.                        |
+|                              | - [ ] Have you held at least one co-design     |   notes?                                 | - [ ] Are procurement/funding          |                                      |
+|                              |   session to validate user needs and success   | - [ ] Are community contributions        |   mechanisms available to support      |                                      |
+|                              |   criteria?                                    |   recognized (authorship,                |   shared components and Indigenous     |                                      |
+|                              | - [ ] Is there an open feedback channel        |   acknowledgments, meeting time,         |   partnerships?                        |                                      |
+|                              |   (issues form, contact) and a published       |   funding)?                              |                                        |                                      |
+|                              |   roadmap?                                     |                                          |                                        |                                      |
++------------------------------+------------------------------------------------+------------------------------------------+----------------------------------------+--------------------------------------+

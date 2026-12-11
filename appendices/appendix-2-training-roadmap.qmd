@@ -1,9 +1,11 @@
-## Appendix 2: Training Road Map for Biologists Transitioning to Data Stewardship
+## Appendix: Training Road Map for Biologists Transitioning to Data Stewardship
 
 This road map organizes training into three levels so biologists can build stewardship capacity in stages while applying skills directly to current data responsibilities.
 
+**Table A.1:** Training road map levels and primary goals.
+
   ------------------------------------------------------------------------
-  Level          Primary goal
+  **Level**      **Primary goal**
   -------------- ---------------------------------------------------------
   Beginner       Build core stewardship literacy and governance habits
 

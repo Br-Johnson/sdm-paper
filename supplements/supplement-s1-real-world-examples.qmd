@@ -1,12 +1,38 @@
-## Appendix 1: The Seven Best Practices, Practical Applications, and Real-World Examples
+---
+title: 'Supplement S1 to "Practical Data Stewardship for Fisheries: Lessons from Salmon": The Seven Best Practices, Practical Applications, and Real-World Examples'
+bibliography: ../references.bib
+csl: ../apa.csl
+tbl-colwidths: [35, 65]
+brand:
+  typography:
+    base: Aptos
+    headings: Aptos
+format:
+  typst:
+    papersize: us-letter
+    fontsize: 10pt
+    margin:
+      x: 1in
+      y: 1in
+    citeproc: true
+    include-in-header:
+      - text: |
+          #set text(hyphenate: false)
+          #show <refs>: set par(hanging-indent: 0.5in)
+          #show table: set par(justify: false)
+---
 
 Here we provide detailed descriptions of the seven best practices for fisheries data stewardship, along with practical applications and real-world examples. This is not an exhaustive list, but rather a starting point for fisheries biologists and data stewards to implement effective data stewardship practices in their work. Most examples come from the salmon research and management community, and many come from organizations and projects in which one or more of us work or take part.
 
-### 1. Make Data Governance Explicit to Support Trust and Reuse
+# 1. Make Data Governance Explicit to Support Trust and Reuse
 
 Clear governance defines roles, responsibilities, and procedures ensuring data quality, long-term maintenance, accountability, and compliance with community principles such as FAIR and CARE. Effective governance fosters trust, facilitates data sharing, reduces ambiguity in decision-making, and is critical for coordinating both technical and sociocultural aspects of data stewardship.
 
 In collaborative international or multi-organizational settings, establishing governance at the outset of a project is crucial for aligning diverse groups, including biologists, data managers, Indigenous communities, policymakers, and other participants. Early governance planning should establish clear, collaborative frameworks that respect each group's expertise and needs from the beginning.
+
+::: {.block sticky="true"}
+**Table S1.1:** Practical applications and examples for Best Practice 1.
+:::
 
 +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | **Practical Application**                                                                                                                                                                                                                                                                                             | **Example**                                                                                                                                                                                                                                                                            |
@@ -26,12 +52,16 @@ In collaborative international or multi-organizational settings, establishing go
 |                                                                                                                                                                                                                                                                                                                       | The U.S. Fish and Wildlife Service's [data management policy](https://www.fws.gov/policy-library/274fw1) defines Data Trustee, Data Steward, and Data Custodian roles and requires metadata to name the Data Steward.                                                                  |
 +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-### 2. Reuse Proven Infrastructure to Save Time and Increase Interoperability
+# 2. Reuse Proven Infrastructure to Save Time and Increase Interoperability
 
 Building custom solutions should be avoided where possible. Maximizing existing platforms and technologies reduces costs, accelerates implementation, and increases data interoperability. Building modular, interoperable systems grounded in proven technologies ensures sustainable long-term stewardship.
 
+::: {.block sticky="true"}
+**Table S1.2:** Practical applications and examples for Best Practice 2.
+:::
+
   ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Practical Application                                                                                                                                                                       Example
+  **Practical Application**                                                                                                                                                                   **Example**
   ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   2.1 Use the [Ocean Biodiversity Information System (OBIS)](https://obis.org/) or the [Global Biodiversity Information Facility](https://www.gbif.org/) to standardize and host your data.   The North Pacific Anadromous Fish Commission's [Trawl Catch and Species Abundance from the 2020 Gulf of Alaska International Year of the Salmon Expedition](https://obis.org/dataset/bdbfda38-c0fd-483c-85eb-4202baff1e52) dataset was standardized to Darwin Core and published to OBIS through the OBIS Canada node.
 
@@ -43,9 +73,13 @@ Building custom solutions should be avoided where possible. Maximizing existing 
                                                                                                                                                                                               NOAA Fisheries' Fisheries Information System Program plans to evaluate and prioritize its legacy data systems and to document which systems will be replaced and when: [Legacy Data Systems Workshop summary](https://www.fisheries.noaa.gov/s3//2024-09/LDSW-Executive-Summary-508.pdf).
   ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### 3. Make Data, People, Projects, and Outputs Discoverable, Linked, and Citable with Persistent Identifiers
+# 3. Make Data, People, Projects, and Outputs Discoverable, Linked, and Citable with Persistent Identifiers
 
 Persistent identifiers (PIDs), including digital object identifiers (DOIs), are essential for tracking the provenance and reuse of data and for linking data, protocols, organizations, and people. They allow for consistent referencing, integration across systems, and automated credit via data citation.
+
+::: {.block sticky="true"}
+**Table S1.3:** Practical applications and examples for Best Practice 3.
+:::
 
   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Practical Application**                                                                                                                                                                                                                                                                 **Example**
@@ -65,9 +99,13 @@ Persistent identifiers (PIDs), including digital object identifiers (DOIs), are 
   3.5 Write a short PID policy that states which outputs get a PID, when it is assigned, who assigns it, and which registration agency is used (e.g., DataCite).                                                                                                                            The U.S. Geological Survey's [DOI guidance](https://www.usgs.gov/data-management/digital-object-identifiers) requires a DOI from its Asset Identifier Service for all data released on USGS servers, registers those DOIs with DataCite, and uses Crossref DOIs for USGS series publications.
   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### 4. Use Shared Data Models, Vocabularies, and Metadata to Enable Integration
+# 4. Use Shared Data Models, Vocabularies, and Metadata to Enable Integration
 
 Standardizing metadata and terminology ensures data can be interpreted correctly and integrated across systems. Controlled vocabularies, community ontologies, and structured metadata schemas allow data to retain their full semantic meaning.
+
+::: {.block sticky="true"}
+**Table S1.4:** Practical applications and examples for Best Practice 4.
+:::
 
 +---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | **Practical Application**                                                                                                                                                                                                                                                                                                                                                                                                                                           | **Example**                                                                                                                                                                                                                                                                          |
@@ -96,9 +134,13 @@ Standardizing metadata and terminology ensures data can be interpreted correctly
 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | <https://www.fpc.org/111_sharedfiles/ColumbiaRiverBasinAdultFishPassageCountsMetadata.pdf>.                                                                                                                                                                                          |
 +---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-### 5. Store and Analyze Data in Ways That Others Can Easily Access, Use, and Trust
+# 5. Store and Analyze Data in Ways That Others Can Easily Access, Use, and Trust
 
 Making data easily accessible promotes their use in research and management, enabling integration with tools and applications. Ensuring accessible, persistent data storage requires more than file hosting [@lin2020]. Data should be structured and well-documented, stored in repositories that support long-term preservation, and---where it materially improves reuse---made available via programmatic access such as APIs.
+
+::: {.block sticky="true"}
+**Table S1.5:** Practical applications and examples for Best Practice 5.
+:::
 
   ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Practical Application**                                                                                                                                                                             **Example**
@@ -130,9 +172,13 @@ Making data easily accessible promotes their use in research and management, ena
                                                                                                                                                                                                         The WDFW's [records retention schedule](https://www.sos.wa.gov/sites/default/files/2025-06/department-of-fish-and-wildlife-records-retention-schedule.pdf) requires hatchery records, including annual salmon hatchery production plans, to be kept for 10 years and then transferred to the Washington State Archives.
   ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### 6. Incentivize and Track Data Sharing and Reuse
+# 6. Incentivize and Track Data Sharing and Reuse
 
 The currency of research lies in recognition---credit, citations, and opportunities for collaboration or co-authorship. Promoting data sharing requires both cultural and technical infrastructure. The cultural infrastructure requires a shift toward viewing data publication as equal in importance to article publication. The infrastructure put in place needs to support the process of generating citation records that give credit to all First Nations, Tribes, agencies, and organizations. By recognizing contributions, tracking reuse, and supporting citation, data stewards can create a system where sharing is rewarded.
+
+::: {.block sticky="true"}
+**Table S1.6:** Practical applications and examples for Best Practice 6.
+:::
 
   -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Practical Application**                                                                                                                                                                                    **Example**
@@ -156,9 +202,13 @@ The currency of research lies in recognition---credit, citations, and opportunit
                                                                                                                                                                                                                Encourage teams to include dataset DOIs in CVs, annual reports, and program dashboards alongside article outputs.
   -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### 7. Build Community Through Co-Development and Mutual Benefit
+# 7. Build Community Through Co-Development and Mutual Benefit
 
 Creating an infrastructure that standardizes and provides cross-border and cross-ecosystem data integration is only effective if there is community engagement. Standards and tools must be co-developed with their intended users, employing user-centered design principles [@iso9241_210_2019] to be effective. Engaging biologists, Indigenous stewards, and data managers ensures relevance, usability, and long-term participation.
+
+::: {.block sticky="true"}
+**Table S1.7:** Practical applications and examples for Best Practice 7.
+:::
 
 +-------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | **Practical Application**                                                                                                                                   | **Example**                                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -174,3 +224,8 @@ Creating an infrastructure that standardizes and provides cross-border and cross
 |                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |                                                                                                                                                             | Kaggle Fish Aging Challenge (<https://www.kaggle.com/competitions/smart-dots-ai-challenge-can-your-algorithm-read-fish-ages>).                                                                                                                                                                                                                                                                                         |
 +-------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+# References
+
+::: {#refs}
+:::
