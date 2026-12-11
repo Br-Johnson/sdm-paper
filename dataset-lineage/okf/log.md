@@ -3,6 +3,7 @@
 ## 2026-12-11
 
 * Read the Open Government Portal record of the Ogden et al. database. It was published on 2016-09-25 under the Open Government Licence – Canada, has no DOI and holds 8 files. Recorded this on T10 and the ogden-2015 card, and closed the gap.
+* Recorded three facts that Figure 1 Panel A uses: Recommendation 2 of TR10 (a formal, long-term working group, pp. 4 and 66) on T08; the portal record's owner organization (Fisheries and Oceans Canada) and maintainer contact on T10; and, on T29, the DFO GitHub repository as read again today: no licence file, 0 releases, 0 tags, a stock_info file with metadata for each stock but no data dictionary, and an organization profile that says Fisheries and Oceans Canada but is not verified.
 
 ## 2026-12-10
 
