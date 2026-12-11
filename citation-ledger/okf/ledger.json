@@ -1,0 +1,3785 @@
+{
+ "producer": "claude-code/2026-12-10",
+ "date": "2026-12-10",
+ "note": "Written by citation-ledger/scripts/build_bundle.py from the CSV files in citation-ledger/. One row per source and card. Tool-resolved, not human-verified.",
+ "ledger_rows": [
+  {
+   "source_id": "atkinson-2025-monitoring-fisheries-or-fish",
+   "resource": "https://doi.org/10.1139/cjfas-2024-0387",
+   "citation": "Atkinson et al. (2025). Monitoring for fisheries or for fish? Declines in monitoring of salmon spawners continue despite a conservation crisis",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C01 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1139/cjfas-2024-0387",
+   "doi": "10.1139/cjfas-2024-0387",
+   "retrieved_title": "Monitoring for fisheries or for fish? Declines in monitoring of salmon spawners continue despite a conservation crisis",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts",
+   "note": ""
+  },
+  {
+   "source_id": "diack2024",
+   "resource": "https://doi.org/10.23849/npafcb7/x3rlpo23a",
+   "citation": "Diack et al. (2024). Salmon Data Mobilization",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C01 (supported); C02 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 63",
+     "quote": "most datasets tend to remain inaccessible to the broader research community"
+    },
+    {
+     "section_or_page": "p. 61, abstract",
+     "quote": "To address this, we present a strategy for Salmon Data Mobilization (SDM)."
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.23849/npafcb7/x3rlpo23a",
+   "doi": "10.23849/npafcb7/x3rlpo23a",
+   "retrieved_title": "Salmon Data Mobilization",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (NPAFC PDF)",
+   "note": "Add pages 61–76."
+  },
+  {
+   "source_id": "inman2021",
+   "resource": "https://doi.org/10.5751/ES-12117-260226",
+   "citation": "Inman et al. (2021). Opportunities and impediments for use of local data in the management of salmon fisheries",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C01 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title",
+     "quote": "Opportunities and impediments for use of local data in the management of salmon fisheries"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.ecologyandsociety.org/vol26/iss2/art26/",
+   "doi": "10.5751/ES-12117-260226",
+   "retrieved_title": "Opportunities and impediments for use of local data in the management of salmon fisheries",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (journal PDF)",
+   "note": "Add the article number: Ecology and Society, 26(2), Article 26."
+  },
+  {
+   "source_id": "marmorek2011",
+   "resource": "http://www.cohencommission.ca/",
+   "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C01 (supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://www.cohencommission.ca/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=500",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
+   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+  },
+  {
+   "source_id": "price-moore-2026-policy-to-practice",
+   "resource": "https://doi.org/10.1139/cjfas-2025-0123",
+   "citation": "Price and Moore (2026). From policy to practice: Declines in monitoring and Pacific salmon conservation in Canada",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C01 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1139/cjfas-2025-0123",
+   "doi": "10.1139/cjfas-2025-0123",
+   "retrieved_title": "From policy to practice: declines in monitoring and Pacific salmon conservation in Canada",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts",
+   "note": ""
+  },
+  {
+   "source_id": "peterman2012",
+   "resource": "https://doi.org/10.1139/f2012-063",
+   "citation": "Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C03 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "We used data on 64 stocks of sockeye salmon"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1139/F2012-063",
+   "doi": "10.1139/f2012-063",
+   "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "note": ""
+  },
+  {
+   "source_id": "peterman2011",
+   "resource": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
+   "citation": "Peterman and Dorner (2011). Fraser River sockeye production dynamics",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C04 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C13 (partly supported); C15 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 67",
+     "quote": "Data sets from all four agencies suffered in this regard"
+    },
+    {
+     "section_or_page": "p. 2",
+     "quote": "western Alaskan sockeye populations have generally increased in productivity over the same period, rather than decreased"
+    },
+    {
+     "section_or_page": "title page",
+     "quote": "Technical Report 10 February 2011"
+    },
+    {
+     "section_or_page": "p. 67",
+     "quote": "several data files that we received were poorly documented, internally inconsistent, or in a few cases contained wrong numbers"
+    },
+    {
+     "section_or_page": "p. 67",
+     "quote": "requests had to be sent out to a large number of individuals, many of whom were unable to respond promptly"
+    },
+    {
+     "section_or_page": "p. 67",
+     "quote": "Everyone appears to rely too heavily on independently managed \"flat\" Excel spreadsheets."
+    },
+    {
+     "section_or_page": "p. 66",
+     "quote": "A formal working group could coordinate data collection and sharing of methods of analysis"
+    },
+    {
+     "section_or_page": "p. 67",
+     "quote": "if well-structured shared data bases had been created before, scientists might have noticed sooner how widespread the recent decline in sockeye productivity has been"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (watershedwatch.ca copy of Cohen Commission Exhibit 748)",
+   "note": "The URL is a third-party copy (watershedwatch.ca, Exhibit 748). Prefer an official or archived copy if one exists."
+  },
+  {
+   "source_id": "peterman2012",
+   "resource": "https://doi.org/10.1139/f2012-063",
+   "citation": "Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "ranging from Washington, B.C., southeast Alaska, and up through the Yakutat peninsula, Alaska, but not in central and western Alaska"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1139/F2012-063",
+   "doi": "10.1139/f2012-063",
+   "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "note": ""
+  },
+  {
+   "source_id": "ogden2015",
+   "resource": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf",
+   "citation": "Ogden et al. (2015). Productivity (recruits-per-spawner) data for sockeye, pink, and chum salmon from British Columbia",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C06 (supported); C10 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 22",
+     "quote": "differs and replaces the Canadian component of previously developed productivity databases"
+    },
+    {
+     "section_or_page": "p. 22",
+     "quote": "a preliminary comparison of the two sets of data demonstrated some major differences"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (DFO PDF)",
+   "note": ""
+  },
+  {
+   "source_id": "brenner2017",
+   "resource": "https://doi.org/10.5063/CR5RR9",
+   "citation": "Brenner et al. (2017). Sockeye salmon brood tables, northeastern Pacific, 1922–2016",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C06 (supported); C09 (supported); C12 (supported)",
+   "passages": [
+    {
+     "section_or_page": "EML abstract",
+     "quote": "reformated and merged brood tables from Alaska, British Columbia, and Washington"
+    },
+    {
+     "section_or_page": "broodTableProcessing.Rmd, Reformatting",
+     "quote": "We write a script similar to this for each stock that we would like to integrate into the brood table analysis."
+    },
+    {
+     "section_or_page": "DataONE system metadata",
+     "quote": "obsoletes doi:10.5063/F1891459"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.5063/CR5RR9",
+   "doi": "10.5063/CR5RR9",
+   "retrieved_title": "Sockeye salmon brood tables, northeastern Pacific, 1922-2016",
+   "resolution_status": "resolved",
+   "resolution_method": "datacite record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "KNB metadata (EML), processing script and source table",
+   "note": ""
+  },
+  {
+   "source_id": "pacificsalmonassess2026",
+   "resource": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository",
+   "citation": "Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C06 (supported); C12 (supported); C14 (supported)",
+   "passages": [
+    {
+     "section_or_page": "README",
+     "quote": "the generosity of those that have taken time to collate and share it with us"
+    },
+    {
+     "section_or_page": "README",
+     "quote": "making publicly available Pacific salmon spawner-recruitment time-series"
+    },
+    {
+     "section_or_page": "README",
+     "quote": "Repository for compiling, filtering, and making publicly available Pacific salmon spawner-recruitment time-series from various sources"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "README, file tree and commit history (GitHub API)",
+   "note": "The author is a GitHub organization handle, and the repository has no release. Add a retrieval date or a commit (the bib urldate is not rendered)."
+  },
+  {
+   "source_id": "connors2020",
+   "resource": "https://doi.org/10.1139/cjfas-2019-0422",
+   "citation": "Connors et al. (2020). Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C16 (supported); C16 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Supplement, Table S1, note 1",
+     "quote": "All data are archived at: https://doi.org/10.5063/F1891459"
+    },
+    {
+     "section_or_page": "p. 944",
+     "quote": "This dataset is updated from that described in Peterman and Dorner (2012)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1139/cjfas-2019-0422",
+   "doi": "10.1139/cjfas-2019-0422",
+   "retrieved_title": "Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (NOAA Institutional Repository copy, CC BY; SHA-256 matches the record); supplement read in the browser",
+   "note": "No change needed: a correction exists (10.1139/cjfas-2020-0401) but changes only the hatchery and SST estimates."
+  },
+  {
+   "source_id": "streamnet-cap-about",
+   "resource": "https://www.streamnet.org/cap/about-cap/",
+   "citation": "About CAP",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C17 (supported); C17 (supported)",
+   "passages": [
+    {
+     "section_or_page": "About CAP",
+     "quote": "CAP is a collaborative process to efficiently share and provide access to standardized derived information"
+    },
+    {
+     "section_or_page": "DES 2026.1 entry",
+     "quote": "indicators of the health of natural origin populations: spawner abundance; R/S; SAR"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.streamnet.org/cap/about-cap/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (web page)",
+   "note": ""
+  },
+  {
+   "source_id": "streamnet-funding",
+   "resource": "https://www.streamnet.org/about/funding/",
+   "citation": "Funding",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "C18 (supported)",
+   "passages": [
+    {
+     "section_or_page": "NOAA Fisheries section",
+     "quote": "CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.streamnet.org/about/funding/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (web page)",
+   "note": ""
+  },
+  {
+   "source_id": "groot1991",
+   "resource": "https://books.google.ca/books?id=I_S0xCME0CYC",
+   "citation": "Groot and Margolis (1991). Pacific salmon life histories",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://books.google.ca/books?id=I_S0xCME0CYC",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained (book)",
+   "note": "Groot and Margolis are editors: use the bib editor field so APA prints '(Eds.)'; drop the Google Books URL and the note 'Pages: 602'."
+  },
+  {
+   "source_id": "noauthor-fraser-2025",
+   "resource": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
+   "citation": "Pacific Salmon Commission (2025). Fraser River Panel data application",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=202",
+   "fulltext_obtained": false,
+   "fulltext_how": "not read (Shiny app needs JavaScript)",
+   "note": ""
+  },
+  {
+   "source_id": "volk2014",
+   "resource": "https://doi.org/10.1007/s00267-014-0258-2",
+   "citation": "Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C21 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1007/s00267-014-0258-2",
+   "doi": "10.1007/s00267-014-0258-2",
+   "retrieved_title": "Why is Data Sharing in Collaborative Natural Resource Efforts so Hard and What can We Do to Improve it?",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (Europe PMC); Springer blocks scripts",
+   "note": ""
+  },
+  {
+   "source_id": "diack2024",
+   "resource": "https://doi.org/10.23849/npafcb7/x3rlpo23a",
+   "citation": "Diack et al. (2024). Salmon Data Mobilization",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C21 (partly supported); C22 (partly supported); C23 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 63",
+     "quote": "poor funding and staffing for DM means it gets insufficient"
+    },
+    {
+     "section_or_page": "p. 66",
+     "quote": "Policy leadership in the area of SDM would help"
+    },
+    {
+     "section_or_page": "p. 61, abstract",
+     "quote": "have not permeated deeply into the culture of salmon research and conservation"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.23849/npafcb7/x3rlpo23a",
+   "doi": "10.23849/npafcb7/x3rlpo23a",
+   "retrieved_title": "Salmon Data Mobilization",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (NPAFC PDF)",
+   "note": "Add pages 61–76."
+  },
+  {
+   "source_id": "marmorek2011",
+   "resource": "http://www.cohencommission.ca/",
+   "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C22 (partly supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://www.cohencommission.ca/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=500",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
+   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+  },
+  {
+   "source_id": "wilkinson2016",
+   "resource": "https://doi.org/10.1038/sdata.2016.18",
+   "citation": "Wilkinson et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C23 (partly supported); C24 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 1",
+     "quote": "Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation"
+    },
+    {
+     "section_or_page": "title",
+     "quote": "The FAIR Guiding Principles for scientific data management and stewardship"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.nature.com/articles/sdata201618",
+   "doi": "10.1038/sdata.2016.18",
+   "retrieved_title": "The FAIR Guiding Principles for scientific data management and stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": ""
+  },
+  {
+   "source_id": "carroll2019",
+   "resource": "https://doi.org/10.5334/dsj-2019-031",
+   "citation": "Carroll et al. (2019). Indigenous data governance: Strategies from United States Native Nations",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C24 (supported)",
+   "passages": [
+    {
+     "section_or_page": "text",
+     "quote": "Next steps include the release of the C.A.R.E. Principles of Indigenous Data Governance"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.5334/dsj-2019-031",
+   "doi": "10.5334/dsj-2019-031",
+   "retrieved_title": "Indigenous Data Governance: Strategies from United States Native Nations",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": ""
+  },
+  {
+   "source_id": "jennings2023a",
+   "resource": "https://doi.org/10.1038/s41559-023-02161-2",
+   "citation": "Jennings et al. (2023). Applying the \\textquoteleftCARE Principles for Indigenous Data Governance\\textquoteright to ecology and biodiversity research",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C24 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title",
+     "quote": "Applying the 'CARE Principles for Indigenous Data Governance' to ecology and biodiversity research"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1038/s41559-023-02161-2",
+   "doi": "10.1038/s41559-023-02161-2",
+   "retrieved_title": "Applying the ‘CARE Principles for Indigenous Data Governance’ to ecology and biodiversity research",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "Nature page text (may be partial)",
+   "note": ""
+  },
+  {
+   "source_id": "eartheconomics2021",
+   "resource": "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf",
+   "citation": "Earth Economics (2021). The sociocultural significance of Pacific salmon to Tribes and First Nations",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C25 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title page",
+     "quote": "The Sociocultural Significance of Pacific Salmon to Tribes and First Nations"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (PSC PDF)",
+   "note": "The URL is a fragile PSC 'preview_files' address with a hash. Use a stable report page if PSC has one."
+  },
+  {
+   "source_id": "ween2013",
+   "resource": "https://doi.org/10.3390/su5020478",
+   "citation": "Ween and Colombi (2013). Two rivers: The politics of wild salmon, Indigenous rights and natural resource management",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C25 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "This paper compares two rivers, Tana River in Northern Norway and Columbia River on the northwest coast"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.3390/su5020478",
+   "doi": "10.3390/su5020478",
+   "retrieved_title": "Two Rivers: The Politics of Wild Salmon, Indigenous Rights and Natural Resource Management",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (MDPI PDF)",
+   "note": ""
+  },
+  {
+   "source_id": "tattersall-2025-ids-open-data",
+   "resource": "https://doi.org/10.1002/pan3.70161",
+   "citation": "Tattersall et al. (2025). Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C26 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "These two philosophies offer distinct approaches to data sovereignty, creating possible tensions in collaborations between Western scientists and Indigenous Peoples"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1002/pan3.70161",
+   "doi": "10.1002/pan3.70161",
+   "retrieved_title": "Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); Wiley blocks scripts",
+   "note": ""
+  },
+  {
+   "source_id": "bull2022",
+   "resource": "https://doi.org/10.1093/icesjms/fsac099",
+   "citation": "Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\\emphSalmo salar) stocks across multiple scales",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "consequences.md"
+   ],
+   "supports_claims": "C27 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1093/icesjms/fsac099",
+   "doi": "10.1093/icesjms/fsac099",
+   "retrieved_title": "The likely suspects framework: the need for a life cycle approach for managing Atlantic salmon ( Salmo salar ) stocks across multiple scales",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); OUP blocks scripts although the article is CC BY",
+   "note": ""
+  },
+  {
+   "source_id": "marmorek2011",
+   "resource": "http://www.cohencommission.ca/",
+   "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "consequences.md"
+   ],
+   "supports_claims": "C27 (partly supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://www.cohencommission.ca/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=500",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
+   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+  },
+  {
+   "source_id": "peterman2012",
+   "resource": "https://doi.org/10.1139/f2012-063",
+   "citation": "Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "consequences.md"
+   ],
+   "supports_claims": "C28 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "decreasing time trends in productivity have occurred across a large geographic area"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1139/F2012-063",
+   "doi": "10.1139/f2012-063",
+   "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "note": ""
+  },
+  {
+   "source_id": "environm2007",
+   "resource": "https://doi.org/10.17226/12017",
+   "citation": "National Research Council (2007). Environmental data management at NOAA: Archiving, stewardship, and access",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C29 (partly supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://dx.doi.org/10.17226/12017",
+   "doi": "10.17226/12017",
+   "retrieved_title": "Environmental Data Management at NOAA: Archiving, Stewardship, and Access",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained (nationalacademies.org blocks scripts)",
+   "note": ""
+  },
+  {
+   "source_id": "peng2018",
+   "resource": "https://doi.org/10.5334/dsj-2018-015",
+   "citation": "Peng et al. (2018). A conceptual enterprise framework for managing scientific data stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C29 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "text",
+     "quote": "clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.5334/dsj-2018-015",
+   "doi": "10.5334/dsj-2018-015",
+   "retrieved_title": "A Conceptual Enterprise Framework for Managing Scientific Data Stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": ""
+  },
+  {
+   "source_id": "plotkin2014",
+   "resource": "https://doi.org/10.1016/c2012-0-07057-3",
+   "citation": "Plotkin (2014). Data stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C29 (partly supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
+   "doi": "10.1016/c2012-0-07057-3",
+   "retrieved_title": "Data Stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained (book)",
+   "note": "Minor: check the imprint (Morgan Kaufmann) and the book's subtitle."
+  },
+  {
+   "source_id": "bull2022",
+   "resource": "https://doi.org/10.1093/icesjms/fsac099",
+   "citation": "Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\\emphSalmo salar) stocks across multiple scales",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C30 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1093/icesjms/fsac099",
+   "doi": "10.1093/icesjms/fsac099",
+   "retrieved_title": "The likely suspects framework: the need for a life cycle approach for managing Atlantic salmon ( Salmo salar ) stocks across multiple scales",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); OUP blocks scripts although the article is CC BY",
+   "note": ""
+  },
+  {
+   "source_id": "ward-surveyjoin-2025",
+   "resource": "https://doi.org/10.1101/2025.03.14.643022",
+   "citation": "Ward et al. (2025). surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C30 (supported); C31 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "Introduction (PeerJ version)",
+     "quote": "Combining data across jurisdictions can help address these challenges"
+    },
+    {
+     "section_or_page": "Introduction (PeerJ version)",
+     "quote": "differences in data collection methods, priorities, and governance structures"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
+   "doi": "10.1101/2025.03.14.643022",
+   "retrieved_title": "’ surveyjoin ’: A Standardized Database of Fisheries Bottom Trawl Surveys in the Northeast Pacific Ocean",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts",
+   "note": "Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
+  },
+  {
+   "source_id": "carroll2020",
+   "resource": "https://doi.org/10.5334/dsj-2020-043",
+   "citation": "Carroll et al. (2020). The CARE Principles for Indigenous Data Governance",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C32 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title",
+     "quote": "The CARE Principles for Indigenous Data Governance"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.5334/dsj-2020-043",
+   "doi": "10.5334/dsj-2020-043",
+   "retrieved_title": "The CARE Principles for Indigenous Data Governance",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (journal galley)",
+   "note": "Add the article number: Data Science Journal, 19, Article 43."
+  },
+  {
+   "source_id": "johnson2024",
+   "resource": "https://doi.org/10.23849/npafcb7/6a4ddpde4",
+   "citation": "Johnson and van der Stap (2024). Data mobilization through the International Year of the Salmon ocean observing system",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C32 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 51",
+     "quote": "are moving towards open science and open data"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.23849/npafcb7/6a4ddpde4",
+   "doi": "10.23849/npafcb7/6a4ddpde4",
+   "retrieved_title": "Data Mobilization Through the International Year of the Salmon Ocean Observing System",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (NPAFC PDF)",
+   "note": "Add pages 51–60."
+  },
+  {
+   "source_id": "wilkinson2016",
+   "resource": "https://doi.org/10.1038/sdata.2016.18",
+   "citation": "Wilkinson et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C32 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title",
+     "quote": "The FAIR Guiding Principles for scientific data management and stewardship"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.nature.com/articles/sdata201618",
+   "doi": "10.1038/sdata.2016.18",
+   "retrieved_title": "The FAIR Guiding Principles for scientific data management and stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": ""
+  },
+  {
+   "source_id": "gofair-a12-auth",
+   "resource": "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
+   "citation": "A1.2: The protocol allows for an authentication and authorisation procedure, where necessary",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C33 (supported)",
+   "passages": [
+    {
+     "section_or_page": "A1.2 page",
+     "quote": "need to know how they can be accessed, possibly including authentication and authorisation"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (web page)",
+   "note": "Remove the stray 'Web page.' (howpublished); update the URL to www.gofair.foundation (the old one redirects); an n.d. page needs a retrieval date, but the bib note 'Accessed 2026-02-20' is not rendered."
+  },
+  {
+   "source_id": "landi-2020-a-of-fair",
+   "resource": "https://doi.org/10.1162/dint_a_00027",
+   "citation": "Landi et al. (2020). The “A” of FAIR – As Open as Possible, as Closed as Necessary",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C33 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title",
+     "quote": "As Open as Possible, as Closed as Necessary"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://direct.mit.edu/dint/article-abstract/2/1-2/47/9998",
+   "doi": "10.1162/dint_a_00027",
+   "retrieved_title": "The “A” of FAIR – As Open as Possible, as Closed as Necessary",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (University of Barcelona repository copy)",
+   "note": ""
+  },
+  {
+   "source_id": "localcontexts2025",
+   "resource": "https://localcontexts.org/",
+   "citation": "Local Contexts (2025). Local Contexts: Grounding Indigenous rights in data and collections",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C34 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "page text",
+     "quote": "Local Contexts Labels and Notices were created to ground intellectual and cultural property rights in cultural heritage, data, and genetic resources within digital environments"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://localcontexts.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (web page)",
+   "note": ""
+  },
+  {
+   "source_id": "montenegro2019",
+   "resource": "https://doi.org/10.1108/jd-08-2018-0124",
+   "citation": "Montenegro (2019). Subverting the universality of metadata standards",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C34 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "Introduction of the TK labels and their implementation are put forward as an alternative method to such limitations in metadata standards"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1108/JD-08-2018-0124",
+   "doi": "10.1108/jd-08-2018-0124",
+   "retrieved_title": "Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); Emerald blocks scripts",
+   "note": "Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'."
+  },
+  {
+   "source_id": "carroll-2021-operationalizing-care-fair",
+   "resource": "https://doi.org/10.1038/s41597-021-00892-0",
+   "citation": "Carroll et al. (2021). Operationalizing the CARE and FAIR principles for Indigenous data futures",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C35 (supported)",
+   "passages": [
+    {
+     "section_or_page": "text",
+     "quote": "The CARE Principles should not be thought of as only applying to Indigenous Knowledge or Traditional Knowledge but also scientific data"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.nature.com/articles/s41597-021-00892-0",
+   "doi": "10.1038/s41597-021-00892-0",
+   "retrieved_title": "Operationalizing the CARE and FAIR Principles for Indigenous data futures",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": "Add issue and article number: Scientific Data, 8(1), Article 108."
+  },
+  {
+   "source_id": "gbif-2020-sensitive-species-best-practices",
+   "resource": "https://doi.org/10.15468/doc-5jp4-5g10",
+   "citation": "Chapman (2020). Current Best Practices for Generalizing Sensitive Species Occurrence Data",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C35 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title",
+     "quote": "Current Best Practices for Generalizing Sensitive Species Occurrence Data"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://docs.gbif.org/sensitive-species-best-practices/master/en/",
+   "doi": "10.15468/doc-5jp4-5g10",
+   "retrieved_title": "Current Best Practices for Generalizing Sensitive Species Occurrence Data",
+   "resolution_status": "resolved",
+   "resolution_method": "datacite record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (GBIF documentation page)",
+   "note": ""
+  },
+  {
+   "source_id": "peterman2012",
+   "resource": "https://doi.org/10.1139/f2012-063",
+   "citation": "Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "C36 (supported); C38 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract",
+     "quote": "decreasing time trends in productivity have occurred across a large geographic area"
+    },
+    {
+     "section_or_page": "OpenAlex, 2026-12-10",
+     "quote": "cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1139/F2012-063",
+   "doi": "10.1139/f2012-063",
+   "retrieved_title": "A widespread decrease in productivity of sockeye salmon (Oncorhynchus nerka) populations in western North America",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report",
+   "note": ""
+  },
+  {
+   "source_id": "marmorek2011",
+   "resource": "http://www.cohencommission.ca/",
+   "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://www.cohencommission.ca/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=500",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained: no open copy found; the bib URL returns HTTP 500",
+   "note": "The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+  },
+  {
+   "source_id": "plotkin2014",
+   "resource": "https://doi.org/10.1016/c2012-0-07057-3",
+   "citation": "Plotkin (2014). Data stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
+   "doi": "10.1016/c2012-0-07057-3",
+   "retrieved_title": "Data Stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained (book)",
+   "note": "Minor: check the imprint (Morgan Kaufmann) and the book's subtitle."
+  },
+  {
+   "source_id": "roche2020",
+   "resource": "https://doi.org/10.1139/facets-2020-0008",
+   "citation": "Roche et al. (2020). Open government data and environmental science: a federal Canadian perspective",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "C40 (partly supported); C40 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "PDF p. 14",
+     "quote": "the appointment of a Government of Canada Chief Data Steward to help coordinate decisions"
+    },
+    {
+     "section_or_page": "PDF p. 13",
+     "quote": "stronger governance to ensure that data are managed holistically as a strategic asset"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1139/facets-2020-0008",
+   "doi": "10.1139/facets-2020-0008",
+   "retrieved_title": "Open government data and environmental science: a federal Canadian perspective",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (Zenodo author copy)",
+   "note": "Capitalize the first word after the colon: 'A federal Canadian perspective'."
+  },
+  {
+   "source_id": "github-com-salmon-data-mobilization-salmon-domai",
+   "resource": "https://github.com/salmon-data-mobilization/salmon-domain-ontology/",
+   "citation": "Web page linked from the manuscript: github.com/salmon-data-mobilization/salmon-domain-ontology/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-01 (supported)",
+   "passages": [
+    {
+     "section_or_page": "repository description",
+     "quote": "Shared salmon interoperability ontology for cross-organization data integration"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/salmon-data-mobilization/salmon-domain-ontology/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "knb-ecoinformatics-org-knb-d1-mn-v2-node",
+   "resource": "https://knb.ecoinformatics.org/knb/d1/mn/v2/node",
+   "citation": "Web page named in the manuscript: knb.ecoinformatics.org/knb/d1/mn/v2/node",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-02 (supported)",
+   "passages": [
+    {
+     "section_or_page": "KNB node API",
+     "quote": "<name>KNB Data Repository</name>"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://knb.ecoinformatics.org/knb/d1/mn/v2/node",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "zenodo-org",
+   "resource": "https://zenodo.org/",
+   "citation": "Web page named in the manuscript: zenodo.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-03 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Zenodo"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://zenodo.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "orcid-org",
+   "resource": "https://orcid.org/",
+   "citation": "Web page named in the manuscript: orcid.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-04 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "ORCID"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://orcid.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "api-ror-org-v2-organizations-query-salmon",
+   "resource": "https://api.ror.org/v2/organizations?query=salmon",
+   "citation": "Web page named in the manuscript: api.ror.org/v2/organizations?query=salmon",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-05 (supported)",
+   "passages": [
+    {
+     "section_or_page": "ROR API v2",
+     "quote": "\"id\":\"https://ror.org/04901nj56\""
+    }
+   ],
+   "passage_located": true,
+   "url": "https://api.ror.org/v2/organizations?query=salmon",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "datacite-org",
+   "resource": "https://datacite.org/",
+   "citation": "Web page named in the manuscript: datacite.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-06 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "DataCite – Connecting Research, Advancing Knowledge"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://datacite.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "eml-ecoinformatics-org",
+   "resource": "https://eml.ecoinformatics.org/",
+   "citation": "Web page named in the manuscript: eml.ecoinformatics.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-07 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Ecological Metadata Language (EML)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://eml.ecoinformatics.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "api-github-com-repos-gbif-dwc-dp",
+   "resource": "https://api.github.com/repos/gbif/dwc-dp",
+   "citation": "Web page named in the manuscript: api.github.com/repos/gbif/dwc-dp",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-08 (supported)",
+   "passages": [
+    {
+     "section_or_page": "repository description (GitHub API)",
+     "quote": "Darwin Core Data Package schemas"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://api.github.com/repos/gbif/dwc-dp",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "api-gbif-org-v1-dataset-72de3af4-1572-4f2d-8006",
+   "resource": "https://api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c",
+   "citation": "Web page named in the manuscript: api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-09 (supported)",
+   "passages": [
+    {
+     "section_or_page": "GBIF API dataset record",
+     "quote": "\"title\":\"Hakai Institute Juvenile Salmon Program\""
+    }
+   ],
+   "passage_located": true,
+   "url": "https://api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "frdr-dfdr-ca-repo",
+   "resource": "https://www.frdr-dfdr.ca/repo/",
+   "citation": "Web page named in the manuscript: frdr-dfdr.ca/repo/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-10 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Home | FRDR-DFDR"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.frdr-dfdr.ca/repo/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "sciencebase-gov-catalog",
+   "resource": "https://www.sciencebase.gov/catalog/",
+   "citation": "Web page named in the manuscript: sciencebase.gov/catalog/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-11 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "ScienceBase Catalog Home"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.sciencebase.gov/catalog/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "docs-github-com-en-repositories-archiving-a-gith",
+   "resource": "https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content",
+   "citation": "Web page named in the manuscript: docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-conte",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-12 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Issuing a persistent identifier for your repository with Zenodo"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "creativecommons-org-licenses-by-4-0-deed-en",
+   "resource": "https://creativecommons.org/licenses/by/4.0/deed.en",
+   "citation": "Web page named in the manuscript: creativecommons.org/licenses/by/4.0/deed.en",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-13 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Deed - Attribution 4.0 International - Creative Commons"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "countermetrics-org",
+   "resource": "https://www.countermetrics.org/",
+   "citation": "Web page named in the manuscript: countermetrics.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-14 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Home - COUNTER Metrics"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.countermetrics.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "rd-alliance-org-groups-salmon-research-and-monit",
+   "resource": "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/members/all-members/",
+   "citation": "Web page named in the manuscript: rd-alliance.org/groups/salmon-research-and-monitoring-ig/members/all-members/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-15 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Salmon Research and Monitoring IG Members"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/members/all-members/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "coretrustseal-2022-requirements",
+   "resource": "https://doi.org/10.5281/zenodo.7051096",
+   "citation": "CoreTrustSeal (2022). CoreTrustSeal Trustworthy Digital Repositories Requirements 2023–2025 (Extended Guidance)",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "C41 (supported)",
+   "passages": [
+    {
+     "section_or_page": "title page",
+     "quote": "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://zenodo.org/records/7051096",
+   "doi": "10.5281/zenodo.7051096",
+   "retrieved_title": "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025 Extended Guidance",
+   "resolution_status": "resolved",
+   "resolution_method": "datacite record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (Zenodo PDF)",
+   "note": "Minor: DataCite names the author as the CoreTrustSeal Standards and Certification Board."
+  },
+  {
+   "source_id": "iso9241-210-2019",
+   "resource": "https://www.iso.org/standard/77520.html",
+   "citation": "International Organization for Standardization (2019). Ergonomics of human-system interaction—Part 210: Human-centred design for interactive systems",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "C42 (supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://www.iso.org/standard/77520.html",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=403",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained (paywalled standard; iso.org blocks scripts)",
+   "note": ""
+  },
+  {
+   "source_id": "raw-githubusercontent-com-br-johnson-sdm-paper-r",
+   "resource": "https://raw.githubusercontent.com/Br-Johnson/sdm-paper/refs/heads/main/examples/Cal_DMP.pdf",
+   "citation": "Web page linked from the manuscript: raw.githubusercontent.com/Br-Johnson/sdm-paper/refs/heads/main/examples/Cal_DMP.pdf",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-1.1a (supported)",
+   "passages": [
+    {
+     "section_or_page": "PDF title page (October 1, 2022); section 'Roles and Responsibilities'",
+     "quote": "Data Management Strategy for the Spring-Run Chinook Salmon Juvenile Production Estimate"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://raw.githubusercontent.com/Br-Johnson/sdm-paper/refs/heads/main/examples/Cal_DMP.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "dmptool-org-public-templates-page-all",
+   "resource": "https://dmptool.org/public_templates?page=ALL",
+   "citation": "Web page linked from the manuscript: dmptool.org/public_templates?page=ALL",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-1.1b (supported)",
+   "passages": [
+    {
+     "section_or_page": "page heading 'Funder Requirements'",
+     "quote": "Templates for data management plans are based on the specific requirements listed in funder policy"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://dmptool.org/public_templates?page=ALL",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "noaa-gov-sites-default-files-2025-03-nao-212-15b",
+   "resource": "https://www.noaa.gov/sites/default/files/2025-03/NAO_212-15B_-_Data_Management_Handbook.pdf",
+   "citation": "Web page linked from the manuscript: noaa.gov/sites/default/files/2025-03/NAO_212-15B_-_Data_Management_Handbook.pdf",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://www.noaa.gov/sites/default/files/2025-03/NAO_212-15B_-_Data_Management_Handbook.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=403",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained",
+   "note": ""
+  },
+  {
+   "source_id": "fisheriesservices-nwifc-org",
+   "resource": "https://fisheriesservices.nwifc.org/",
+   "citation": "Web page linked from the manuscript: fisheriesservices.nwifc.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-1.2a (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "home page, 'Fisheries Services Website Objective'; site menu",
+     "quote": "Provide reference material to technical staff of the treaty Indian tribes in western Washington"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://fisheriesservices.nwifc.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "psc-org-membership-lists",
+   "resource": "https://www.psc.org/membership-lists/",
+   "citation": "Web page linked from the manuscript: psc.org/membership-lists/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-1.3a (supported)",
+   "passages": [
+    {
+     "section_or_page": "tab 'Technical Committee on Data Sharing'",
+     "quote": "Technical Committee on Data Sharing ... Canadian ... U.S. ... (Co-Chair)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.psc.org/membership-lists/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fisheries-noaa-gov-inport-item-18587",
+   "resource": "https://www.fisheries.noaa.gov/inport/item/18587",
+   "citation": "Web page linked from the manuscript: fisheries.noaa.gov/inport/item/18587",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-1.4a (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "InPort XML export, support-roles (record 18587); compared with records 17247 and 20587",
+     "quote": "<support-role-type>Metadata Contact</support-role-type> <from-date>2015-10-01</from-date> <contact-type>Organization</contact-type>"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fisheries.noaa.gov/inport/item/18587",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fws-gov-policy-library-274fw1",
+   "resource": "https://www.fws.gov/policy-library/274fw1",
+   "citation": "Web page linked from the manuscript: fws.gov/policy-library/274fw1",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://www.fws.gov/policy-library/274fw1",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=403",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained",
+   "note": ""
+  },
+  {
+   "source_id": "obis-org-dataset-bdbfda38-c0fd-483c-85eb-4202baf",
+   "resource": "https://obis.org/dataset/bdbfda38-c0fd-483c-85eb-4202baff1e52",
+   "citation": "Web page linked from the manuscript: obis.org/dataset/bdbfda38-c0fd-483c-85eb-4202baff1e52",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.1a (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "OBIS API v3 dataset record: title, citation, institutes, source URL (OBIS Canada IPT)",
+     "quote": "Expedition [Data set]. North Pacific Anadromous Fish Commission. https://doi.org/10.21966/4J6T-GB64"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://obis.org/dataset/bdbfda38-c0fd-483c-85eb-4202baff1e52",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "doi-org-10-5281-zenodo-14194638",
+   "resource": "https://doi.org/10.5281/zenodo.14194638",
+   "citation": "Web page linked from the manuscript: doi.org/10.5281/zenodo.14194638",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.3b (supported); A1-5.3d (supported)",
+   "passages": [
+    {
+     "section_or_page": "Zenodo versions API, stats (cumulative over all 4 versions since 2024-11-20); Salmon Data Library page data (\"exportcount\":230, no view count)",
+     "quote": "\"views\": 764 ... \"unique_views\": 688"
+    },
+    {
+     "section_or_page": "Zenodo record description (latest version, record 19959144)",
+     "quote": "This dataset is a cleaned version of the New Salmon Escapement Database (NuSEDS)"
+    },
+    {
+     "section_or_page": "Zenodo versions API: 4 versions (records 14194639, 14225367, 15625993, 19959144), publication dates 2024-11-20, 2024-11-25, 2025-04-15, 2026-02-20",
+     "quote": "cleaned version of the New Salmon Escapement Database (NuSEDS) from 2025-11-03"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.5281/zenodo.14194638",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "dfo-pacific-science-github-io-data-stewardship-u",
+   "resource": "https://dfo-pacific-science.github.io/data-stewardship-unit/reference_info/publishing_data_externally.html",
+   "citation": "Web page linked from the manuscript: dfo-pacific-science.github.io/data-stewardship-unit/reference_info/publishing_data_externa",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.3a (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "page introduction; Table 1 'External Platform Use Guidelines'",
+     "quote": "intended for scientists and technical staff in the DFO Pacific Region Science Branch"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://dfo-pacific-science.github.io/data-stewardship-unit/reference_info/publishing_data_externally.html",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fisheries-noaa-gov-s3-2024-09-ldsw-executive-sum",
+   "resource": "https://www.fisheries.noaa.gov/s3//2024-09/LDSW-Executive-Summary-508.pdf",
+   "citation": "Web page linked from the manuscript: fisheries.noaa.gov/s3//2024-09/LDSW-Executive-Summary-508.pdf",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.3b (supported)",
+   "passages": [
+    {
+     "section_or_page": "Legacy Data Systems Workshop executive summary, Fisheries Information System Program (2023 workshop)",
+     "quote": "evaluation and prioritization of legacy data systems and document which systems will be displaced when"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fisheries.noaa.gov/s3//2024-09/LDSW-Executive-Summary-508.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "doi-org-10-5281-zenodo-15801551",
+   "resource": "https://doi.org/10.5281/zenodo.15801551",
+   "citation": "Web page linked from the manuscript: doi.org/10.5281/zenodo.15801551",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.1a (supported)",
+   "passages": [
+    {
+     "section_or_page": "Zenodo API record: metadata.creators (2 of 2 with ORCID, affiliation Fisheries and Oceans Canada)",
+     "quote": "West Coast of Vancouver Island Natural-Origin Chinook Salmon (Oncorhynchus tshawytscha) Stock Assessment"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.5281/zenodo.15801551",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "ices-dk-science-documents-external-publication-s",
+   "resource": "https://www.ices.dk/Science/Documents/External-Publication-Submission-Guidelines.pdf",
+   "citation": "Web page linked from the manuscript: ices.dk/Science/Documents/External-Publication-Submission-Guidelines.pdf",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.1b (supported)",
+   "passages": [
+    {
+     "section_or_page": "submission guidelines PDF, list of form fields",
+     "quote": "Contributors (ORCID) If possible, add the ORCID reference of the authors/editors."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.ices.dk/Science/Documents/External-Publication-Submission-Guidelines.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "ror-org-search-page-1-query-salmon",
+   "resource": "https://ror.org/search?page=1&query=salmon",
+   "citation": "Web page linked from the manuscript: ror.org/search?page=1&query=salmon",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.2a (supported)",
+   "passages": [
+    {
+     "section_or_page": "ROR API v2 /organizations?query=salmon: 15 results (names.value; ROR IDs 04901nj56 and 04t98w133)",
+     "quote": "\"value\":\"Pacific Salmon Foundation\" ... \"value\":\"Pacific Salmon Commission\""
+    }
+   ],
+   "passage_located": true,
+   "url": "https://ror.org/search?page=1&query=salmon",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch via ROR API",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "commons-datacite-org-ror-org-04901nj56",
+   "resource": "https://commons.datacite.org/ror.org/04901nj56",
+   "citation": "Web page linked from the manuscript: commons.datacite.org/ror.org/04901nj56",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.2b (supported)",
+   "passages": [
+    {
+     "section_or_page": "DataCite REST API /dois?affiliation-id=ror.org/04901nj56 (citationCount, viewCount and downloadCount summed over the 16 DOIs)",
+     "quote": "\"meta\":{\"total\":16"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://commons.datacite.org/ror.org/04901nj56",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch via DataCite API",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "data-npafc-org",
+   "resource": "https://data.npafc.org",
+   "citation": "Web page linked from the manuscript: data.npafc.org",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.3a (supported); A1-4.1b (supported)",
+   "passages": [
+    {
+     "section_or_page": "CKAN API package_search (89 datasets, organization 'iys'); DataCite API for 10.21966/a59e-0t51 and prefix 10.21966 (client hakai.dfukgl, 'Hakai Institute')",
+     "quote": "\"publisher\":\"North Pacific Anadromous Fish Commission\""
+    },
+    {
+     "section_or_page": "dataset page 'Harvested From' link to ISO 19115-3 XML (metadata-generator-proxy.server.hakai.app)",
+     "quote": "xmlns:mdb=\"http://standards.iso.org/iso/19115/-3/mdb/2.0\""
+    },
+    {
+     "section_or_page": "CKAN API package_search, license_id facet (89 datasets)",
+     "quote": "\"name\": \"CC-BY-4.0\", ... \"count\": 87 ... \"name\": \"CC0\", \"display_name\": \"CC0\", \"count\": 2"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://data.npafc.org",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "api-crossref-org-prefixes-10-23849-works-rows-10",
+   "resource": "https://api.crossref.org/prefixes/10.23849/works?rows=1000&select=DOI,title,container-title,type,issued,published",
+   "citation": "Web page named in the manuscript: api.crossref.org/prefixes/10.23849/works?rows=1000&select=DOI,title,container-title,type,i",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.3b (supported)",
+   "passages": [
+    {
+     "section_or_page": "Crossref API works for prefix 10.23849: 325 DOIs; container-title counts: Technical Report 237, North Pacific Anadromous Fish Commission Bulletin 74",
+     "quote": "\"total-results\":325 ... \"container-title\":[\"Technical Report\"]"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://api.crossref.org/prefixes/10.23849/works?rows=1000&select=DOI,title,container-title,type,issued,published",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "stateofsalmon-psf-ca",
+   "resource": "https://stateofsalmon.psf.ca/",
+   "citation": "Web page named in the manuscript: stateofsalmon.psf.ca/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.3c (supported)",
+   "passages": [
+    {
+     "section_or_page": "'Download the Report' page (suggested citation; DOIs for 2024, 2025, 2026); DataCite API",
+     "quote": "Pacific Salmon Foundation (2026). State of Salmon 2026 Report. ... https://doi.org/10.60740/stateofsalmon.2026"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://stateofsalmon.psf.ca/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "alaskasalmonandpeople-org-region-bristol-bay",
+   "resource": "https://alaskasalmonandpeople.org/region/bristol-bay/",
+   "citation": "Web page linked from the manuscript: alaskasalmonandpeople.org/region/bristol-bay/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.4a (supported)",
+   "passages": [
+    {
+     "section_or_page": "Bristol Bay page, captions of the three data figures (KNB DOIs 10.5063/F1BR8QG4, F18P5XTN, F1WW7FZ2)",
+     "quote": "Knowledge Network for Biocomplexity. doi:10.5063/F1BR8QG4"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://alaskasalmonandpeople.org/region/bristol-bay/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "usgs-gov-data-management-digital-object-identifi",
+   "resource": "https://www.usgs.gov/data-management/digital-object-identifiers",
+   "citation": "Web page linked from the manuscript: usgs.gov/data-management/digital-object-identifiers",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.5a (supported)",
+   "passages": [
+    {
+     "section_or_page": "page sections on data releases (DataCite) and series publications (Crossref prefix 10.3133)",
+     "quote": "must be assigned a DOI generated by the USGS Asset Identifier Service (AIS)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.usgs.gov/data-management/digital-object-identifiers",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "marinedata-psf-ca-data-data-submission-form",
+   "resource": "https://marinedata.psf.ca/data/data-submission-form/",
+   "citation": "Web page linked from the manuscript: marinedata.psf.ca/data/data-submission-form/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.1a (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "Data Submission Form - PSF Marine Data Centre: 'Metadata format' choices; fields for data without metadata",
+     "quote": "Metadata format ... iso-19115/19139 ... fgdc-csdgm ... esri, in xml format ... other / unknown"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://marinedata.psf.ca/data/data-submission-form/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "gbif-org-dataset-72de3af4-1572-4f2d-8006-2bfa200",
+   "resource": "https://www.gbif.org/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c",
+   "citation": "Web page linked from the manuscript: gbif.org/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.2a (supported); A1-5.2b (supported)",
+   "passages": [
+    {
+     "section_or_page": "GBIF API /v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c (title, DOI, endpoints, OBIS Canada IPT)",
+     "quote": "\"title\":\"Hakai Institute Juvenile Salmon Program\" ... \"type\":\"DWC_ARCHIVE\""
+    },
+    {
+     "section_or_page": "GBIF API dataset record",
+     "quote": "\"doi\":\"10.21966/1.566666\" ... \"type\":\"DWC_ARCHIVE\" ... \"license\":\"http://creativecommons.org/licenses/by/4.0/legalcode\""
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.gbif.org/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch via GBIF API",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "gbif-org-dataset-search-project-id-iys",
+   "resource": "https://www.gbif.org/dataset/search?project_id=IYS",
+   "citation": "Web page linked from the manuscript: gbif.org/dataset/search?project_id=IYS",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.2b (supported)",
+   "passages": [
+    {
+     "section_or_page": "GBIF API /v1/dataset/search?projectId=IYS (publishing organizations)",
+     "quote": "\"endOfRecords\":true,\"count\":11"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.gbif.org/dataset/search?project_id=IYS",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch via GBIF API",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "streamnet-org-wp-content-uploads-2023-11-streamn",
+   "resource": "https://www.streamnet.org/wp-content/uploads/2023/11/StreamNetExchangeStandard2024-1.zip",
+   "citation": "Web page named in the manuscript: streamnet.org/wp-content/uploads/2023/11/StreamNetExchangeStandard2024-1.zip",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.2c (supported)",
+   "passages": [
+    {
+     "section_or_page": "StreamNetExchangeStandard2024-1.pdf (inside the ZIP), I. Introduction",
+     "quote": "Codes/Conventions provides lookup codes, business rules, or additional information for the various fields."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.streamnet.org/wp-content/uploads/2023/11/StreamNetExchangeStandard2024-1.zip",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-salmon-data-mobilization-salmon-domai",
+   "resource": "https://github.com/salmon-data-mobilization/salmon-domain-ontology/",
+   "citation": "Web page linked from the manuscript: github.com/salmon-data-mobilization/salmon-domain-ontology/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.3a (supported)",
+   "passages": [
+    {
+     "section_or_page": "repository description and README (canonical namespace w3id.org/smn)",
+     "quote": "Shared salmon interoperability ontology for cross-organization data integration"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/salmon-data-mobilization/salmon-domain-ontology/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "dfo-pacific-science-github-io-dfo-salmon-ontolog",
+   "resource": "https://dfo-pacific-science.github.io/dfo-salmon-ontology/",
+   "citation": "Web page linked from the manuscript: dfo-pacific-science.github.io/dfo-salmon-ontology/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.3b (supported)",
+   "passages": [
+    {
+     "section_or_page": "ontology documentation header; term list reusing smn: IRIs",
+     "quote": "Release: 2026-08-16 ... Revision: 0.0.9 ... https://w3id.org/smn/Population"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://dfo-pacific-science.github.io/dfo-salmon-ontology/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "wdfw-wa-gov-fishing-management-hatcheries-escape",
+   "resource": "https://wdfw.wa.gov/fishing/management/hatcheries/escapement",
+   "citation": "Web page linked from the manuscript: wdfw.wa.gov/fishing/management/hatcheries/escapement",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.3c (supported)",
+   "passages": [
+    {
+     "section_or_page": "page section 'Definitions'; compared with the weekly report of 5 March 2026",
+     "quote": "Adult Total: Number of full-sized sexually mature fish handled at the facility."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://wdfw.wa.gov/fishing/management/hatcheries/escapement",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fpc-org-111-sharedfiles-columbiariverbasinadultf",
+   "resource": "https://www.fpc.org/111_sharedfiles/ColumbiaRiverBasinAdultFishPassageCountsMetadata.pdf",
+   "citation": "Web page linked from the manuscript: fpc.org/111_sharedfiles/ColumbiaRiverBasinAdultFishPassageCountsMetadata.pdf",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "",
+   "passages": [
+    {
+     "section_or_page": "metadata PDF, 'Creators' and 'Contributors' lists",
+     "quote": "Creators: ... United States Army Corps of Engineers (USACE) ... Oregon Department of Fish & Wildlife"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fpc.org/111_sharedfiles/ColumbiaRiverBasinAdultFishPassageCountsMetadata.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "api-ptagis-org-index-html",
+   "resource": "https://api.ptagis.org/index.html",
+   "citation": "Web page linked from the manuscript: api.ptagis.org/index.html",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.1a (supported)",
+   "passages": [
+    {
+     "section_or_page": "OpenAPI spec /swagger/v1/swagger.json ('PTAGIS API' v1, 83 paths); PSMFC PTAGIS program page (200)",
+     "quote": "Retrieves all, unique observations for an interrogation site and a given year"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://api.ptagis.org/index.html",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "data-npafc-org-api-3-action-package-search-q-sal",
+   "resource": "https://data.npafc.org/api/3/action/package_search?q=salmon",
+   "citation": "Web page linked from the manuscript: data.npafc.org/api/3/action/package_search?q=salmon",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.1b (supported)",
+   "passages": [
+    {
+     "section_or_page": "CKAN Action API response",
+     "quote": "\"success\": true ... \"count\": 89"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://data.npafc.org/api/3/action/package_search?q=salmon",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "data-npafc-org-dataset-ca-cioos-2dac6609-3541-45",
+   "resource": "https://data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621?local=en",
+   "citation": "Web page linked from the manuscript: data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621?local=en",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.2a (partly supported); A1-6.2a (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "DataCite API 10.21966/a59e-0t51 (title, publisher NPAFC, CC BY 4.0); landing page without '?local=en' (200)",
+     "quote": "Genetic stock identification of salmon collected by the multi-vessel 2022 International Year of the Salmon"
+    },
+    {
+     "section_or_page": "landing page without '?local=en' (Citation section, Licence, Responsible Organizations)",
+     "quote": "Citation Download Citation BibTeX Bib.TXT CSL Bibliography CSL Citation RIS"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621?local=en",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=404",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained",
+   "note": ""
+  },
+  {
+   "source_id": "sciencebase-gov-catalog-item-50dfaef8e4b0dfbe79e",
+   "resource": "https://www.sciencebase.gov/catalog/item/50dfaef8e4b0dfbe79e6e88a",
+   "citation": "Web page linked from the manuscript: sciencebase.gov/catalog/item/50dfaef8e4b0dfbe79e6e88a",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.2c (supported)",
+   "passages": [
+    {
+     "section_or_page": "item JSON (?format=json): distributionLinks and Shapefile facet (7 files, about 28 MB)",
+     "quote": "\"title\":\"Download Attached Files\" ... \"name\":\"StateoftheSalmo.zip\""
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.sciencebase.gov/catalog/item/50dfaef8e4b0dfbe79e6e88a",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fisheries-noaa-gov-resource-data-us-atlantic-sal",
+   "resource": "https://www.fisheries.noaa.gov/resource/data/us-atlantic-salmon-assessment-committee-database",
+   "citation": "Web page linked from the manuscript: fisheries.noaa.gov/resource/data/us-atlantic-salmon-assessment-committee-database",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.2d (supported)",
+   "passages": [
+    {
+     "section_or_page": "resource page description; 'Last Updated: 5/29/26'",
+     "quote": "The database is updated annually and finalized following the annual U.S. Atlantic Assessment Committee Meeting"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fisheries.noaa.gov/resource/data/us-atlantic-salmon-assessment-committee-database",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-salmonwatersheds-population-indicator",
+   "resource": "https://github.com/salmonwatersheds/population-indicators/tree/master/spawner-surveys/code",
+   "citation": "Web page linked from the manuscript: github.com/salmonwatersheds/population-indicators/tree/master/spawner-surveys/code",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.3a (supported)",
+   "passages": [
+    {
+     "section_or_page": "GitHub contents API, spawner-surveys/code",
+     "quote": "1_nuseds_collation.rmd"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/salmonwatersheds/population-indicators/tree/master/spawner-surveys/code",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "bookdown-org-salmonwatersheds-1-nuseds-collation",
+   "resource": "https://bookdown.org/salmonwatersheds/1_nuseds_collation/",
+   "citation": "Web page linked from the manuscript: bookdown.org/salmonwatersheds/1_nuseds_collation/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "",
+   "passages": [
+    {
+     "section_or_page": "bookdown URL (also /index.html: 403); links in the Zenodo description; spawner-surveys/README.md on GitHub",
+     "quote": "<Code>AccessDenied</Code>"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://bookdown.org/salmonwatersheds/1_nuseds_collation/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=403",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-pacific-salmon-assess-yukon-chinook-s",
+   "resource": "https://github.com/Pacific-salmon-assess/Yukon-Chinook-stock-assessment-2025",
+   "citation": "Web page linked from the manuscript: github.com/Pacific-salmon-assess/Yukon-Chinook-stock-assessment-2025",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.4a (supported)",
+   "passages": [
+    {
+     "section_or_page": "analysis/data/README.md; repository tree (analysis/data/raw, analysis/data/generated, renv.lock, renv/)",
+     "quote": "`generated` data are files generated from the analyses in this repository."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/Pacific-salmon-assess/Yukon-Chinook-stock-assessment-2025",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "rmpc-org-committees-dswg",
+   "resource": "https://www.rmpc.org/committees/dswg/",
+   "citation": "Web page linked from the manuscript: rmpc.org/committees/dswg/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.5a (supported)",
+   "passages": [
+    {
+     "section_or_page": "DSWG page document list; PSC Format Version 5.0 Agency Data Migration Guide (April 2026), 'Breaking Change' column",
+     "quote": "The changes listed in this migration guide include breaking physical format changes (breaking changes)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.rmpc.org/committees/dswg/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-hakaiinstitute-jsp-data-releases",
+   "resource": "https://github.com/HakaiInstitute/jsp-data/releases",
+   "citation": "Web page linked from the manuscript: github.com/HakaiInstitute/jsp-data/releases",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.5b (supported)",
+   "passages": [
+    {
+     "section_or_page": "GitHub releases API (v1.0.2 to v1.5.0); CHANGELOG.md (Added / Changed / Fixed per version)",
+     "quote": "## [1.3.1] - 2022-05-19 ### Fixed"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/HakaiInstitute/jsp-data/releases",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fisheries-noaa-gov-inport-item-20587",
+   "resource": "https://www.fisheries.noaa.gov/inport/item/20587",
+   "citation": "Web page linked from the manuscript: fisheries.noaa.gov/inport/item/20587",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.6a (supported)",
+   "passages": [
+    {
+     "section_or_page": "InPort XML: data-access-constraints; data-protection-plan",
+     "quote": "Once data is captured to physical media (every 1-3 days), a duplicate is made"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fisheries.noaa.gov/inport/item/20587",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "sos-wa-gov-sites-default-files-2025-06-departmen",
+   "resource": "https://www.sos.wa.gov/sites/default/files/2025-06/department-of-fish-and-wildlife-records-retention-schedule.pdf",
+   "citation": "Web page linked from the manuscript: sos.wa.gov/sites/default/files/2025-06/department-of-fish-and-wildlife-records-retention-s",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-5.6b (supported)",
+   "passages": [
+    {
+     "section_or_page": "DAN 74-10-07126 'Hatcheries and Fish Farms' (Rev. 5); schedule Version 1.12 (August 2025)",
+     "quote": "Retain for 10 years after end of calendar year then Transfer to Washington State Archives"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.sos.wa.gov/sites/default/files/2025-06/department-of-fish-and-wildlife-records-retention-schedule.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fisheries-noaa-gov-inport-item-17247",
+   "resource": "https://www.fisheries.noaa.gov/inport/item/17247",
+   "citation": "Web page linked from the manuscript: fisheries.noaa.gov/inport/item/17247",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-6.2b (supported)",
+   "passages": [
+    {
+     "section_or_page": "landing page 'Metadata Record Citation'; 'Citation Examples' page (/inport/item/17247/citation)",
+     "quote": "AFSC/ABL: Karluk sockeye salmon scale time series [InPort metadata record]"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fisheries.noaa.gov/inport/item/17247",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "support-datacite-org-docs-api",
+   "resource": "https://support.datacite.org/docs/api",
+   "citation": "Web page linked from the manuscript: support.datacite.org/docs/api",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-6.3a (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title; API itself used in A1-3.2b (affiliation-id query)",
+     "quote": "DataCite REST API"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://support.datacite.org/docs/api",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "npafc-org-bulletin-7",
+   "resource": "https://www.npafc.org/bulletin-7/",
+   "citation": "Web page named in the manuscript: npafc.org/bulletin-7/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "",
+   "passages": [
+    {
+     "section_or_page": "Bulletin 7 issue page (npafc.org/bulletin-7/); Crossref (issue 2024-12-06)",
+     "quote": "Salmon in a Rapidly Changing World: Synthesis of the International Year of the Salmon"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.npafc.org/bulletin-7/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "npafc-org-wp-content-uploads-public-documents-bu",
+   "resource": "https://www.npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf",
+   "citation": "Web page named in the manuscript: npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-6.4b (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "Bulletin 7 article 1 PDF (003_IYS.pdf): reference-list entry for the IYS High Seas Expeditions dataset (Version v4), cited author-year in the Results",
+     "quote": "[Data set]. N. Pac. Anadr. Fish Comm. https://doi.org/10.21966/81jn-6p63"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "doi-org-10-5281-zenodo-15625993",
+   "resource": "https://doi.org/10.5281/zenodo.15625993",
+   "citation": "Web page linked from the manuscript: doi.org/10.5281/zenodo.15625993",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-6.4c (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "Crossref reference list of 10.1139/cjfas-2024-0387 (ref9); description of the current Zenodo version (record 19959144)",
+     "quote": "\"DOI\":\"10.5281/zenodo.14194638\" ... corresponds to V3 (2025-04-15)."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.5281/zenodo.15625993",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "rd-alliance-org-groups-salmon-research-and-monit-2",
+   "resource": "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/",
+   "citation": "Web page linked from the manuscript: rd-alliance.org/groups/salmon-research-and-monitoring-ig/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-7.1a (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title after redirect (302) to the group's member list",
+     "quote": "Salmon Research and Monitoring IG Members"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "pnamp-org-event-workshop-fishing-for-clarity-kno",
+   "resource": "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/",
+   "citation": "Web page linked from the manuscript: pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizat",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-7.2a (supported)",
+   "passages": [
+    {
+     "section_or_page": "PNAMP event page",
+     "quote": "AFS Washington-British Columbia Chapter Meeting Vancouver BC March 10, 2025"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "salmonprize-com",
+   "resource": "https://salmonprize.com/",
+   "citation": "Web page linked from the manuscript: salmonprize.com/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-7.3a (supported)",
+   "passages": [
+    {
+     "section_or_page": "home page",
+     "quote": "The Salmon Prize project is a race to discover, predict and conserve Pacific Salmon returns"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://salmonprize.com/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "kaggle-com-competitions-smart-dots-ai-challenge",
+   "resource": "https://www.kaggle.com/competitions/smart-dots-ai-challenge-can-your-algorithm-read-fish-ages",
+   "citation": "Web page linked from the manuscript: kaggle.com/competitions/smart-dots-ai-challenge-can-your-algorithm-read-fish-ages",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-7.3b (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "SmartDots AI Challenge: Can Your Algorithm Read Fish Ages"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.kaggle.com/competitions/smart-dots-ai-challenge-can-your-algorithm-read-fish-ages",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "obis-org",
+   "resource": "https://obis.org/",
+   "citation": "Web page linked from the manuscript: obis.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.1-L1 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Ocean Biodiversity Information System (OBIS)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://obis.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "gbif-org",
+   "resource": "https://www.gbif.org/",
+   "citation": "Web page linked from the manuscript: gbif.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.1-L2 (supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://www.gbif.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch via GBIF API",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "knb-ecoinformatics-org",
+   "resource": "https://knb.ecoinformatics.org/",
+   "citation": "Web page linked from the manuscript: knb.ecoinformatics.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.2-L1 (supported)",
+   "passages": [
+    {
+     "section_or_page": "KNB node API (/knb/d1/mn/v2/node); home page is a JavaScript app (200)",
+     "quote": "<name>KNB Data Repository</name>"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://knb.ecoinformatics.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "zenodo-org",
+   "resource": "https://zenodo.org/",
+   "citation": "Web page linked from the manuscript: zenodo.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-2.2-L2 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Zenodo"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://zenodo.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "orcid-org",
+   "resource": "https://orcid.org/",
+   "citation": "Web page linked from the manuscript: orcid.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.1-L1 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "ORCID"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://orcid.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "datacite-org",
+   "resource": "https://datacite.org/",
+   "citation": "Web page linked from the manuscript: datacite.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-3.3-L1 (supported); A1-4.1-L3 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "DataCite – Connecting Research, Advancing Knowledge"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://datacite.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "iso-org-standard-53798-html",
+   "resource": "https://www.iso.org/standard/53798.html",
+   "citation": "Web page linked from the manuscript: iso.org/standard/53798.html",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://www.iso.org/standard/53798.html",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=403",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained",
+   "note": ""
+  },
+  {
+   "source_id": "eml-ecoinformatics-org-schema",
+   "resource": "https://eml.ecoinformatics.org/schema/",
+   "citation": "Web page linked from the manuscript: eml.ecoinformatics.org/schema/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.1-L2 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Schema documentation for eml.xsd"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://eml.ecoinformatics.org/schema/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "dwc-tdwg-org",
+   "resource": "https://dwc.tdwg.org/",
+   "citation": "Web page linked from the manuscript: dwc.tdwg.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.2-L1 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Darwin Core"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://dwc.tdwg.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-salmon-data-mobilization-smn-data-pkg",
+   "resource": "https://github.com/salmon-data-mobilization/smn-data-pkg",
+   "citation": "Web page linked from the manuscript: github.com/salmon-data-mobilization/smn-data-pkg",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-4.2-L2 (supported)",
+   "passages": [
+    {
+     "section_or_page": "repository description (GitHub API)",
+     "quote": "A salmon data specific profile of the Frictionless Data Package specification"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/salmon-data-mobilization/smn-data-pkg",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "countermetrics-org",
+   "resource": "https://www.countermetrics.org/",
+   "citation": "Web page linked from the manuscript: countermetrics.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-6.3-L1 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Home - COUNTER Metrics"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.countermetrics.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "go-fair-org-fair-principles",
+   "resource": "https://www.go-fair.org/fair-principles/",
+   "citation": "Web page linked from the manuscript: go-fair.org/fair-principles/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-01 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "FAIR | GO FAIR Foundation"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.go-fair.org/fair-principles/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "gida-global-org-care",
+   "resource": "https://www.gida-global.org/care",
+   "citation": "Web page linked from the manuscript: gida-global.org/care",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "We couldn't find the page you were looking for."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.gida-global.org/care",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "unresolved",
+   "resolution_method": "fetch, status=404",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained",
+   "note": ""
+  },
+  {
+   "source_id": "doi-org-10-1038-sdata-2016-18",
+   "resource": "https://doi.org/10.1038/sdata.2016.18",
+   "citation": "Web page linked from the manuscript: doi.org/10.1038/sdata.2016.18",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-03 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "The FAIR Guiding Principles for scientific data management and stewardship"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1038/sdata.2016.18",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "doi-org-10-5334-dsj-2019-031",
+   "resource": "https://doi.org/10.5334/dsj-2019-031",
+   "citation": "Web page linked from the manuscript: doi.org/10.5334/dsj-2019-031",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-04 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Indigenous Data Governance: Strategies from United States Native Nations"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.5334/dsj-2019-031",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "dmptool-org-public-templates-page-all",
+   "resource": "https://dmptool.org/public_templates?page=ALL",
+   "citation": "Web page linked from the manuscript: dmptool.org/public_templates?page=ALL",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-05 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "DMP Templates ... Funder Requirements"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://dmptool.org/public_templates?page=ALL",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "atlassian-com-team-playbook-plays-daci",
+   "resource": "https://www.atlassian.com/team-playbook/plays/daci",
+   "citation": "Web page linked from the manuscript: atlassian.com/team-playbook/plays/daci",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-06 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "DACI: A Decision-Making Framework"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.atlassian.com/team-playbook/plays/daci",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "fgdc-gov-metadata-iso-standards",
+   "resource": "https://www.fgdc.gov/metadata/iso-standards",
+   "citation": "Web page linked from the manuscript: fgdc.gov/metadata/iso-standards",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-07 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "ISO Geospatial Metadata Standards — Federal Geographic Data Committee"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.fgdc.gov/metadata/iso-standards",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "eml-ecoinformatics-org",
+   "resource": "https://eml.ecoinformatics.org/",
+   "citation": "Web page linked from the manuscript: eml.ecoinformatics.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-08 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Ecological Metadata Language (EML)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://eml.ecoinformatics.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "dwc-tdwg-org",
+   "resource": "https://dwc.tdwg.org/",
+   "citation": "Web page linked from the manuscript: dwc.tdwg.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-09 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Darwin Core"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://dwc.tdwg.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "datacite-org-2",
+   "resource": "https://datacite.org",
+   "citation": "Web page linked from the manuscript: datacite.org",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-10 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "DataCite – Connecting Research, Advancing Knowledge"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://datacite.org",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "orcid-org",
+   "resource": "https://orcid.org/",
+   "citation": "Web page linked from the manuscript: orcid.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-11 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "ORCID"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://orcid.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "ror-org",
+   "resource": "https://ror.org/",
+   "citation": "Web page linked from the manuscript: ror.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-12 (supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://ror.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch via ROR API",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "data-npafc-org",
+   "resource": "https://data.npafc.org",
+   "citation": "Web page linked from the manuscript: data.npafc.org",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-13 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Datasets North Pacific Anadromous Fish Commission"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://data.npafc.org",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "api-ptagis-org-index-html",
+   "resource": "https://api.ptagis.org/index.html",
+   "citation": "Web page linked from the manuscript: api.ptagis.org/index.html",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-14 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "PTAGIS API"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://api.ptagis.org/index.html",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "data-npafc-org-api-3-action-package-search-q-sal",
+   "resource": "https://data.npafc.org/api/3/action/package_search?q=salmon",
+   "citation": "Web page linked from the manuscript: data.npafc.org/api/3/action/package_search?q=salmon",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-15 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "\"success\": true"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://data.npafc.org/api/3/action/package_search?q=salmon",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "docs-github-com-en-repositories-archiving-a-gith",
+   "resource": "https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content",
+   "citation": "Web page linked from the manuscript: docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-conte",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-16 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Issuing a persistent identifier for your repository with Zenodo"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "countermetrics-org",
+   "resource": "https://www.countermetrics.org/",
+   "citation": "Web page linked from the manuscript: countermetrics.org/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-17 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Home - COUNTER Metrics"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.countermetrics.org/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "support-datacite-org-docs-api",
+   "resource": "https://support.datacite.org/docs/api",
+   "citation": "Web page linked from the manuscript: support.datacite.org/docs/api",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-18 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "DataCite REST API"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://support.datacite.org/docs/api",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "rd-alliance-org-groups-salmon-research-and-monit-2",
+   "resource": "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/",
+   "citation": "Web page linked from the manuscript: rd-alliance.org/groups/salmon-research-and-monitoring-ig/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-19 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "Salmon Research and Monitoring IG Members"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "pnamp-org-event-workshop-fishing-for-clarity-kno",
+   "resource": "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/",
+   "citation": "Web page linked from the manuscript: pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizat",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-20 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "WA-BC AFS Workshop - Fishing for Clarity: Knowledge Modeling to Support Cross-Organizational Collaboration"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "interaction-design-org-literature-topics-user-ce",
+   "resource": "https://www.interaction-design.org/literature/topics/user-centered-design",
+   "citation": "Web page linked from the manuscript: interaction-design.org/literature/topics/user-centered-design",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-21 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title (after redirects)",
+     "quote": "What is User Centered Design (UCD)? — updated 2026 | IxDF"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.interaction-design.org/literature/topics/user-centered-design",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  }
+ ],
+ "negatives": []
+}

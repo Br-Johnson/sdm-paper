@@ -1,0 +1,52 @@
+key,cited,bib_type,doi,registry,doi_resolves,url_status,metadata_mismatches,fulltext,problem_and_fix
+bull2022,yes,article-journal,10.1093/icesjms/fsac099,crossref,yes,,,abstract only (OpenAlex); OUP blocks scripts although the article is CC BY,
+johnson2024,yes,article-journal,10.23849/npafcb7/6a4ddpde4,crossref,yes,,volume in bib ('7') but not in registry record,full text (NPAFC PDF),Add pages 51–60.
+wittrock2019,no,article-journal,10.1139/facets-2019-0015,crossref,yes,,,,
+marmorek2011,yes,report,,,,500,,not obtained: no open copy found; the bib URL returns HTTP 500,"The URL is a homepage that returns HTTP 500. Give a stable URL for Technical Report 6, or none."
+wilkinson2016,yes,article-journal,10.1038/sdata.2016.18,crossref,yes,,,full text (JATS XML),
+carroll2019,yes,article-journal,10.5334/dsj-2019-031,crossref,yes,,,full text (JATS XML),
+jennings2023a,yes,article-journal,10.1038/s41559-023-02161-2,crossref,yes,,,Nature page text (may be partial),
+ween2013,yes,article-journal,10.3390/su5020478,crossref,yes,,,full text (MDPI PDF),
+eartheconomics2021,yes,report,,,,200,,full text (PSC PDF),The URL is a fragile PSC 'preview_files' address with a hash. Use a stable report page if PSC has one.
+lindenmayer2012,no,article-journal,10.1111/j.1442-9993.2011.02351.x,crossref,yes,,,,Not cited. Authors are in capitals in the bib.
+peterman2012,yes,article-journal,10.1139/f2012-063,crossref,yes,,,abstract only (OpenAlex); publisher blocks scripts; TR10 is the underlying report,
+groot1991,yes,book,,,,200,,not obtained (book),Groot and Margolis are editors: use the bib editor field so APA prints '(Eds.)'; drop the Google Books URL and the note 'Pages: 602'.
+inman2021,yes,article-journal,10.5751/ES-12117-260226,crossref,yes,,page missing in bib (registry 'art26'),full text (journal PDF),"Add the article number: Ecology and Society, 26(2), Article 26."
+hey2012,no,chapter,10.1007/978-3-642-33299-9_1,crossref,yes,,,,
+diack2024,yes,article-journal,10.23849/npafcb7/x3rlpo23a,crossref,yes,,volume in bib ('7') but not in registry record,full text (NPAFC PDF),Add pages 61–76.
+plotkin2014,yes,book,10.1016/c2012-0-07057-3,crossref,yes,,,not obtained (book),Minor: check the imprint (Morgan Kaufmann) and the book's subtitle.
+cousijn2018,no,article-journal,10.1038/sdata.2018.259,crossref,yes,,page missing in bib (registry '180259'),,"Not cited. Page (article number) missing. Fits Table 1, Practice 6 ('Encourage dataset citation')."
+roche2020,yes,article-journal,10.1139/facets-2020-0008,crossref,yes,,,full text (Zenodo author copy),Capitalize the first word after the colon: 'A federal Canadian perspective'.
+environm2007,yes,book,10.17226/12017,crossref,yes,,,not obtained (nationalacademies.org blocks scripts),
+peng2018,yes,article-journal,10.5334/dsj-2018-015,crossref,yes,,,full text (JATS XML),
+volk2014,yes,article-journal,10.1007/s00267-014-0258-2,crossref,yes,,,abstract only (Europe PMC); Springer blocks scripts,
+noaadatagovernancecommittee2024,no,article-journal,,,,403,,,Not cited; Appendix 1 links the handbook by URL instead.
+ward_surveyjoin_2025,yes,(none),10.1101/2025.03.14.643022,crossref,yes,,,published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts,"Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
+noauthor_fraser_2025,yes,(none),,,,202,,not read (Shiny app needs JavaScript),
+carroll2020,yes,article-journal,10.5334/dsj-2020-043,crossref,yes,,page missing in bib (registry '43'),full text (journal galley),"Add the article number: Data Science Journal, 19, Article 43."
+montenegro2019,yes,article-journal,10.1108/jd-08-2018-0124,crossref,yes,,title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty',abstract only (OpenAlex); Emerald blocks scripts,Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'.
+LocalContexts2025,yes,webpage,,,,200,,full text (web page),
+metasalmon,no,webpage,,,,200,,,
+smn_data_pkg_spec,no,webpage,,,,200,,,Not cited; Appendix 1 row 4.2 links the Salmon Data Package by URL instead.
+dfo_salmon_ontology,no,webpage,,,,200,,,
+smn_gpt,no,webpage,,,,200,,,
+data_citation_synthesis_group_2014_jddcp,no,report,10.25490/A97F-EGYK,datacite,yes,,,,"Not cited. Fits Table 1, Practice 6 ('Encourage dataset citation')."
+landi_2020_a_of_fair,yes,article-journal,10.1162/dint_a_00027,crossref,yes,,,full text (University of Barcelona repository copy),
+gofair_a12_auth,yes,(none),,,,200,,full text (web page),"Remove the stray 'Web page.' (howpublished); update the URL to www.gofair.foundation (the old one redirects); an n.d. page needs a retrieval date, but the bib note 'Accessed 2026-02-20' is not rendered."
+carroll_2021_operationalizing_care_fair,yes,article-journal,10.1038/s41597-021-00892-0,crossref,yes,,issue missing in bib (registry '1'),full text (JATS XML),"Add issue and article number: Scientific Data, 8(1), Article 108."
+fnigc_ocap_2022,no,(none),,,,200,,,"Not cited, and OCAP is not mentioned. Consider citing it next to CARE for First Nations data in Canada."
+w3c_prov_dm_2013,no,(none),,,,200,,,
+coretrustseal_2022_requirements,yes,(none),10.5281/zenodo.7051096,datacite,yes,,,full text (Zenodo PDF),Minor: DataCite names the author as the CoreTrustSeal Standards and Certification Board.
+gbif_2020_sensitive_species_best_practices,yes,(none),10.15468/doc-5jp4-5g10,datacite,yes,,,full text (GBIF documentation page),
+iso9241_210_2019,yes,report,,,,403,,not obtained (paywalled standard; iso.org blocks scripts),
+tattersall_2025_ids_open_data,yes,article-journal,10.1002/pan3.70161,crossref,yes,,,abstract only (OpenAlex); Wiley blocks scripts,
+atkinson_2025_monitoring_fisheries_or_fish,yes,article-journal,10.1139/cjfas-2024-0387,crossref,yes,,,abstract only (OpenAlex); publisher blocks scripts,
+price_moore_2026_policy_to_practice,yes,article-journal,10.1139/cjfas-2025-0123,crossref,yes,,,abstract only (OpenAlex); publisher blocks scripts,
+streamnet_des_2024_1,yes,webpage,,,,200,,full text (DES 2024.1 PDF in a ZIP),
+peterman2011,yes,report,,,,200,,full text (watershedwatch.ca copy of Cohen Commission Exhibit 748),"The URL is a third-party copy (watershedwatch.ca, Exhibit 748). Prefer an official or archived copy if one exists."
+ogden2015,yes,report,,,,200,,full text (DFO PDF),
+brenner2017,yes,dataset,10.5063/CR5RR9,datacite,yes,,,"KNB metadata (EML), processing script and source table",
+connors2020,yes,article-journal,10.1139/cjfas-2019-0422,crossref,yes,,,"full text (NOAA Institutional Repository copy, CC BY; SHA-256 matches the record); supplement read in the browser",No change needed: a correction exists (10.1139/cjfas-2020-0401) but changes only the hatchery and SST estimates.
+pacificsalmonassess2026,yes,dataset,,,,200,,"README, file tree and commit history (GitHub API)","The author is a GitHub organization handle, and the repository has no release. Add a retrieval date or a commit (the bib urldate is not rendered)."
+streamnet_cap_about,yes,webpage,,,,200,,full text (web page),
+streamnet_funding,yes,webpage,,,,200,,full text (web page),

@@ -1,0 +1,1560 @@
+{
+ "checked_on": "2026-12-10",
+ "tool": "check_references.py",
+ "entries": [
+  {
+   "key": "bull2022",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1093/icesjms/fsac099",
+   "url": "http://dx.doi.org/10.1093/icesjms/fsac099",
+   "doi_resolves": true,
+   "doi_target": "https://academic.oup.com/icesjms/article/79/5/1445/6604492",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "The likely suspects framework: the need for a life cycle approach for managing Atlantic salmon (\n                    <i>Salmo salar</i>\n                    ) stocks across multiple scales",
+    "container": "ICES Journal of Marine Science",
+    "authors": [
+     "bull",
+     "gregory",
+     "rivot",
+     "sheehan",
+     "ensing",
+     "woodward",
+     "crozier"
+    ],
+    "author_count": 7,
+    "year_issued": 2022,
+    "year_print": 2022,
+    "year_online": 2022,
+    "volume": "79",
+    "issue": "5",
+    "page": "1445-1456",
+    "publisher": "Oxford University Press (OUP)",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "johnson2024",
+   "cited_in": [
+    "index.qmd",
+    "appendices/appendix-1-real-world-examples.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.23849/npafcb7/6a4ddpde4",
+   "url": "http://dx.doi.org/10.23849/npafcb7/6a4ddpde4",
+   "doi_resolves": true,
+   "doi_target": "https://www.npafc.org/bulletin-7-4/",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Data Mobilization Through the International Year of the Salmon Ocean Observing System",
+    "container": "North Pacific Anadromous Fish Commission Bulletin",
+    "authors": [
+     "johnson",
+     "van der stap"
+    ],
+    "author_count": 2,
+    "year_issued": 2024,
+    "year_print": 2024,
+    "year_online": 2024,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "North Pacific Anadromous Fish Commission",
+    "license": [],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "volume in bib ('7') but not in registry record"
+   ]
+  },
+  {
+   "key": "wittrock2019",
+   "cited_in": [],
+   "bib_type": "article-journal",
+   "doi": "10.1139/facets-2019-0015",
+   "url": "http://dx.doi.org/10.1139/facets-2019-0015",
+   "doi_resolves": true,
+   "doi_target": "https://facetsjournal.com/doi/10.1139/facets-2019-0015",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Is Fisheries and Oceans Canada policy receptive to a new Pacific salmon health perspective?",
+    "container": "FACETS",
+    "authors": [
+     "wittrock",
+     "anholt",
+     "lee",
+     "stephen"
+    ],
+    "author_count": 4,
+    "year_issued": 2019,
+    "year_print": 2019,
+    "year_online": null,
+    "volume": "4",
+    "issue": "1",
+    "page": "615-625",
+    "publisher": "Canadian Science Publishing",
+    "license": [],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "marmorek2011",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "report",
+   "doi": null,
+   "url": "http://www.cohencommission.ca/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 500,
+   "url_final": "https://www.cohencommission.ca/"
+  },
+  {
+   "key": "wilkinson2016",
+   "cited_in": [
+    "index.qmd",
+    "appendices/appendix-2-training-roadmap.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1038/sdata.2016.18",
+   "url": "https://www.nature.com/articles/sdata201618",
+   "doi_resolves": true,
+   "doi_target": "https://www.nature.com/articles/sdata201618",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "container": "Scientific Data",
+    "authors": [
+     "wilkinson",
+     "dumontier",
+     "aalbersberg",
+     "appleton",
+     "axton",
+     "baak",
+     "blomberg",
+     "boiten",
+     "da silva santos",
+     "bourne",
+     "bouwman",
+     "brookes",
+     "clark",
+     "crosas",
+     "dillo",
+     "dumon",
+     "edmunds",
+     "evelo",
+     "finkers",
+     "gonzalez beltran",
+     "gray",
+     "groth",
+     "goble",
+     "grethe",
+     "heringa",
+     "t hoen",
+     "hooft",
+     "kuhn",
+     "kok",
+     "kok",
+     "lusher",
+     "martone",
+     "mons",
+     "packer",
+     "persson",
+     "rocca serra",
+     "roos",
+     "van schaik",
+     "sansone",
+     "schultes",
+     "sengstag",
+     "slater",
+     "strawn",
+     "swertz",
+     "thompson",
+     "van der lei",
+     "van mulligen",
+     "velterop",
+     "waagmeester",
+     "wittenburg",
+     "wolstencroft",
+     "zhao",
+     "mons"
+    ],
+    "author_count": 53,
+    "year_issued": 2016,
+    "year_print": null,
+    "year_online": 2016,
+    "volume": "3",
+    "issue": "1",
+    "page": "160018",
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0",
+     "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": [
+     "has-review",
+     "is-referenced-by"
+    ]
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.nature.com/articles/sdata201618?error=cookies_not_supported&code=b84da164-fbfe-45f5-b4b3-1b51185dc439"
+  },
+  {
+   "key": "carroll2019",
+   "cited_in": [
+    "index.qmd",
+    "appendices/appendix-2-training-roadmap.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.5334/dsj-2019-031",
+   "url": "http://dx.doi.org/10.5334/dsj-2019-031",
+   "doi_resolves": true,
+   "doi_target": "https://datascience.codata.org/article/10.5334/dsj-2019-031/",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Indigenous Data Governance: Strategies from United States Native Nations",
+    "container": "Data Science Journal",
+    "authors": [
+     "carroll",
+     "rodriguez lonebear",
+     "martinez"
+    ],
+    "author_count": 3,
+    "year_issued": 2019,
+    "year_print": null,
+    "year_online": 2019,
+    "volume": "18",
+    "issue": "1",
+    "page": "31",
+    "publisher": "Ubiquity Press, Ltd.",
+    "license": [
+     "http://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "jennings2023a",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1038/s41559-023-02161-2",
+   "url": "http://dx.doi.org/10.1038/s41559-023-02161-2",
+   "doi_resolves": true,
+   "doi_target": "https://www.nature.com/articles/s41559-023-02161-2",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Applying the ‘CARE Principles for Indigenous Data Governance’ to ecology and biodiversity research",
+    "container": "Nature Ecology &amp; Evolution",
+    "authors": [
+     "jennings",
+     "anderson",
+     "martinez",
+     "sterling",
+     "chavez",
+     "garba",
+     "hudson",
+     "garrison",
+     "carroll"
+    ],
+    "author_count": 9,
+    "year_issued": 2023,
+    "year_print": null,
+    "year_online": 2023,
+    "volume": "7",
+    "issue": "10",
+    "page": "1547-1551",
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+     "https://www.springernature.com/gp/researchers/text-and-data-mining",
+     "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "ween2013",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.3390/su5020478",
+   "url": "http://dx.doi.org/10.3390/su5020478",
+   "doi_resolves": true,
+   "doi_target": "https://www.mdpi.com/2071-1050/5/2/478",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Two Rivers: The Politics of Wild Salmon, Indigenous Rights and Natural Resource Management",
+    "container": "Sustainability",
+    "authors": [
+     "ween",
+     "colombi"
+    ],
+    "author_count": 2,
+    "year_issued": 2013,
+    "year_print": null,
+    "year_online": 2013,
+    "volume": "5",
+    "issue": "2",
+    "page": "478-495",
+    "publisher": "MDPI AG",
+    "license": [
+     "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "eartheconomics2021",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "report",
+   "doi": null,
+   "url": "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf"
+  },
+  {
+   "key": "lindenmayer2012",
+   "cited_in": [],
+   "bib_type": "article-journal",
+   "doi": "10.1111/j.1442-9993.2011.02351.x",
+   "url": "http://dx.doi.org/10.1111/j.1442-9993.2011.02351.x",
+   "doi_resolves": true,
+   "doi_target": "https://onlinelibrary.wiley.com/doi/10.1111/j.1442-9993.2011.02351.x",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Value of long‐term ecological studies",
+    "container": "Austral Ecology",
+    "authors": [
+     "lindenmayer",
+     "likens",
+     "andersen",
+     "bowman",
+     "bull",
+     "burns",
+     "dickman",
+     "hoffmann",
+     "keith",
+     "liddell",
+     "lowe",
+     "metcalfe",
+     "phinn",
+     "russell smith",
+     "thurgate",
+     "wardle"
+    ],
+    "author_count": 16,
+    "year_issued": 2012,
+    "year_print": 2012,
+    "year_online": 2012,
+    "volume": "37",
+    "issue": "7",
+    "page": "745-757",
+    "publisher": "Wiley",
+    "license": [
+     "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "peterman2012",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/f2012-063",
+   "url": "http://dx.doi.org/10.1139/F2012-063",
+   "doi_resolves": true,
+   "doi_target": "http://www.nrcresearchpress.com/doi/10.1139/f2012-063",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "A widespread decrease in productivity of sockeye salmon (<i>Oncorhynchus nerka</i>) populations in western North America",
+    "container": "Canadian Journal of Fisheries and Aquatic Sciences",
+    "authors": [
+     "peterman",
+     "dorner"
+    ],
+    "author_count": 2,
+    "year_issued": 2012,
+    "year_print": 2012,
+    "year_online": null,
+    "volume": "69",
+    "issue": "8",
+    "page": "1255-1260",
+    "publisher": "Canadian Science Publishing",
+    "license": [
+     "http://www.nrcresearchpress.com/page/about/CorporateTextAndDataMining"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "groot1991",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "book",
+   "doi": null,
+   "url": "https://books.google.ca/books?id=I_S0xCME0CYC",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://books.google.ca/books?id=I_S0xCME0CYC"
+  },
+  {
+   "key": "inman2021",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.5751/ES-12117-260226",
+   "url": "https://www.ecologyandsociety.org/vol26/iss2/art26/",
+   "doi_resolves": true,
+   "doi_target": "https://www.ecologyandsociety.org/vol26/iss2/art26/",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Opportunities and impediments for use of local data in the management of salmon fisheries",
+    "container": "Ecology and Society",
+    "authors": [
+     "inman",
+     "esquible",
+     "jones",
+     "bechtol",
+     "connors"
+    ],
+    "author_count": 5,
+    "year_issued": 2021,
+    "year_print": null,
+    "year_online": 2021,
+    "volume": "26",
+    "issue": "2",
+    "page": "art26",
+    "publisher": "Resilience Alliance, Inc.",
+    "license": [],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "page missing in bib (registry 'art26')"
+   ],
+   "url_status": 200,
+   "url_final": "https://ecologyandsociety.org/vol26/iss2/art26/"
+  },
+  {
+   "key": "hey2012",
+   "cited_in": [],
+   "bib_type": "chapter",
+   "doi": "10.1007/978-3-642-33299-9_1",
+   "url": "http://dx.doi.org/10.1007/978-3-642-33299-9_1",
+   "doi_resolves": true,
+   "doi_target": "http://link.springer.com/10.1007/978-3-642-33299-9_1",
+   "registry": {
+    "registry": "crossref",
+    "type": "book-chapter",
+    "title": "The Fourth Paradigm – Data-Intensive Scientific Discovery",
+    "container": "Communications in Computer and Information Science E-Science and Information Management",
+    "authors": [
+     "hey"
+    ],
+    "author_count": 1,
+    "year_issued": 2012,
+    "year_print": 2012,
+    "year_online": null,
+    "volume": null,
+    "issue": null,
+    "page": "1-1",
+    "publisher": "Springer Berlin Heidelberg",
+    "license": [],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": [
+     "is-part-of"
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "key": "diack2024",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.23849/npafcb7/x3rlpo23a",
+   "url": "http://dx.doi.org/10.23849/npafcb7/x3rlpo23a",
+   "doi_resolves": true,
+   "doi_target": "https://www.npafc.org/bulletin-7-5/",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Salmon Data Mobilization",
+    "container": "North Pacific Anadromous Fish Commission Bulletin",
+    "authors": [
+     "diack",
+     "bird",
+     "akenhead",
+     "bayer",
+     "brophy",
+     "bull",
+     "de eyto",
+     "johnson",
+     "jones",
+     "knight",
+     "nevoux",
+     "van der stap",
+     "walker"
+    ],
+    "author_count": 13,
+    "year_issued": 2024,
+    "year_print": 2024,
+    "year_online": 2024,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "North Pacific Anadromous Fish Commission",
+    "license": [],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "volume in bib ('7') but not in registry record"
+   ]
+  },
+  {
+   "key": "plotkin2014",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "book",
+   "doi": "10.1016/c2012-0-07057-3",
+   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
+   "doi_resolves": true,
+   "doi_target": "https://linkinghub.elsevier.com/retrieve/pii/C20120070573",
+   "registry": {
+    "registry": "crossref",
+    "type": "edited-book",
+    "title": "Data Stewardship",
+    "container": "",
+    "authors": [],
+    "author_count": 0,
+    "year_issued": 2014,
+    "year_print": 2014,
+    "year_online": null,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "Elsevier",
+    "license": [],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "registry record lists no authors"
+   ]
+  },
+  {
+   "key": "cousijn2018",
+   "cited_in": [],
+   "bib_type": "article-journal",
+   "doi": "10.1038/sdata.2018.259",
+   "url": "http://dx.doi.org/10.1038/sdata.2018.259",
+   "doi_resolves": true,
+   "doi_target": "https://www.nature.com/articles/sdata2018259",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "A data citation roadmap for scientific publishers",
+    "container": "Scientific Data",
+    "authors": [
+     "cousijn",
+     "kenall",
+     "ganley",
+     "harrison",
+     "kernohan",
+     "lemberger",
+     "murphy",
+     "polischuk",
+     "taylor",
+     "martone",
+     "clark"
+    ],
+    "author_count": 11,
+    "year_issued": 2018,
+    "year_print": null,
+    "year_online": 2018,
+    "volume": "5",
+    "issue": "1",
+    "page": "180259",
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0",
+     "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": [
+     "has-preprint"
+    ]
+   },
+   "mismatches": [
+    "page missing in bib (registry '180259')"
+   ]
+  },
+  {
+   "key": "roche2020",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/facets-2020-0008",
+   "url": "http://dx.doi.org/10.1139/facets-2020-0008",
+   "doi_resolves": true,
+   "doi_target": "https://facetsjournal.com/doi/10.1139/facets-2020-0008",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Open government data and environmental science: a federal Canadian perspective",
+    "container": "FACETS",
+    "authors": [
+     "roche",
+     "granados",
+     "austin",
+     "wilson",
+     "mitchell",
+     "smith",
+     "cooke",
+     "bennett"
+    ],
+    "author_count": 8,
+    "year_issued": 2020,
+    "year_print": 2020,
+    "year_online": null,
+    "volume": "5",
+    "issue": "1",
+    "page": "942-962",
+    "publisher": "Canadian Science Publishing",
+    "license": [],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "environm2007",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "book",
+   "doi": "10.17226/12017",
+   "url": "http://dx.doi.org/10.17226/12017",
+   "doi_resolves": true,
+   "doi_target": "https://www.nationalacademies.org/publications/12017",
+   "registry": {
+    "registry": "crossref",
+    "type": "edited-book",
+    "title": "Environmental Data Management at NOAA: Archiving, Stewardship, and Access",
+    "container": "",
+    "authors": [],
+    "author_count": 0,
+    "year_issued": 2007,
+    "year_print": 2007,
+    "year_online": null,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "National Academies Press",
+    "license": [],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "registry record lists no authors"
+   ]
+  },
+  {
+   "key": "peng2018",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.5334/dsj-2018-015",
+   "url": "http://dx.doi.org/10.5334/dsj-2018-015",
+   "doi_resolves": true,
+   "doi_target": "http://datascience.codata.org/articles/10.5334/dsj-2018-015/",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "A Conceptual Enterprise Framework for Managing Scientific Data\n                    Stewardship",
+    "container": "Data Science Journal",
+    "authors": [
+     "peng",
+     "privette",
+     "tilmes",
+     "bristol",
+     "maycock",
+     "bates",
+     "hausman",
+     "brown",
+     "kearns"
+    ],
+    "author_count": 9,
+    "year_issued": 2018,
+    "year_print": 2018,
+    "year_online": null,
+    "volume": "17",
+    "issue": null,
+    "page": "15",
+    "publisher": "Ubiquity Press, Ltd.",
+    "license": [
+     "http://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "volk2014",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1007/s00267-014-0258-2",
+   "url": "http://dx.doi.org/10.1007/s00267-014-0258-2",
+   "doi_resolves": true,
+   "doi_target": "http://link.springer.com/10.1007/s00267-014-0258-2",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Why is Data Sharing in Collaborative Natural Resource Efforts so Hard and What can We Do to Improve it?",
+    "container": "Environmental Management",
+    "authors": [
+     "volk",
+     "lucero",
+     "barnas"
+    ],
+    "author_count": 3,
+    "year_issued": 2014,
+    "year_print": 2014,
+    "year_online": 2014,
+    "volume": "53",
+    "issue": "5",
+    "page": "883-893",
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+     "http://www.springer.com/tdm"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "noaadatagovernancecommittee2024",
+   "cited_in": [],
+   "bib_type": "article-journal",
+   "doi": null,
+   "url": "https://www.noaa.gov/sites/default/files/2025-03/NAO_212-15B_-_Data_Management_Handbook.pdf",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 403,
+   "url_final": "https://www.noaa.gov/sites/default/files/2025-03/NAO_212-15B_-_Data_Management_Handbook.pdf"
+  },
+  {
+   "key": "ward_surveyjoin_2025",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "(none)",
+   "doi": "10.1101/2025.03.14.643022",
+   "url": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
+   "doi_resolves": true,
+   "doi_target": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022",
+   "registry": {
+    "registry": "crossref",
+    "type": "posted-content",
+    "title": "’\n                  <i>surveyjoin</i>\n                  ’: A Standardized Database of Fisheries Bottom Trawl Surveys in the Northeast Pacific Ocean",
+    "container": "",
+    "authors": [
+     "ward",
+     "english",
+     "rooper",
+     "ferriss",
+     "whitmire",
+     "wetzel",
+     "barnett",
+     "anderson",
+     "thorson",
+     "johnson",
+     "indivero",
+     "markowitz"
+    ],
+    "author_count": 12,
+    "year_issued": 2025,
+    "year_print": null,
+    "year_online": null,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "openRxiv",
+    "license": [
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [],
+   "url_status": 403,
+   "url_final": "http://biorxiv.org/lookup/doi/10.1101/2025.03.14.643022"
+  },
+  {
+   "key": "noauthor_fraser_2025",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "(none)",
+   "doi": null,
+   "url": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 202,
+   "url_final": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/"
+  },
+  {
+   "key": "carroll2020",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.5334/dsj-2020-043",
+   "url": "http://dx.doi.org/10.5334/dsj-2020-043",
+   "doi_resolves": true,
+   "doi_target": "http://datascience.codata.org/articles/10.5334/dsj-2020-043/",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "The CARE Principles for Indigenous Data Governance",
+    "container": "Data Science Journal",
+    "authors": [
+     "carroll",
+     "garba",
+     "figueroa rodriguez",
+     "holbrook",
+     "lovett",
+     "materechera",
+     "parsons",
+     "raseroka",
+     "rodriguez lonebear",
+     "rowe",
+     "sara",
+     "walker",
+     "anderson",
+     "hudson"
+    ],
+    "author_count": 14,
+    "year_issued": 2020,
+    "year_print": 2020,
+    "year_online": null,
+    "volume": "19",
+    "issue": null,
+    "page": "43",
+    "publisher": "Ubiquity Press, Ltd.",
+    "license": [
+     "http://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "page missing in bib (registry '43')"
+   ]
+  },
+  {
+   "key": "montenegro2019",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1108/jd-08-2018-0124",
+   "url": "http://dx.doi.org/10.1108/JD-08-2018-0124",
+   "doi_resolves": true,
+   "doi_target": "http://www.emerald.com/jd/article/75/4/731-749/207971",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty",
+    "container": "Journal of Documentation",
+    "authors": [
+     "montenegro"
+    ],
+    "author_count": 1,
+    "year_issued": 2019,
+    "year_print": 2019,
+    "year_online": null,
+    "volume": "75",
+    "issue": "4",
+    "page": "731-749",
+    "publisher": "Emerald",
+    "license": [
+     "https://www.emerald.com/insight/site-policies"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty'"
+   ]
+  },
+  {
+   "key": "LocalContexts2025",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://localcontexts.org/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://localcontexts.org/"
+  },
+  {
+   "key": "metasalmon",
+   "cited_in": [],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://dfo-pacific-science.github.io/metasalmon/index.html",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://dfo-pacific-science.github.io/metasalmon/index.html"
+  },
+  {
+   "key": "smn_data_pkg_spec",
+   "cited_in": [],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://github.com/dfo-pacific-science/smn-data-pkg/blob/main/SPECIFICATION.md",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://github.com/dfo-pacific-science/smn-data-pkg/blob/main/SPECIFICATION.md"
+  },
+  {
+   "key": "dfo_salmon_ontology",
+   "cited_in": [],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://dfo-pacific-science.github.io/dfo-salmon-ontology/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://dfo-pacific-science.github.io/dfo-salmon-ontology/"
+  },
+  {
+   "key": "smn_gpt",
+   "cited_in": [],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://github.com/dfo-pacific-science/smn-gpt",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://github.com/dfo-pacific-science/smn-gpt"
+  },
+  {
+   "key": "data_citation_synthesis_group_2014_jddcp",
+   "cited_in": [],
+   "bib_type": "report",
+   "doi": "10.25490/A97F-EGYK",
+   "url": "https://www.force11.org/datacitationprinciples",
+   "doi_resolves": true,
+   "doi_target": "https://www.force11.org/group/joint-declaration-data-citation-principles-final",
+   "crossref_status": 404,
+   "datacite_status": 200,
+   "registry": {
+    "registry": "datacite",
+    "type": "Text",
+    "title": "Joint Declaration of Data Citation Principles",
+    "container": "",
+    "authors": [
+     "data citation synthesis group"
+    ],
+    "author_count": 1,
+    "year_issued": 2014,
+    "year_print": null,
+    "year_online": null,
+    "publication_year": 2014,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "Force11",
+    "license": [],
+    "has_abstract": true,
+    "version": null,
+    "related": []
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://force11.org/info/joint-declaration-of-data-citation-principles-final/"
+  },
+  {
+   "key": "landi_2020_a_of_fair",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1162/dint_a_00027",
+   "url": "https://direct.mit.edu/dint/article-abstract/2/1-2/47/9998",
+   "doi_resolves": true,
+   "doi_target": "https://www.sciengine.com/doi/10.1162/dint_a_00027",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "The “A” of FAIR – As Open as Possible, as Closed                     as Necessary",
+    "container": "Data Intelligence",
+    "authors": [
+     "landi",
+     "thompson",
+     "giannuzzi",
+     "bonifazi",
+     "labastida",
+     "da silva santos",
+     "roos"
+    ],
+    "author_count": 7,
+    "year_issued": 2020,
+    "year_print": 2020,
+    "year_online": null,
+    "volume": "2",
+    "issue": "1-2",
+    "page": "47-55",
+    "publisher": "China Science Publishing & Media Ltd.",
+    "license": [],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [],
+   "url_status": 403,
+   "url_final": "https://direct.mit.edu/dint/article-abstract/2/1-2/47/9998"
+  },
+  {
+   "key": "gofair_a12_auth",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "(none)",
+   "doi": null,
+   "url": "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.gofair.foundation/fair-principles/a1-2-protocol-allows-authentication-authorisation-required"
+  },
+  {
+   "key": "carroll_2021_operationalizing_care_fair",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1038/s41597-021-00892-0",
+   "url": "https://www.nature.com/articles/s41597-021-00892-0",
+   "doi_resolves": true,
+   "doi_target": "https://www.nature.com/articles/s41597-021-00892-0",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Operationalizing the CARE and FAIR Principles for Indigenous data futures",
+    "container": "Scientific Data",
+    "authors": [
+     "carroll",
+     "herczog",
+     "hudson",
+     "russell",
+     "stall"
+    ],
+    "author_count": 5,
+    "year_issued": 2021,
+    "year_print": null,
+    "year_online": 2021,
+    "volume": "8",
+    "issue": "1",
+    "page": "108",
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0",
+     "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": [
+    "issue missing in bib (registry '1')"
+   ],
+   "url_status": 200,
+   "url_final": "https://www.nature.com/articles/s41597-021-00892-0?error=cookies_not_supported&code=2a70954b-a01e-4dc4-904f-00af3df982df"
+  },
+  {
+   "key": "fnigc_ocap_2022",
+   "cited_in": [],
+   "bib_type": "(none)",
+   "doi": null,
+   "url": "https://fnigc.ca/wp-content/uploads/2022/10/OCAP_Brochure_20220927_web.pdf",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://fnigc.ca/wp-content/uploads/2022/10/OCAP_Brochure_20220927_web.pdf"
+  },
+  {
+   "key": "w3c_prov_dm_2013",
+   "cited_in": [],
+   "bib_type": "(none)",
+   "doi": null,
+   "url": "https://www.w3.org/TR/prov-dm/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.w3.org/TR/prov-dm/"
+  },
+  {
+   "key": "coretrustseal_2022_requirements",
+   "cited_in": [
+    "appendices/appendix-1-real-world-examples.qmd"
+   ],
+   "bib_type": "(none)",
+   "doi": "10.5281/zenodo.7051096",
+   "url": "https://zenodo.org/records/7051096",
+   "doi_resolves": true,
+   "doi_target": "https://zenodo.org/record/7051096",
+   "crossref_status": 404,
+   "datacite_status": 200,
+   "registry": {
+    "registry": "datacite",
+    "type": "Other",
+    "title": "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025 Extended Guidance",
+    "container": "",
+    "authors": [
+     "coretrustseal standards and certification board"
+    ],
+    "author_count": 1,
+    "year_issued": 2022,
+    "year_print": null,
+    "year_online": null,
+    "publication_year": 2022,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "Zenodo",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "info:eu-repo/semantics/openAccess"
+    ],
+    "has_abstract": true,
+    "version": "V01.00",
+    "related": [
+     "IsSupplementTo:10.5281/zenodo.7051011",
+     "IsSupplementedBy:10.5281/zenodo.7051124",
+     "IsVersionOf:10.5281/zenodo.7051095",
+     "IsPartOf:https://zenodo.org/communities/coretrustseal",
+     "IsPartOf:https://zenodo.org/communities/coretrustseal-currentrequirements",
+     "IsPartOf:https://zenodo.org/communities/digital-preservation"
+    ]
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://zenodo.org/records/7051096"
+  },
+  {
+   "key": "gbif_2020_sensitive_species_best_practices",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "(none)",
+   "doi": "10.15468/doc-5jp4-5g10",
+   "url": "https://docs.gbif.org/sensitive-species-best-practices/master/en/",
+   "doi_resolves": true,
+   "doi_target": "https://docs.gbif.org/sensitive-species-best-practices/master/en/",
+   "crossref_status": 404,
+   "datacite_status": 200,
+   "registry": {
+    "registry": "datacite",
+    "type": "Text",
+    "title": "Current Best Practices for Generalizing Sensitive Species Occurrence Data",
+    "container": "",
+    "authors": [
+     "chapman"
+    ],
+    "author_count": 1,
+    "year_issued": 2020,
+    "year_print": null,
+    "year_online": null,
+    "publication_year": 2020,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "GBIF Secretariat",
+    "license": [],
+    "has_abstract": true,
+    "version": null,
+    "related": []
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://docs.gbif.org/sensitive-species-best-practices/en/"
+  },
+  {
+   "key": "iso9241_210_2019",
+   "cited_in": [
+    "appendices/appendix-1-real-world-examples.qmd"
+   ],
+   "bib_type": "report",
+   "doi": null,
+   "url": "https://www.iso.org/standard/77520.html",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 403,
+   "url_final": "https://www.iso.org/standard/77520.html"
+  },
+  {
+   "key": "tattersall_2025_ids_open_data",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1002/pan3.70161",
+   "url": "https://doi.org/10.1002/pan3.70161",
+   "doi_resolves": true,
+   "doi_target": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70161",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data",
+    "container": "People and Nature",
+    "authors": [
+     "tattersall",
+     "cardinal mcteague",
+     "myers smith",
+     "jenkins",
+     "burton"
+    ],
+    "author_count": 5,
+    "year_issued": 2025,
+    "year_print": 2025,
+    "year_online": 2025,
+    "volume": "7",
+    "issue": "11",
+    "page": "2659-2677",
+    "publisher": "Wiley",
+    "license": [
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "atkinson_2025_monitoring_fisheries_or_fish",
+   "cited_in": [
+    "index.qmd",
+    "appendices/appendix-1-real-world-examples.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/cjfas-2024-0387",
+   "url": "https://doi.org/10.1139/cjfas-2024-0387",
+   "doi_resolves": true,
+   "doi_target": "https://cdnsciencepub.com/doi/10.1139/cjfas-2024-0387",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Monitoring for fisheries or for fish? Declines in monitoring of salmon spawners continue despite a conservation crisis",
+    "container": "Canadian Journal of Fisheries and Aquatic Sciences",
+    "authors": [
+     "atkinson",
+     "carturan",
+     "atkinson",
+     "bateman",
+     "connors",
+     "hertz",
+     "peacock"
+    ],
+    "author_count": 7,
+    "year_issued": 2025,
+    "year_print": 2025,
+    "year_online": null,
+    "volume": "82",
+    "issue": null,
+    "page": "1-18",
+    "publisher": "Canadian Science Publishing",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0/deed.en_GB"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": [
+     "has-preprint"
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "key": "price_moore_2026_policy_to_practice",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/cjfas-2025-0123",
+   "url": "https://doi.org/10.1139/cjfas-2025-0123",
+   "doi_resolves": true,
+   "doi_target": "https://cdnsciencepub.com/doi/10.1139/cjfas-2025-0123",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "From policy to practice: declines in monitoring and Pacific salmon conservation in Canada",
+    "container": "Canadian Journal of Fisheries and Aquatic Sciences",
+    "authors": [
+     "price",
+     "moore"
+    ],
+    "author_count": 2,
+    "year_issued": 2026,
+    "year_print": 2026,
+    "year_online": null,
+    "volume": "83",
+    "issue": null,
+    "page": "1-11",
+    "publisher": "Canadian Science Publishing",
+    "license": [
+     "http://www.nrcresearchpress.com/page/about/CorporateTextAndDataMining"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "streamnet_des_2024_1",
+   "cited_in": [
+    "appendices/appendix-1-real-world-examples.qmd"
+   ],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://www.streamnet.org/streamnetexchangestandard2024-1/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.streamnet.org/wp-content/uploads/2023/11/StreamNetExchangeStandard2024-1.zip"
+  },
+  {
+   "key": "peterman2011",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "report",
+   "doi": null,
+   "url": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf"
+  },
+  {
+   "key": "ogden2015",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "report",
+   "doi": null,
+   "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf"
+  },
+  {
+   "key": "brenner2017",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "dataset",
+   "doi": "10.5063/CR5RR9",
+   "url": "https://doi.org/10.5063/CR5RR9",
+   "doi_resolves": true,
+   "doi_target": "https://knb.ecoinformatics.org/view/doi:10.5063/CR5RR9",
+   "crossref_status": 404,
+   "datacite_status": 200,
+   "registry": {
+    "registry": "datacite",
+    "type": "Dataset",
+    "title": "Sockeye salmon brood tables, northeastern Pacific, 1922-2016",
+    "container": "",
+    "authors": [
+     "brenner",
+     "ruggerone",
+     "connors",
+     "clark",
+     "freund"
+    ],
+    "author_count": 5,
+    "year_issued": 2017,
+    "year_print": null,
+    "year_online": null,
+    "publication_year": 2017,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "KNB Data Repository",
+    "license": [],
+    "has_abstract": true,
+    "version": null,
+    "related": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "connors2020",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/cjfas-2019-0422",
+   "url": "https://doi.org/10.1139/cjfas-2019-0422",
+   "doi_resolves": true,
+   "doi_target": "https://cdnsciencepub.com/doi/10.1139/cjfas-2019-0422",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean",
+    "container": "Canadian Journal of Fisheries and Aquatic Sciences",
+    "authors": [
+     "connors",
+     "malick",
+     "ruggerone",
+     "rand",
+     "adkison",
+     "irvine",
+     "campbell",
+     "gorman"
+    ],
+    "author_count": 8,
+    "year_issued": 2020,
+    "year_print": 2020,
+    "year_online": null,
+    "volume": "77",
+    "issue": "6",
+    "page": "943-949",
+    "publisher": "Canadian Science Publishing",
+    "license": [
+     "http://www.nrcresearchpress.com/page/about/CorporateTextAndDataMining"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": [
+     "correction"
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "key": "pacificsalmonassess2026",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "dataset",
+   "doi": null,
+   "url": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository"
+  },
+  {
+   "key": "streamnet_cap_about",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://www.streamnet.org/cap/about-cap/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.streamnet.org/cap/about-cap/"
+  },
+  {
+   "key": "streamnet_funding",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "webpage",
+   "doi": null,
+   "url": "https://www.streamnet.org/about/funding/",
+   "registry": null,
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://www.streamnet.org/about/funding/"
+  }
+ ]
+}

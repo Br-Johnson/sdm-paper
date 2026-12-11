@@ -1,0 +1,70 @@
+claim_id,key,passage,locator,evidence
+C01,atkinson_2025_monitoring_fisheries_or_fish,Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023,abstract,abstract
+C01,diack2024,most datasets tend to remain inaccessible to the broader research community,p. 63,full text
+C01,inman2021,Opportunities and impediments for use of local data in the management of salmon fisheries,title,full text
+C01,marmorek2011,,,none
+C01,price_moore_2026_policy_to_practice,Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release,abstract,abstract
+C02,diack2024,"To address this, we present a strategy for Salmon Data Mobilization (SDM).","p. 61, abstract",full text
+C03,peterman2012,We used data on 64 stocks of sockeye salmon,abstract,abstract
+C04,peterman2011,Data sets from all four agencies suffered in this regard,p. 67,full text
+C05,peterman2012,"ranging from Washington, B.C., southeast Alaska, and up through the Yakutat peninsula, Alaska, but not in central and western Alaska",abstract,abstract
+C05,peterman2011,"western Alaskan sockeye populations have generally increased in productivity over the same period, rather than decreased",p. 2,full text
+C06,ogden2015,differs and replaces the Canadian component of previously developed productivity databases,p. 22,full text
+C06,brenner2017,"reformated and merged brood tables from Alaska, British Columbia, and Washington",EML abstract,full text
+C06,pacificsalmonassess2026,the generosity of those that have taken time to collate and share it with us,README,full text
+C07,peterman2011,Technical Report 10 February 2011,title page,full text
+C08,peterman2011,"several data files that we received were poorly documented, internally inconsistent, or in a few cases contained wrong numbers",p. 67,full text
+C09,brenner2017,We write a script similar to this for each stock that we would like to integrate into the brood table analysis.,"broodTableProcessing.Rmd, Reformatting",full text
+C10,ogden2015,a preliminary comparison of the two sets of data demonstrated some major differences,p. 22,full text
+C11,peterman2011,"requests had to be sent out to a large number of individuals, many of whom were unable to respond promptly",p. 67,full text
+C11,peterman2011,"Everyone appears to rely too heavily on independently managed ""flat"" Excel spreadsheets.",p. 67,full text
+C12,brenner2017,obsoletes doi:10.5063/F1891459,DataONE system metadata,metadata
+C12,pacificsalmonassess2026,making publicly available Pacific salmon spawner-recruitment time-series,README,full text
+C13,peterman2011,A formal working group could coordinate data collection and sharing of methods of analysis,p. 66,full text
+C14,pacificsalmonassess2026,"Repository for compiling, filtering, and making publicly available Pacific salmon spawner-recruitment time-series from various sources",README,full text
+C15,peterman2011,"if well-structured shared data bases had been created before, scientists might have noticed sooner how widespread the recent decline in sockeye productivity has been",p. 67,full text
+C16,connors2020,All data are archived at: https://doi.org/10.5063/F1891459,"Supplement, Table S1, note 1",full text
+C16,connors2020,This dataset is updated from that described in Peterman and Dorner (2012),p. 944,full text
+C17,streamnet_cap_about,CAP is a collaborative process to efficiently share and provide access to standardized derived information,About CAP,full text
+C17,streamnet_cap_about,indicators of the health of natural origin populations: spawner abundance; R/S; SAR,DES 2026.1 entry,full text
+C18,streamnet_funding,CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments,NOAA Fisheries section,full text
+C19,groot1991,,title,metadata
+C20,noauthor_fraser_2025,,,none
+C21,volk2014,The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request,abstract,abstract
+C21,diack2024,poor funding and staffing for DM means it gets insufficient,p. 63,full text
+C22,marmorek2011,,,none
+C22,diack2024,Policy leadership in the area of SDM would help,p. 66,full text
+C23,wilkinson2016,"Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation",p. 1,full text
+C23,diack2024,have not permeated deeply into the culture of salmon research and conservation,"p. 61, abstract",full text
+C24,wilkinson2016,The FAIR Guiding Principles for scientific data management and stewardship,title,full text
+C24,carroll2019,Next steps include the release of the C.A.R.E. Principles of Indigenous Data Governance,text,full text
+C24,jennings2023a,Applying the 'CARE Principles for Indigenous Data Governance' to ecology and biodiversity research,title,abstract
+C25,eartheconomics2021,The Sociocultural Significance of Pacific Salmon to Tribes and First Nations,title page,full text
+C25,ween2013,"This paper compares two rivers, Tana River in Northern Norway and Columbia River on the northwest coast",abstract,full text
+C26,tattersall_2025_ids_open_data,"These two philosophies offer distinct approaches to data sovereignty, creating possible tensions in collaborations between Western scientists and Indigenous Peoples",abstract,abstract
+C27,bull2022,"require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies",abstract,abstract
+C27,marmorek2011,,,none
+C28,peterman2012,decreasing time trends in productivity have occurred across a large geographic area,abstract,abstract
+C29,environm2007,,,none
+C29,peng2018,"clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources",text,full text
+C29,plotkin2014,,,none
+C30,bull2022,existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks,abstract,abstract
+C30,ward_surveyjoin_2025,Combining data across jurisdictions can help address these challenges,Introduction (PeerJ version),full text
+C31,ward_surveyjoin_2025,"differences in data collection methods, priorities, and governance structures",Introduction (PeerJ version),full text
+C32,carroll2020,The CARE Principles for Indigenous Data Governance,title,full text
+C32,johnson2024,are moving towards open science and open data,p. 51,full text
+C32,wilkinson2016,The FAIR Guiding Principles for scientific data management and stewardship,title,full text
+C33,gofair_a12_auth,"need to know how they can be accessed, possibly including authentication and authorisation",A1.2 page,full text
+C33,landi_2020_a_of_fair,"As Open as Possible, as Closed as Necessary",title,full text
+C34,LocalContexts2025,"Local Contexts Labels and Notices were created to ground intellectual and cultural property rights in cultural heritage, data, and genetic resources within digital environments",page text,full text
+C34,montenegro2019,Introduction of the TK labels and their implementation are put forward as an alternative method to such limitations in metadata standards,abstract,abstract
+C35,carroll_2021_operationalizing_care_fair,The CARE Principles should not be thought of as only applying to Indigenous Knowledge or Traditional Knowledge but also scientific data,text,full text
+C35,gbif_2020_sensitive_species_best_practices,Current Best Practices for Generalizing Sensitive Species Occurrence Data,title,full text
+C36,peterman2012,decreasing time trends in productivity have occurred across a large geographic area,abstract,abstract
+C37,marmorek2011,,,none
+C38,peterman2012,cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101,"OpenAlex, 2026-12-10",metadata
+C39,plotkin2014,,,none
+C40,roche2020,the appointment of a Government of Canada Chief Data Steward to help coordinate decisions,PDF p. 14,full text
+C40,roche2020,stronger governance to ensure that data are managed holistically as a strategic asset,PDF p. 13,full text
+C41,coretrustseal_2022_requirements,CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025,title page,full text
+C42,iso9241_210_2019,,title,metadata
