@@ -65,6 +65,7 @@ SECTION_CARD = {
     "The Role of Data Stewards": "coordinated-data-stewardship",
     "Box 1": "coordinated-data-stewardship",
     "Discussion": "discussion",
+    "Code Availability": "discussion",
 }
 
 GAP_NOTE = ("This card records how one manuscript's claims were checked against their sources. "

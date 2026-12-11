@@ -96,3 +96,9 @@ C54,studer1998,"An ontology is a formal, explicit specification of a shared conc
 C55,studer1998,"reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted by a group","Section 6.1, p. 184 (authors' copy, KIT repository, p. 25)",full text
 U16,conway1968,must have negotiated and agreed upon an interface specification to permit communication between the two corresponding nodes of the design organization,p. 29,full text
 U16,conway1968,there is a class of design alternatives which cannot be effectively pursued by such an organization because the necessary communication paths do not exist,p. 28,full text
+C56,peterman2011,Technical Report 10 February 2011,title page,full text
+C56,peterman2012,We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America,abstract; Introduction,full text
+C56,ogden2015,differs and replaces the Canadian component of previously developed productivity databases,p. 22,full text
+C56,brenner2017,obsoletes doi:10.5063/F1891459,DataONE system metadata,metadata
+C56,connors2020,This dataset is updated from that described in Peterman and Dorner (2012),p. 944,full text
+C56,pacificsalmonassess2026,"""license"":null",GitHub API repository record,metadata

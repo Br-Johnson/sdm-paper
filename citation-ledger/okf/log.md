@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+* Recorded commit 20f84c8: Figure 1 (C56, U17, U18), Figure 2 panel C and its two new sentences (U19–U22), and the Code Availability sentence (U23). U17 is partly supported: its alt text should say that no public copy of the data was found.
+
 * Recorded commit b711ffc: Supplements S1 and S2 now live in `supplements/`. The build reads that folder, and the card descriptions give the new paths. All Supplement S1 quotes still match.
 
 * Recorded commit d0f9277: U16 now cites Conway (1968), with no page numbers, like C53.

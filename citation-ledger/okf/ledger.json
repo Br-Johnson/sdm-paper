@@ -206,7 +206,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported); U03 (supported)",
+   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C56 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported); U03 (supported)",
    "passages": [
     {
      "section_or_page": "p. 67",
@@ -268,7 +268,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C05 (supported); C05 (supported); C44 (supported); C45 (supported)",
+   "supports_claims": "C05 (supported); C05 (supported); C56 (supported); C44 (supported); C45 (supported)",
    "passages": [
     {
      "section_or_page": "Results and discussion",
@@ -277,6 +277,10 @@
     {
      "section_or_page": "Results and discussion",
      "quote": "shared causal mechanisms across Washington, B.C., southeast Alaska, and the Yakutat region of Alaska"
+    },
+    {
+     "section_or_page": "abstract; Introduction",
+     "quote": "We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America"
     },
     {
      "section_or_page": "Acknowledgements",
@@ -302,7 +306,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C10 (supported)",
+   "supports_claims": "C06 (supported); C56 (supported); C10 (supported)",
    "passages": [
     {
      "section_or_page": "p. 22",
@@ -332,19 +336,19 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C09 (supported); C12 (supported)",
+   "supports_claims": "C06 (supported); C56 (supported); C09 (supported); C12 (supported)",
    "passages": [
     {
      "section_or_page": "EML abstract",
      "quote": "reformated and merged brood tables from Alaska, British Columbia, and Washington"
     },
     {
-     "section_or_page": "broodTableProcessing.Rmd, Reformatting",
-     "quote": "We write a script similar to this for each stock that we would like to integrate into the brood table analysis."
-    },
-    {
      "section_or_page": "DataONE system metadata",
      "quote": "obsoletes doi:10.5063/F1891459"
+    },
+    {
+     "section_or_page": "broodTableProcessing.Rmd, Reformatting",
+     "quote": "We write a script similar to this for each stock that we would like to integrate into the brood table analysis."
     }
    ],
    "passage_located": true,
@@ -366,11 +370,15 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C12 (supported); C14 (supported); U05 (supported); U07 (supported)",
+   "supports_claims": "C06 (supported); C56 (supported); C12 (supported); C14 (supported); U05 (supported); U07 (supported)",
    "passages": [
     {
      "section_or_page": "README",
      "quote": "the generosity of those that have taken time to collate and share it with us"
+    },
+    {
+     "section_or_page": "GitHub API repository record",
+     "quote": "\"license\":null"
     },
     {
      "section_or_page": "README",
@@ -379,10 +387,6 @@
     {
      "section_or_page": "README",
      "quote": "Repository for compiling, filtering, and making publicly available Pacific salmon spawner-recruitment time-series from various sources"
-    },
-    {
-     "section_or_page": "GitHub API repository record",
-     "quote": "\"license\":null"
     },
     {
      "section_or_page": "README",
@@ -408,15 +412,15 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C16 (supported); C16 (supported)",
+   "supports_claims": "C56 (supported); C16 (supported); C16 (supported)",
    "passages": [
-    {
-     "section_or_page": "Supplement, Table S1, note 1",
-     "quote": "All data are archived at: https://doi.org/10.5063/F1891459"
-    },
     {
      "section_or_page": "p. 944",
      "quote": "This dataset is updated from that described in Peterman and Dorner (2012)"
+    },
+    {
+     "section_or_page": "Supplement, Table S1, note 1",
+     "quote": "All data are archived at: https://doi.org/10.5063/F1891459"
     }
    ],
    "passage_located": true,
