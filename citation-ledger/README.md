@@ -28,14 +28,15 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text, cited (44 C rows), and U11, U14 and U15 | 44 | 0 | 0 | 3 | – |
-| Main text, uncited (the other 11 U rows) | – | – | – | – | 11 |
+| Main text, cited (46 C rows and 12 U rows) | 56 | 0 | 0 | 2 | – |
+| Main text, uncited (U04 and U13) | – | – | – | – | 2 |
 | Table 1 (17) | 17 | 0 | 0 | 0 | – |
-| Appendix 1 (71) | 50 | 10 | 4 | 7 | – |
+| Appendix 1 (71 rows, plus C41 and C42) | 52 | 10 | 4 | 7 | – |
 | Appendix 2 (25) | 23 | 1 | 1 | 0 | – |
 
-- All 171 manuscript quotes occur in the current text (1 differs only in punctuation).
-- All 173 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- All 175 manuscript quotes occur in the text at commit a4fc223 (1 differs only in punctuation).
+- All 190 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
 - `ledger_check.py --from-card` passes 7 cards and fails 2 (Appendix 1 and Appendix 2). The failures are 9 sources that have no passage to quote:
@@ -81,17 +82,15 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 ## Critical: the reference limit
 
-*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). The manuscript cites 39: 36 in the main text and 3 only in Appendix 1. (Commit 6ce55e0 added Evans 2004, and Carroll et al. 2019 is no longer cited, so the count did not change.) By the main session's count, the main text has 4,107 words (Introduction to Acknowledgments, without tables, captions, alt text and Box 1), the abstract 288 and Box 1 about 175. The recommended maximum is 4,500. Each fix below that adds a reference therefore needs a swap or a removal. These options keep the count the same:
+*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). Since commit 57fc597 the manuscript cites 38: 36 in the main text and 2 only in Appendix 1 (ISO 9241-210 and the StreamNet DES). The Zenodo release DOI (A1) will make 39. By the main session's count after commit 57fc597, the main text has 4,187 words and the case study 1,177. The recommended maximum for the main text is 4,500. Commit a4fc223 added a few words; the main session has the new count.
 
-- **Swaps.** Replace a web page with a peer-reviewed source in the same place: Lin et al. 2020 (TRUST) for `coretrustseal_2022_requirements`, O'Brien et al. 2024 for `LocalContexts2025`, and Mons et al. 2017 for `gofair_a12_auth`.
-- **Removals.** Change these web pages and standards to in-text URLs: `streamnet_cap_about` or `streamnet_funding` (they are in the same sentence), `iso9241_210_2019` and `streamnet_des_2024_1` (both only in Appendix 1), and `noauthor_fraser_2025`.
-- **Ask the editor.** Ask whether references in supplementary material count toward the 40.
+- **Ask the editor** whether references in the appendices count toward the 40. If they do not, 3 slots are free after A1.
 
 ## Proposal: drop and add (2026-12-10)
 
 The paper cites 39 of the 40 allowed references, and the Data Availability DOI needs the last slot. So each new source needs a drop. The agent scored each cited reference by the claims it supports, whether it is the only support, and how much of it was read.
 
-**Status.** Brett accepted D1–D6 and A0, A2–A7 on 2026-12-10. The main session applies them with `apply_citation_edits_2026-12-10.py` in the shared notes folder; this ledger changes after that. A1 waits for Brett's Zenodo release. The Cannon et al. 2024 author names in that script match the publisher's own author metadata (checked on the FACETS article page, 2026-12-10).
+**Status.** Brett accepted D1–D6 and A0, A2–A7 on 2026-12-10. Commit 57fc597 applied them, and the ledger rows match. A1 waits for Brett's Zenodo release. The Cannon et al. 2024 author names in that script match the publisher's own author metadata (checked on the FACETS article page, 2026-12-10).
 
 **Drop or replace.** These add little, because another source in the same place already supports the claim.
 
@@ -121,9 +120,9 @@ The paper cites 39 of the 40 allowed references, and the Data Availability DOI n
 | A6 | Lin et al. 2020 (TRUST) | "route suitable datasets through trusted repositories" (Framework for Action), and Appendix 1 in place of CoreTrustSeal | The canonical source for trustworthy repositories. | 0 (swap) |
 | A7 | Gomes et al. 2022 | The end of the U06 sentence: "conditions that persist in many data environments today" | Few career incentives to share data and code (Section 4c). It does not support the claim about Peterman's contributors. | +1 |
 
-**The count.** With D1–D6 and A1–A7 the paper cites 39 references (39 − 6 + 6), and one slot stays free. Without D5 and D6, drop A7 too and reword U06 (below); the count is then 40.
+**The count.** After D1–D6 and A2–A7 the paper cites 38 references. With A1 it cites 39, and one slot stays free.
 
-**Uncited claims: proposed sources and wording (2026-12-10).** Each fix uses a source that is in the bib after the accepted edits, so none adds a reference. Brett decides.
+**Uncited claims: proposed sources and wording (2026-12-10).** Each fix uses a source that is in the bib after the accepted edits, so none adds a reference. Brett accepted all five on 2026-12-10, and commit a4fc223 applied them. U02, U06, U08, U09 and U12 are now supported.
 
 | Claim | Now | Proposal | Support |
 |---|---|---|---|
@@ -139,7 +138,7 @@ U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
 
 - Self-citation: coauthors of this paper wrote A2 (Barnas), A3 (Jones) and A5 (Peacock, Hertz and Carturan). Check the other names.
 - The appendix links to the salmon ontology repositories should stay links. If they become reference entries with Zenodo DOIs, each one uses a slot.
-- The citations add about 4 words each. The main text has 4,107 of the recommended 4,500 words.
+- The citations add about 4 words each. The main text had 4,187 of the recommended 4,500 words after commit 57fc597.
 
 ## Problems, most serious first
 
@@ -175,18 +174,10 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 10. **C24.** Fixed in commit 6ce55e0: CARE now cites [@carroll2020; @jennings2023a]. Commit f87714e moved Appendix 2 to Carroll et al. 2020 too, so Carroll et al. 2019 is no longer cited.
 11. **C37 (Discussion).** Closed: commit 116fb37 removed the paragraph.
-12. **Uncited factual claims.** These fixes use sources that are already in the bib:
-    - U01: [@diack2024], p. 63;
-    - U03: [@peterman2011], p. 16;
-    - U05 and U07: [@pacificsalmonassess2026];
-
-    U02, U06, U08, U09 and U12: see "Uncited claims: proposed sources and wording" in the proposal above. Each fix uses a source already in the bib.
-
-    U04 is general knowledge, so a citation is optional. U13, the DataCite audit, is the authors' own analysis, and its figures match the repository data. U11 is done: commit 77477c0 cites Ward et al. and drops the other examples. U10 left the text in commit 116fb37.
+12. **Uncited factual claims.** Closed. Commit 57fc597 cites sources for U01 (Diack, p. 62), U03 (TR10, p. 16), U05 and U07 (the GitHub compilation). Commit a4fc223 applied the fixes for U02, U06, U08, U09 and U12. U04 is general knowledge. U13, the DataCite audit, is the authors' own analysis; its figures match the repository data, and the Zenodo DOI (problem 13) will let readers check them. U11 is done (commit 77477c0). U10 left the text in commit 116fb37.
 13. **Data Availability and Code Availability.** Both say that the data and code are "included in this repository" but give no URL or DOI, so a reader of the article cannot find them. The journal asks authors to "indicate how they may be accessed" (General Instructions, "Data Availability").
     - Fix: archive a release (for example, on Zenodo) and cite it. This adds one reference.
-14. **C39.** Plotkin 2014 (not read), a book about corporate data governance, supports "the emergence of the data steward as a professional role".
-    - Fix: cite [@peng2018], which is already cited and read in full (see D3 in the proposal). Mons 2018 also fits, but it is a closed book and costs a slot.
+14. **C39.** Closed: commit 57fc597 cites Peng et al. 2018 in place of Plotkin 2014 (D3). Peng et al. define the data steward role and the knowledge it needs (Table 3).
 
 **Table 1 and the appendices: wrong facts and broken links**
 
@@ -237,7 +228,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 ## Papers the manuscript should consider citing
 
-From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved at Crossref or DataCite. The agent read 10 of these 11 in full. Only Mons 2018 was not read. Coauthors of this paper appear among the authors of four of them, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), Katz et al. 2019 (Barnas), and Michener and Jones 2012 and Hampton et al. 2017 (Jones). The second author of Michener and Jones 2012 is Matthew B. Jones of NCEAS. Check the other names. Change the titles to sentence case before you use them.
+From `literature-gaps.csv`, which gives the passage for each. Commit 57fc597 added items 1, 2, 3, 5, 10 and 11 (Michener and Jones, Gomes et al., Cannon et al., Lin et al., K. Connors et al. and Katz et al.). Every DOI resolved at Crossref or DataCite. The agent read 10 of these 11 in full. Only Mons 2018 was not read. Coauthors of this paper appear among the authors of four of them, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), Katz et al. 2019 (Barnas), and Michener and Jones 2012 and Hampton et al. 2017 (Jones). The second author of Michener and Jones 2012 is Matthew B. Jones of NCEAS. Check the other names. Change the titles to sentence case before you use them.
 
 1. **Michener and Jones 2012** (read, the author copy on eScholarship). For "Each uses its own domain-specific conventions, workflows, standards, and metadata…" (Fragmented Data Landscapes), which has no citation now. It says that ecological data differ partly because of "a lack of standard protocols for acquiring, organizing and describing data" and cultural differences across disciplines (p. 86). It also says that disciplines have "very different cultures with respect to data sharing, development and adoption of standards" (Box 3, p. 91). Four of the paper's own references cite it. Caveat: it is about ecology in general.
 2. **Gomes et al. 2022** (read). For the end of the Challenge 3 sentence: "conditions that persist in many data environments today". It does not support the claim about Peterman's contributors, so put the citation at the end of the sentence.

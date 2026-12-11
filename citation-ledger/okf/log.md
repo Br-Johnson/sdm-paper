@@ -2,6 +2,7 @@
 
 ## 2026-12-10
 
+* Synced the ledger with commits 57fc597 (the accepted drops and adds) and a4fc223 (the five fixes for uncited claims). New rows C47 (Katz et al. 2019), C48 (Michener and Jones 2012), C49 (K. Connors et al. 2026) and C50 (Lin et al. 2020) are supported; C25 adds Cannon et al. 2024. C39 and C41 now cite Peng et al. 2018 and Lin et al. 2020. U01, U02, U03, U05, U06, U07, U08, U09 and U12 are now supported. The 7 dropped references are marked not cited. The paper cites 38 references.
 * Brett accepted the drop-and-add proposal (D1–D6, A0, A2–A7); the main session applies it. Proposed a source or new wording for U02, U06, U08, U09 and U12, each from a source already in the bib. Checked the Cannon et al. 2024 author names against the publisher's metadata: they match.
 * Added U14 (the Cohen Commission sentence, supported by TR10) and U15 (the RDA working group sentence, supported by the linked pages). Took the word counts from the main session: 4,107 main-text words, abstract 288, Box 1 about 175.
 * Synced the ledger with commits 116fb37, 6ce55e0, f87714e and 69d2f01 and with the three dataset-lineage sentences that Brett accepted. C24 is fixed (Carroll et al. 2020). C36, C37 and U10 left the text. C29 and C34 moved. New rows C44, C45 and C46 (Evans 2004) are supported. Carroll et al. 2019 is no longer cited. Checked the new Table 1 and appendix links (T1-16, T1-17, A1-7.1b, A2-22 to A2-25); the workshop page's name differs from the manuscript's.

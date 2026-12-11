@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: The data stewardship challenge"
-description: "Citation check of The data stewardship challenge: 8 supported, 2 not checked, 1 needs citation."
+description: "Citation check of The data stewardship challenge: 11 supported, 2 not checked."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -64,11 +64,26 @@ sources:
     title: "Two rivers: The politics of wild salmon, Indigenous rights and natural resource management"
     author: "Ween and Colombi"
     published: "2013"
+  - id: cannon2024
+    resource: "https://doi.org/10.1139/facets-2023-0135"
+    title: "Taking care of knowledge, taking care of salmon: Towards Indigenous data sovereignty in an era of climate change and cumulative effects"
+    author: "Cannon et al."
+    published: "2024"
   - id: tattersall-2025-ids-open-data
     resource: "https://doi.org/10.1002/pan3.70161"
     title: "Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data"
     author: "Tattersall et al."
     published: "2025"
+  - id: michener2012
+    resource: "https://doi.org/10.1016/j.tree.2011.11.016"
+    title: "Ecoinformatics: Supporting ecology as a data-intensive science"
+    author: "Michener and Jones"
+    published: "2012"
+  - id: connors2026
+    resource: "https://doi.org/10.1139/cjfas-2025-0250"
+    title: "Democratizing data to support the implementation of Canada's Wild Salmon Policy"
+    author: "Connors et al."
+    published: "2026"
 alignment:
   gaps:
     - registry: external
@@ -91,13 +106,15 @@ How the claims in "The Data Stewardship Challenge" in index.qmd (fragmented data
 * **C22, supported.** The paper says: "despite repeated calls for coordinated, multi-agency data collection and policy leadership". Source, Executive Summary (unnumbered page); Section 5.2: "The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage".[^marmorek2011] Source, p. 66: "Policy leadership in the area of SDM would help".[^diack2024] Note: Marmorek et al. (2011, Executive Summary) give 'coordinated, multi-agency collection of data' as the first of three themes in recommendations drawn from four sources, including a 2010 PSC workshop report (Peterman et al. 2010). Diack et al. call for policy leadership. Optional: add [@peterman2011] (p. 66) as a further call.
 * **C23, supported.** The paper says: "data management practices are not yet deeply embedded in the culture of salmon research and conservation". Source, p. 1: "Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation".[^wilkinson2016] Source, p. 61, abstract: "have not permeated deeply into the culture of salmon research and conservation".[^diack2024] Note: Fixed in commits 9419459 and 5d7d9c8, close to the proposed wording. Diack et al.: data management practices 'have not permeated deeply into the culture of salmon research and conservation' (p. 61). Wilkinson et al.: good data management is 'the key conduit leading to knowledge discovery and innovation' and to reuse (p. 1).
 * **C24, supported.** The paper says: "Indigenous Data Sovereignty frameworks like the CARE principles". Source, title: "The FAIR Guiding Principles for scientific data management and stewardship".[^wilkinson2016] Source, title: "Applying the 'CARE Principles for Indigenous Data Governance' to ecology and biodiversity research".[^jennings2023a] Source, Introduction: "CARE Principles for Indigenous Data Governance ... (Collective Benefit, Authority to Control, Responsibility, and Ethics)".[^carroll2020] Note: Fixed in commit 6ce55e0: the sentence now cites Carroll et al. (2020), which publishes the CARE principles and spells out the four names. Jennings et al. (2023) was read as an abstract only; its title names the CARE principles.
-* **C25, supported.** The paper says: "sociocultural importance of salmon to First Nations, Tribes, and Indigenous communities throughout the North Pacific and North Atlantic". Source, title page: "The Sociocultural Significance of Pacific Salmon to Tribes and First Nations".[^eartheconomics2021] Source, abstract: "This paper compares two rivers, Tana River in Northern Norway and Columbia River on the northwest coast".[^ween2013]
+* **C25, supported.** The paper says: "sociocultural importance of salmon to First Nations, Tribes, and Indigenous communities throughout the North Pacific and North Atlantic". Source, title page: "The Sociocultural Significance of Pacific Salmon to Tribes and First Nations".[^eartheconomics2021] Source, abstract: "This paper compares two rivers, Tana River in Northern Norway and Columbia River on the northwest coast".[^ween2013] Source, Literature review, 'Indigenous data and salmon', para. 1: "Pacific salmon in Canada provide a salient case study for examining the necessity of IDS.".[^cannon2024] Note: Commit 57fc597 added Cannon et al. 2024 (A4): Pacific salmon in Canada are a salient case for Indigenous data sovereignty (Literature review). British Columbia only; the other two sources cover the North Pacific and North Atlantic.
 * **C26, supported.** The paper says: "these principles can seemingly be at odds with each other, they can be implemented iteratively". Source, abstract; Section 4.1.2, p. 2667: "creating possible tensions in collaborations ... the FAIR principles for open data ... and the CARE Principles of IDS ... can be implemented iteratively".[^tattersall-2025-ids-open-data] Note: Fixed in commit 9419459. Tattersall et al. (full text) describe 'possible tensions' between 'the FAIR principles for open data' and 'the CARE Principles of IDS' (abstract), and say that both 'can be implemented iteratively' (Section 4.1.2, p. 2667). The trust sentence that follows now cites them too (C43).
 * **C43, supported.** The paper says: "Ignoring Indigenous data sovereignty can erode trust between collaborators". Source, Section 3, p. 2664: "Exclusively adopting open data policies while failing to consider IDS for wildlife data may exacerbate historical conflicts and result in a loss of trust between collaborators".[^tattersall-2025-ids-open-data] Note: Added in commit 9419459. Tattersall et al.: adopting open data policies 'while failing to consider IDS' may 'result in a loss of trust between collaborators' (Section 3, p. 2664).
+* **C48, supported.** The paper says: "Each uses its own domain-specific conventions, workflows, standards, and metadata". Source, p. 86: "a lack of standard protocols for acquiring, organizing and describing data and language barriers and cultural differences across disciplines, institutions and countries".[^michener2012] Note: Added in commit 57fc597 (A3). Michener and Jones 2012, p. 86: ecological data are heterogeneous partly because standard protocols are lacking and because of differences across disciplines and institutions.
+* **C49, supported.** The paper says: "Even within organizations, data can be siloed by data type". Source, Section 4.4: "the data needed to support the implementation of the WSP are spread across a diversity of repositories and portals, hindering their discoverability, mobilization, and reuse".[^connors2026] Note: Added in commit 57fc597 (A5). K. Connors et al. 2026, Section 4.4: the DFO data needed for the Wild Salmon Policy are spread across many repositories and portals, which hinders discovery and reuse. The data-type examples and the identifier point are the authors' own.
 
 ## Claims that need a citation
 
-* **U08, needs citation.** The paper says: "salmon data collection is largely funded through project-based grants". Note: Proposed 2026-12-10: 'often depends on episodic, project-based funding [@connors2026; @volk2014]'. Connors 2026 Section 4 para 5; Volk p. 889. No source says 'largely ... grants'.
+* **U08, supported.** The paper says: "salmon data collection often depends on episodic, project-based funding". Source, 4. Discussion, para. 5: "continues to be partial, episodic, and poorly coordinated. Pulse injections of funding have largely been directed to disparate symptoms".[^connors2026] Source, p. 889: "maintaining the integrity of long-term datasets as project funding, objectives, techniques, and personnel change is critical".[^volk2014] Note: Reworded in commit a4fc223 (accepted by Brett on 2026-12-10). K. Connors et al. 2026, Discussion, para. 5: pulse injections of funding; Wild Salmon Policy work stays episodic. Volk et al. 2014, p. 889: long-term datasets must survive changes in project funding, objectives and personnel. The clause on incentives that follows is the authors' inference.
 
 ## Citation ledger
 
@@ -108,7 +125,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`groot1991`](https://books.google.ca/books?id=I_S0xCME0CYC) | fetch (HTTP 200) | record only | record only |  |
 | `evans2004` | fetch (HTTP 200) | record only | DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29 | “Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication” |
 | [`noauthor-fraser-2025`](https://psc1.shinyapps.io/PSC_In_Season_Fraser/) | fetch | record only | record only |  |
-| [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | abstract, p. 883 | “The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data” |
+| [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | abstract, p. 883; p. 889 | “The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data” |
 | [`diack2024`](https://doi.org/10.23849/npafcb7/x3rlpo23a) | CrossRef | yes | p. 63; p. 66; p. 61, abstract | “poor funding and staffing for DM means it gets insufficient” |
 | [`marmorek2011`](http://www.cohencommission.ca/) | fetch | yes | Executive Summary (unnumbered page); Section 5.2 | “The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage” |
 | [`wilkinson2016`](https://doi.org/10.1038/sdata.2016.18) | CrossRef | yes | p. 1; title | “Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation” |
@@ -116,12 +133,15 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`carroll2020`](https://doi.org/10.5334/dsj-2020-043) | CrossRef | yes | Introduction | “CARE Principles for Indigenous Data Governance ... (Collective Benefit, Authority to Control, Responsibility, and Ethics)” |
 | [`eartheconomics2021`](<https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf>) | fetch (HTTP 200) | yes | title page | “The Sociocultural Significance of Pacific Salmon to Tribes and First Nations” |
 | [`ween2013`](https://doi.org/10.3390/su5020478) | CrossRef | yes | abstract | “This paper compares two rivers, Tana River in Northern Norway and Columbia River on the northwest coast” |
+| [`cannon2024`](https://doi.org/10.1139/facets-2023-0135) | CrossRef | yes | Literature review, 'Indigenous data and salmon', para. 1 | “Pacific salmon in Canada provide a salient case study for examining the necessity of IDS” |
 | [`tattersall-2025-ids-open-data`](https://doi.org/10.1002/pan3.70161) | CrossRef | yes | abstract; Section 4.1.2, p. 2667; Section 3, p. 2664 | “creating possible tensions in collaborations ... the FAIR principles for open data ... and the CARE Principles of IDS ... can be implemented iteratively” |
+| [`michener2012`](https://doi.org/10.1016/j.tree.2011.11.016) | CrossRef | yes | p. 86 | “a lack of standard protocols for acquiring, organizing and describing data and language barriers and cultural differences across disciplines, institutions and countries” |
+| [`connors2026`](https://doi.org/10.1139/cjfas-2025-0250) | CrossRef | yes | 4. Discussion, para. 5 | “continues to be partial, episodic, and poorly coordinated. Pulse injections of funding have largely been directed to disparate symptoms” |
 
 [^groot1991]: Groot and Margolis (1991). Pacific salmon life histories. No passage located.
 [^evans2004]: Evans (2004). Domain-driven design: Tackling complexity in the heart of software. Checked at: DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29.
 [^noauthor-fraser-2025]: Pacific Salmon Commission (2025). Fraser River Panel data application. No passage located.
-[^volk2014]: Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?. Checked at: abstract, p. 883.
+[^volk2014]: Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?. Checked at: abstract, p. 883; p. 889.
 [^diack2024]: Diack et al. (2024). Salmon Data Mobilization. Checked at: p. 63; p. 66; p. 61, abstract.
 [^marmorek2011]: Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts. Checked at: Executive Summary (unnumbered page); Section 5.2.
 [^wilkinson2016]: Wilkinson et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Checked at: p. 1; title.
@@ -129,4 +149,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^carroll2020]: Carroll et al. (2020). The CARE Principles for Indigenous Data Governance. Checked at: Introduction.
 [^eartheconomics2021]: Earth Economics (2021). The sociocultural significance of Pacific salmon to Tribes and First Nations. Checked at: title page.
 [^ween2013]: Ween and Colombi (2013). Two rivers: The politics of wild salmon, Indigenous rights and natural resource management. Checked at: abstract.
+[^cannon2024]: Cannon et al. (2024). Taking care of knowledge, taking care of salmon: Towards Indigenous data sovereignty in an era of climate change and cumulative effects. Checked at: Literature review, 'Indigenous data and salmon', para. 1.
 [^tattersall-2025-ids-open-data]: Tattersall et al. (2025). Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data. Checked at: abstract; Section 4.1.2, p. 2667; Section 3, p. 2664.
+[^michener2012]: Michener and Jones (2012). Ecoinformatics: Supporting ecology as a data-intensive science. Checked at: p. 86.
+[^connors2026]: Connors et al. (2026). Democratizing data to support the implementation of Canada's Wild Salmon Policy. Checked at: Section 4.4; 4. Discussion, para. 5.

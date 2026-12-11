@@ -2,7 +2,7 @@ key,cited,bib_type,doi,registry,doi_resolves,url_status,metadata_mismatches,full
 bull2022,yes,article-journal,10.1093/icesjms/fsac099,crossref,yes,,,"full text (published version, Bournemouth University repository copy, eprints.bournemouth.ac.uk/39392)",
 johnson2024,yes,article-journal,10.23849/npafcb7/6a4ddpde4,crossref,yes,,volume in bib ('7') but not in registry record,full text (NPAFC PDF),Add pages 51–60.
 wittrock2019,no,article-journal,10.1139/facets-2019-0015,crossref,yes,,,,
-marmorek2011,yes,report,,,,500,,full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read,The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF
+marmorek2011,yes,report,,,,403,,full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read,The URL is a homepage that returns HTTP 403 (500 on an earlier check). Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF
 wilkinson2016,yes,article-journal,10.1038/sdata.2016.18,crossref,yes,,,full text (JATS XML),
 carroll2019,no,article-journal,10.5334/dsj-2019-031,crossref,yes,,,full text (JATS XML),No longer cited: commits 6ce55e0 and f87714e replaced it with Carroll et al. (2020). The entry can stay in references.bib; uncited entries do not print.
 jennings2023a,yes,article-journal,10.1038/s41559-023-02161-2,crossref,yes,,,Nature page text (may be partial),
@@ -11,10 +11,10 @@ eartheconomics2021,yes,report,,,,200,,full text (PSC PDF),The URL is a fragile P
 lindenmayer2012,no,article-journal,10.1111/j.1442-9993.2011.02351.x,crossref,yes,,,,Not cited. Authors are in capitals in the bib.
 peterman2012,yes,article-journal,10.1139/f2012-063,crossref,yes,,,full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report,
 groot1991,yes,book,,,,200,,not obtained (book),Groot and Margolis are editors: use the bib editor field so APA prints '(Eds.)'; drop the Google Books URL and the note 'Pages: 602'.
-inman2021,yes,article-journal,10.5751/ES-12117-260226,crossref,yes,,page missing in bib (registry 'art26'),full text (journal PDF),"Add the article number: Ecology and Society, 26(2), Article 26."
+inman2021,no,article-journal,10.5751/ES-12117-260226,crossref,yes,,page missing in bib (registry 'art26'),full text (journal PDF),"No longer cited: commit 57fc597 removed it (D2, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 hey2012,no,chapter,10.1007/978-3-642-33299-9_1,crossref,yes,,,,
 diack2024,yes,article-journal,10.23849/npafcb7/x3rlpo23a,crossref,yes,,volume in bib ('7') but not in registry record,full text (NPAFC PDF),Add pages 61–76.
-plotkin2014,yes,book,10.1016/c2012-0-07057-3,crossref,yes,,,not obtained (book),Minor: check the imprint (Morgan Kaufmann) and the book's subtitle.
+plotkin2014,no,book,10.1016/c2012-0-07057-3,crossref,yes,,,not obtained (book),"No longer cited: commit 57fc597 removed it (D3, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 cousijn2018,no,article-journal,10.1038/sdata.2018.259,crossref,yes,,page missing in bib (registry '180259'),,"Not cited. Page (article number) missing. Fits Table 1, Practice 6 ('Encourage dataset citation')."
 roche2020,yes,article-journal,10.1139/facets-2020-0008,crossref,yes,,,full text (Zenodo author copy),Capitalize the first word after the colon: 'A federal Canadian perspective'.
 evans2004,yes,book,,openlibrary,,200,,"not read (closed book); checked against the author's free Domain-Driven Design Reference (2015, CC BY 4.0), which summarizes the book's patterns","No change needed. Title, author, publisher and ISBN match the Open Library record for ISBN 978-0-321-12521-7 (that record's 2008 date is a later printing)."
@@ -26,28 +26,34 @@ ward_surveyjoin_2025,yes,(none),10.1101/2025.03.14.643022,crossref,yes,,,publish
 noauthor_fraser_2025,yes,(none),,,,202,,not read: the built-in browser refused tool access to psc1.shinyapps.io,
 carroll2020,yes,article-journal,10.5334/dsj-2020-043,crossref,yes,,page missing in bib (registry '43'),"full text (journal page, fetched again on 2026-12-10; the earlier private copy was a listing page)","Add the article number: Data Science Journal, 19, Article 43."
 montenegro2019,yes,article-journal,10.1108/jd-08-2018-0124,crossref,yes,,title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty',full text (the PDF that Brett saved); Emerald blocks scripts,Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'.
-LocalContexts2025,yes,webpage,,,,200,,full text (web page),
+LocalContexts2025,no,webpage,,,,200,,full text (web page),"No longer cited: commit 57fc597 removed it (D5, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 metasalmon,no,webpage,,,,200,,,
 smn_data_pkg_spec,no,webpage,,,,200,,,Not cited; Appendix 1 row 4.2 links the Salmon Data Package by URL instead.
 dfo_salmon_ontology,no,webpage,,,,200,,,
 smn_gpt,no,webpage,,,,200,,,
 data_citation_synthesis_group_2014_jddcp,no,report,10.25490/A97F-EGYK,datacite,yes,,,,"Not cited. Fits Table 1, Practice 6 ('Encourage dataset citation')."
 landi_2020_a_of_fair,yes,article-journal,10.1162/dint_a_00027,crossref,yes,,,full text (University of Barcelona repository copy),
-gofair_a12_auth,yes,(none),,,,200,,full text (web page),"Remove the stray 'Web page.' (howpublished); update the URL to www.gofair.foundation (the old one redirects); an n.d. page needs a retrieval date, but the bib note 'Accessed 2026-02-20' is not rendered."
+gofair_a12_auth,no,(none),,,,200,,full text (web page),"No longer cited: commit 57fc597 removed it (D4, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 carroll_2021_operationalizing_care_fair,yes,article-journal,10.1038/s41597-021-00892-0,crossref,yes,,issue missing in bib (registry '1'),full text (JATS XML),"Add issue and article number: Scientific Data, 8(1), Article 108."
 fnigc_ocap_2022,no,(none),,,,200,,,"Not cited, and OCAP is not mentioned. Consider citing it next to CARE for First Nations data in Canada."
 w3c_prov_dm_2013,no,(none),,,,200,,,
-coretrustseal_2022_requirements,yes,(none),10.5281/zenodo.7051096,datacite,yes,,,full text (Zenodo PDF),Minor: DataCite names the author as the CoreTrustSeal Standards and Certification Board.
+coretrustseal_2022_requirements,no,(none),10.5281/zenodo.7051096,datacite,yes,,,full text (Zenodo PDF),"No longer cited: commit 57fc597 removed it (A6, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 gbif_2020_sensitive_species_best_practices,yes,(none),10.15468/doc-5jp4-5g10,datacite,yes,,,full text (GBIF documentation page),
 iso9241_210_2019,yes,report,,,,403,,not obtained (paywalled standard; iso.org blocks scripts),
 tattersall_2025_ids_open_data,yes,article-journal,10.1002/pan3.70161,crossref,yes,,,"full text (the open-access PDF, which Brett saved from Wiley)",
 atkinson_2025_monitoring_fisheries_or_fish,yes,article-journal,10.1139/cjfas-2024-0387,crossref,yes,,,"full text read in the built-in browser (publisher page, CC BY 4.0); excerpts saved",
-price_moore_2026_policy_to_practice,yes,article-journal,10.1139/cjfas-2025-0123,crossref,yes,,,abstract only (OpenAlex); publisher blocks scripts,
+price_moore_2026_policy_to_practice,no,article-journal,10.1139/cjfas-2025-0123,crossref,yes,,,abstract only (OpenAlex); publisher blocks scripts,"No longer cited: commit 57fc597 removed it (D1, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 streamnet_des_2024_1,yes,webpage,,,,200,,full text (DES 2024.1 PDF in a ZIP),
 peterman2011,yes,report,,,,200,,full text (watershedwatch.ca copy of Cohen Commission Exhibit 748),"The URL is a third-party copy (watershedwatch.ca, Exhibit 748). Use the official Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF"
 ogden2015,yes,report,,,,200,,full text (DFO PDF),
 brenner2017,yes,dataset,10.5063/CR5RR9,datacite,yes,,,"KNB metadata (EML), processing script and source table",
 connors2020,yes,article-journal,10.1139/cjfas-2019-0422,crossref,yes,,,"full text (NOAA Institutional Repository copy, CC BY; SHA-256 matches the record); supplement read in the browser",No change needed: a correction exists (10.1139/cjfas-2020-0401) but changes only the hatchery and SST estimates.
 pacificsalmonassess2026,yes,dataset,,,,200,,"README, file tree and commit history (GitHub API)","The author is a GitHub organization handle, and the repository has no release. Add a retrieval date or a commit (the bib urldate is not rendered)."
-streamnet_cap_about,yes,webpage,,,,200,,full text (web page),
+streamnet_cap_about,no,webpage,,,,200,,full text (web page),"No longer cited: commit 57fc597 removed it (D6, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 streamnet_funding,yes,webpage,,,,200,,full text (web page),
+katz2019,yes,article-journal,10.1002/ecs2.2920,crossref,yes,,,"full text (published PDF, NOAA Institutional Repository copy, repository.library.noaa.gov/view/noaa/53625)","Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+michener2012,yes,article-journal,10.1016/j.tree.2011.11.016,crossref,yes,,,"full text (author copy, eScholarship, escholarship.org/uc/item/29c9x4zb)","Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+cannon2024,yes,article-journal,10.1139/facets-2023-0135,crossref,yes,,,"full text (publisher page, read in the built-in browser)","Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref. The 27 named authors and the Collective also match the publisher's author metadata (FACETS article page, 2026-12-10)."
+connors2026,yes,article-journal,10.1139/cjfas-2025-0250,crossref,yes,,,"full text (publisher page, read in the built-in browser)","Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+lin2020,yes,article-journal,10.1038/s41597-020-0486-7,crossref,yes,,,full text (Europe PMC PMC7224370),"Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+gomes2022,yes,article-journal,10.1098/rspb.2022.1113,crossref,yes,,,"full text (Europe PMC PMC9682438, JATS XML)","Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."

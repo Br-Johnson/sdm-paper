@@ -124,8 +124,8 @@
    "url": "http://www.cohencommission.ca/",
    "registry": null,
    "mismatches": [],
-   "url_status": 500,
-   "url_final": "https://www.cohencommission.ca/"
+   "url_status": 403,
+   "url_final": "http://www.cohencommission.ca/"
   },
   {
    "key": "wilkinson2016",
@@ -448,9 +448,7 @@
   },
   {
    "key": "inman2021",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "article-journal",
    "doi": "10.5751/ES-12117-260226",
    "url": "https://www.ecologyandsociety.org/vol26/iss2/art26/",
@@ -569,9 +567,7 @@
   },
   {
    "key": "plotkin2014",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "book",
    "doi": "10.1016/c2012-0-07057-3",
    "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
@@ -876,7 +872,8 @@
   {
    "key": "carroll2020",
    "cited_in": [
-    "index.qmd"
+    "index.qmd",
+    "appendices/appendix-2-training-roadmap.qmd"
    ],
    "bib_type": "article-journal",
    "doi": "10.5334/dsj-2020-043",
@@ -962,9 +959,7 @@
   },
   {
    "key": "LocalContexts2025",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "webpage",
    "doi": null,
    "url": "https://localcontexts.org/",
@@ -1096,9 +1091,7 @@
   },
   {
    "key": "gofair_a12_auth",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "(none)",
    "doi": null,
    "url": "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
@@ -1175,9 +1168,7 @@
   },
   {
    "key": "coretrustseal_2022_requirements",
-   "cited_in": [
-    "appendices/appendix-1-real-world-examples.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "(none)",
    "doi": "10.5281/zenodo.7051096",
    "url": "https://zenodo.org/records/7051096",
@@ -1357,9 +1348,7 @@
   },
   {
    "key": "price_moore_2026_policy_to_practice",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "article-journal",
    "doi": "10.1139/cjfas-2025-0123",
    "url": "https://doi.org/10.1139/cjfas-2025-0123",
@@ -1529,9 +1518,7 @@
   },
   {
    "key": "streamnet_cap_about",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "webpage",
    "doi": null,
    "url": "https://www.streamnet.org/cap/about-cap/",
@@ -1571,6 +1558,291 @@
    "url_status": 200,
    "url_final": "https://openlibrary.org/books/OL51275329M",
    "note": "added by hand on 2026-12-10 from the Open Library ISBN record"
+  },
+  {
+   "key": "katz2019",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1002/ecs2.2920",
+   "url": "https://doi.org/10.1002/ecs2.2920",
+   "doi_resolves": true,
+   "doi_target": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.2920",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Data system design alters meaning in ecological data: salmon habitat restoration across the U.S. Pacific Northwest",
+    "container": "Ecosphere",
+    "authors": [
+     "katz",
+     "barnas",
+     "diaz",
+     "hampton"
+    ],
+    "author_count": 4,
+    "year_issued": 2019,
+    "year_print": 2019,
+    "year_online": 2019,
+    "volume": "10",
+    "issue": "11",
+    "page": "e02920",
+    "publisher": "Wiley",
+    "license": [
+     "http://creativecommons.org/licenses/by/3.0/",
+     "http://creativecommons.org/licenses/by/3.0/"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "michener2012",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1016/j.tree.2011.11.016",
+   "url": "https://doi.org/10.1016/j.tree.2011.11.016",
+   "doi_resolves": true,
+   "doi_target": "https://linkinghub.elsevier.com/retrieve/pii/S0169534711003399",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Ecoinformatics: supporting ecology as a data-intensive science",
+    "container": "Trends in Ecology &amp; Evolution",
+    "authors": [
+     "michener",
+     "jones"
+    ],
+    "author_count": 2,
+    "year_issued": 2012,
+    "year_print": 2012,
+    "year_online": null,
+    "volume": "27",
+    "issue": "2",
+    "page": "85-93",
+    "publisher": "Elsevier BV",
+    "license": [
+     "https://www.elsevier.com/tdm/userlicense/1.0/"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "cannon2024",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/facets-2023-0135",
+   "url": "https://doi.org/10.1139/facets-2023-0135",
+   "doi_resolves": true,
+   "doi_target": "https://facetsjournal.com/doi/10.1139/facets-2023-0135",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Taking care of knowledge, taking care of salmon: towards Indigenous data sovereignty in an era of climate change and cumulative effects",
+    "container": "FACETS",
+    "authors": [
+     "cannon",
+     "moore",
+     "adams",
+     "degai",
+     "griggs",
+     "griggs",
+     "marsden",
+     "reid",
+     "sainsbury",
+     "stirling",
+     "barnes",
+     "benson",
+     "burrows",
+     "chamberlin",
+     "charley",
+     "dick",
+     "duncan",
+     "liddle",
+     "paul",
+     "prince",
+     "scotnicki",
+     "speck",
+     "squakin",
+     "van der minne",
+     "walkus",
+     "west",
+     "wilson",
+     "the indigenous data sovereignty workshop collective"
+    ],
+    "author_count": 28,
+    "year_issued": 2024,
+    "year_print": 2024,
+    "year_online": null,
+    "volume": "9",
+    "issue": null,
+    "page": "1-21",
+    "publisher": "Canadian Science Publishing",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0/deed.en_GB"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "connors2026",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1139/cjfas-2025-0250",
+   "url": "https://doi.org/10.1139/cjfas-2025-0250",
+   "doi_resolves": true,
+   "doi_target": "https://cdnsciencepub.com/doi/10.1139/cjfas-2025-0250",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Democratizing data to support the implementation of Canada’s Wild Salmon Policy",
+    "container": "Canadian Journal of Fisheries and Aquatic Sciences",
+    "authors": [
+     "connors",
+     "peacock",
+     "hertz",
+     "carturan",
+     "porter",
+     "bryan",
+     "drennan",
+     "honka",
+     "jones",
+     "belton"
+    ],
+    "author_count": 10,
+    "year_issued": 2026,
+    "year_print": 2026,
+    "year_online": null,
+    "volume": "83",
+    "issue": null,
+    "page": "1-21",
+    "publisher": "Canadian Science Publishing",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0/deed.en_GB"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "lin2020",
+   "cited_in": [
+    "index.qmd",
+    "appendices/appendix-1-real-world-examples.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1038/s41597-020-0486-7",
+   "url": "https://doi.org/10.1038/s41597-020-0486-7",
+   "doi_resolves": true,
+   "doi_target": "https://www.nature.com/articles/s41597-020-0486-7",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "The TRUST Principles for digital repositories",
+    "container": "Scientific Data",
+    "authors": [
+     "lin",
+     "crabtree",
+     "dillo",
+     "downs",
+     "edmunds",
+     "giaretta",
+     "de giusti",
+     "l hours",
+     "hugo",
+     "jenkyns",
+     "khodiyar",
+     "martone",
+     "mokrane",
+     "navale",
+     "petters",
+     "sierman",
+     "sokolova",
+     "stockhause",
+     "westbrook"
+    ],
+    "author_count": 19,
+    "year_issued": 2020,
+    "year_print": null,
+    "year_online": 2020,
+    "volume": "7",
+    "issue": "1",
+    "page": "144",
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+     "https://creativecommons.org/licenses/by/4.0",
+     "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
+  },
+  {
+   "key": "gomes2022",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1098/rspb.2022.1113",
+   "url": "https://doi.org/10.1098/rspb.2022.1113",
+   "doi_resolves": true,
+   "doi_target": "https://royalsocietypublishing.org/doi/10.1098/rspb.2022.1113",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
+    "container": "Proceedings of the Royal Society B: Biological Sciences",
+    "authors": [
+     "gomes",
+     "pottier",
+     "crystal ornelas",
+     "hudgins",
+     "foroughirad",
+     "sanchez reyes",
+     "turba",
+     "martinez",
+     "moreau",
+     "bertram",
+     "smout",
+     "gaynor"
+    ],
+    "author_count": 12,
+    "year_issued": 2022,
+    "year_print": 2022,
+    "year_online": 2022,
+    "volume": "289",
+    "issue": "1987",
+    "page": "20221113",
+    "publisher": "The Royal Society",
+    "license": [
+     "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+    ],
+    "has_abstract": true,
+    "update_to": [],
+    "relation": [
+     "has-review",
+     "is-basis-for"
+    ]
+   },
+   "mismatches": []
   }
  ]
 }

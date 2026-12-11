@@ -8,12 +8,12 @@ Claim-level citation checks for the manuscript in this repository (`index.qmd` a
 
 ## Cards
 
-* [Introduction](concepts/introduction.md) — 4 supported, 2 needs citation.
-* [Case study](concepts/case-study.md) — 18 supported, 5 needs citation.
-* [The data stewardship challenge](concepts/data-stewardship-challenge.md) — 8 supported, 2 not checked, 1 needs citation.
-* [Consequences of poor data stewardship](concepts/consequences.md) — 2 supported, 1 needs citation.
-* [Coordinated data stewardship](concepts/coordinated-data-stewardship.md) — 6 supported.
-* [Discussion](concepts/discussion.md) — 4 supported, 2 needs citation, 1 not checked.
+* [Introduction](concepts/introduction.md) — 6 supported.
+* [Case study](concepts/case-study.md) — 22 supported, 1 needs citation.
+* [The data stewardship challenge](concepts/data-stewardship-challenge.md) — 11 supported, 2 not checked.
+* [Consequences of poor data stewardship](concepts/consequences.md) — 3 supported.
+* [Coordinated data stewardship](concepts/coordinated-data-stewardship.md) — 8 supported.
+* [Discussion](concepts/discussion.md) — 6 supported, 1 needs citation.
 * [Table 1](concepts/table-1.md) — 17 supported.
 * [Appendix 1](concepts/appendix-1.md) — 52 supported, 10 partly supported, 7 not checked, 4 not supported.
 * [Appendix 2](concepts/appendix-2.md) — 23 supported, 1 not supported, 1 partly supported.

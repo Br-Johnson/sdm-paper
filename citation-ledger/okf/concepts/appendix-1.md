@@ -9,11 +9,11 @@ generated:
   by: claude-code/2026-12-10
   at: 2026-12-10T00:00:00Z
 sources:
-  - id: coretrustseal-2022-requirements
-    resource: "https://doi.org/10.5281/zenodo.7051096"
-    title: "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023–2025 (Extended Guidance)"
-    author: "CoreTrustSeal"
-    published: "2022"
+  - id: lin2020
+    resource: "https://doi.org/10.1038/s41597-020-0486-7"
+    title: "The TRUST Principles for digital repositories"
+    author: "Lin et al."
+    published: "2020"
   - id: iso9241-210-2019
     resource: "https://www.iso.org/standard/77520.html"
     title: "Ergonomics of human-system interaction—Part 210: Human-centred design for interactive systems"
@@ -217,7 +217,7 @@ How the claims in Appendix 1 (appendices/appendix-1-real-world-examples.qmd), ch
 
 ## Claims
 
-* **C41, supported.** The paper says: "Ensuring accessible, persistent data storage requires more than file hosting". Source, title page: "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025".[^coretrustseal-2022-requirements]
+* **C41, supported.** The paper says: "Ensuring accessible, persistent data storage requires more than file hosting". Source, Context and History: "to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs) with sustainable governance and organizational frameworks, reliable infrastructure, and comprehensive policies".[^lin2020] Note: Since commit 57fc597 (A6) cites Lin et al. 2020 in place of CoreTrustSeal: preserving FAIR data over time needs trustworthy digital repositories with sustainable governance, reliable infrastructure and policies (Context and History).
 * **C42, supported.** The paper says: "employing user-centered design principles". Source: no supporting passage recorded.[^iso9241-210-2019] Note: Title checked only (ISO 9241-210:2019, Human-centred design for interactive systems); iso.org blocks scripts.
 * **A1-1.1a, supported.** The paper says: "Example of a Data Management Plan from the California Department of Water Resources". Linked page, PDF title page (October 1, 2022); section 'Roles and Responsibilities': "Data Management Strategy for the Spring-Run Chinook Salmon Juvenile Production Estimate".[^raw-githubusercontent-com-br-johnson-sdm-paper-r] Note: Note: the file is a copy in the manuscript's own GitHub repository (served as application/octet-stream, so it downloads), not a DWR-hosted file. Optional precision: 'Example of a data management strategy from the California Department of Water Resources (Spring-Run Chinook Salmon Juvenile Production Estimate, 2022)'.
 * **A1-1.1b, supported.** The paper says: "Data management plan templates from DMPTool". Linked page, page heading 'Funder Requirements': "Templates for data management plans are based on the specific requirements listed in funder policy".[^dmptool-org-public-templates-page-all] Note: the page lists funder data management plan templates
@@ -297,7 +297,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`coretrustseal-2022-requirements`](https://doi.org/10.5281/zenodo.7051096) | datacite record; DOI resolves | yes | title page | “CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025” |
+| [`lin2020`](https://doi.org/10.1038/s41597-020-0486-7) | CrossRef | yes | Context and History | “to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs) with sustainable governance and organizational frameworks, reliable infrastructure, and comprehensive policies” |
 | [`iso9241-210-2019`](https://www.iso.org/standard/77520.html) | unresolved |  |  |  |
 | [`raw-githubusercontent-com-br-johnson-sdm-paper-r`](https://raw.githubusercontent.com/Br-Johnson/sdm-paper/refs/heads/main/examples/Cal_DMP.pdf) | fetch (HTTP 200) | yes | PDF title page (October 1, 2022); section 'Roles and Responsibilities' | “Data Management Strategy for the Spring-Run Chinook Salmon Juvenile Production Estimate” |
 | [`dmptool-org-public-templates-page-all`](https://dmptool.org/public_templates?page=ALL) | fetch (HTTP 200) | yes | page heading 'Funder Requirements' | “Templates for data management plans are based on the specific requirements listed in funder policy” |
@@ -361,7 +361,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`github-com-salmon-data-mobilization-smn-data-pkg`](https://github.com/salmon-data-mobilization/smn-data-pkg) | fetch (HTTP 200) | yes | repository description (GitHub API) | “A salmon data specific profile of the Frictionless Data Package specification” |
 | [`countermetrics-org`](https://www.countermetrics.org/) | fetch (HTTP 200) | yes | page title | “Home - COUNTER Metrics” |
 
-[^coretrustseal-2022-requirements]: CoreTrustSeal (2022). CoreTrustSeal Trustworthy Digital Repositories Requirements 2023–2025 (Extended Guidance). Checked at: title page.
+[^lin2020]: Lin et al. (2020). The TRUST Principles for digital repositories. Checked at: Context and History.
 [^iso9241-210-2019]: International Organization for Standardization (2019). Ergonomics of human-system interaction—Part 210: Human-centred design for interactive systems. No passage located.
 [^raw-githubusercontent-com-br-johnson-sdm-paper-r]: Web page, https://raw.githubusercontent.com/Br-Johnson/sdm-paper/refs/heads/main/examples/Cal_DMP.pdf. Checked at: PDF title page (October 1, 2022); section 'Roles and Responsibilities'.
 [^dmptool-org-public-templates-page-all]: Web page, https://dmptool.org/public_templates?page=ALL. Checked at: page heading 'Funder Requirements'.

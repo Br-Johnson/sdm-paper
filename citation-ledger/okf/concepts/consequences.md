@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Consequences of poor data stewardship"
-description: "Citation check of Consequences of poor data stewardship: 2 supported, 1 needs citation."
+description: "Citation check of Consequences of poor data stewardship: 3 supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -19,6 +19,11 @@ sources:
     title: "A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America"
     author: "Peterman and Dorner"
     published: "2012"
+  - id: eartheconomics2021
+    resource: "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf"
+    title: "The sociocultural significance of Pacific salmon to Tribes and First Nations"
+    author: "Earth Economics"
+    published: "2021"
 alignment:
   gaps:
     - registry: external
@@ -39,7 +44,7 @@ How the claims in "Consequences of Poor Data Stewardship" in index.qmd were chec
 
 ## Claims that need a citation
 
-* **U09, needs citation.** The paper says: "landslides caused by deforestation". Note: Proposed 2026-12-10: 'local factors, such as the 2019 Big Bar landslide on the Fraser River [@eartheconomics2021]'. Earth Economics 2021 p. 16. Drop 'caused by deforestation': no source found.
+* **U09, supported.** The paper says: "the 2019 Big Bar landslide on the Fraser River". Source, p. 16: "The 2019 Big Bar landslide underscored the vulnerability of many Fraser River salmon populations".[^eartheconomics2021] Note: Reworded in commit a4fc223 (accepted by Brett on 2026-12-10); 'caused by deforestation' is gone. Earth Economics 2021, p. 16: the landslide reduced spawning access and raised extinction risk for two-thirds of Fraser River salmon.
 
 ## Citation ledger
 
@@ -49,6 +54,8 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 |---|---|---|---|---|
 | [`bull2022`](https://doi.org/10.1093/icesjms/fsac099) | CrossRef | yes | p. 1445 (abstract) | “require immediate actions, requiring us to re-think the methods behind stock assessment and forge stronger linkages between data, models and policies” |
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | Results and discussion | “the large spatial scale of similar time trends in productivity for over 25 stocks in both relatively pristine and heavily disturbed habitats” |
+| [`eartheconomics2021`](<https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf>) | fetch (HTTP 200) | yes | p. 16 | “The 2019 Big Bar landslide underscored the vulnerability of many Fraser River salmon populations” |
 
 [^bull2022]: Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\emphSalmo salar) stocks across multiple scales. Checked at: p. 1445 (abstract).
 [^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: Results and discussion.
+[^eartheconomics2021]: Earth Economics (2021). The sociocultural significance of Pacific salmon to Tribes and First Nations. Checked at: p. 16.

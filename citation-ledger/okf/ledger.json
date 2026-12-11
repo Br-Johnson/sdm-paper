@@ -38,7 +38,7 @@
    "cards": [
     "introduction.md"
    ],
-   "supports_claims": "C01 (supported); C02 (supported)",
+   "supports_claims": "C01 (supported); C02 (supported); U01 (supported); U02 (supported)",
    "passages": [
     {
      "section_or_page": "p. 63",
@@ -47,6 +47,14 @@
     {
      "section_or_page": "p. 61, abstract",
      "quote": "To address this, we present a strategy for Salmon Data Mobilization (SDM)."
+    },
+    {
+     "section_or_page": "p. 62",
+     "quote": "salmon data are heterogeneous ... geographically dispersed (e.g., ICES 2020), and typically fo- ... cused on localized insights"
+    },
+    {
+     "section_or_page": "p. 63",
+     "quote": "poor funding and staffing for DM means it gets insufficient ... attention, or is an added burden to those collecting data"
     }
    ],
    "passage_located": true,
@@ -58,32 +66,6 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (NPAFC PDF)",
    "note": "Add pages 61–76."
-  },
-  {
-   "source_id": "inman2021",
-   "resource": "https://doi.org/10.5751/ES-12117-260226",
-   "citation": "Inman et al. (2021). Opportunities and impediments for use of local data in the management of salmon fisheries",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "introduction.md"
-   ],
-   "supports_claims": "C01 (supported)",
-   "passages": [
-    {
-     "section_or_page": "title",
-     "quote": "Opportunities and impediments for use of local data in the management of salmon fisheries"
-    }
-   ],
-   "passage_located": true,
-   "url": "https://www.ecologyandsociety.org/vol26/iss2/art26/",
-   "doi": "10.5751/ES-12117-260226",
-   "retrieved_title": "Opportunities and impediments for use of local data in the management of salmon fisheries",
-   "resolution_status": "resolved",
-   "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text (journal PDF)",
-   "note": "Add the article number: Ecology and Society, 26(2), Article 26."
   },
   {
    "source_id": "marmorek2011",
@@ -109,33 +91,7 @@
    "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
    "fulltext_obtained": true,
    "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
-  },
-  {
-   "source_id": "price-moore-2026-policy-to-practice",
-   "resource": "https://doi.org/10.1139/cjfas-2025-0123",
-   "citation": "Price and Moore (2026). From policy to practice: Declines in monitoring and Pacific salmon conservation in Canada",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "introduction.md"
-   ],
-   "supports_claims": "C01 (supported)",
-   "passages": [
-    {
-     "section_or_page": "abstract",
-     "quote": "Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release"
-    }
-   ],
-   "passage_located": true,
-   "url": "https://doi.org/10.1139/cjfas-2025-0123",
-   "doi": "10.1139/cjfas-2025-0123",
-   "retrieved_title": "From policy to practice: declines in monitoring and Pacific salmon conservation in Canada",
-   "resolution_status": "resolved",
-   "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "abstract only (OpenAlex); publisher blocks scripts",
-   "note": ""
+   "note": "The URL is a homepage that returns HTTP 403 (500 on an earlier check). Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "peterman2012",
@@ -216,25 +172,30 @@
    "note": ""
   },
   {
-   "source_id": "plotkin2014",
-   "resource": "https://doi.org/10.1016/c2012-0-07057-3",
-   "citation": "Plotkin (2014). Data stewardship",
+   "source_id": "volk2014",
+   "resource": "https://doi.org/10.1007/s00267-014-0258-2",
+   "citation": "Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
     "introduction.md"
    ],
-   "supports_claims": "C29 (supported)",
-   "passages": [],
-   "passage_located": false,
-   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
-   "doi": "10.1016/c2012-0-07057-3",
-   "retrieved_title": "Data Stewardship",
+   "supports_claims": "U02 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 890",
+     "quote": "relationships among team members are often worked out on an ad hoc basis without a priori guidelines"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1007/s00267-014-0258-2",
+   "doi": "10.1007/s00267-014-0258-2",
+   "retrieved_title": "Why is Data Sharing in Collaborative Natural Resource Efforts so Hard and What can We Do to Improve it?",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained (book)",
-   "note": "Minor: check the imprint (Morgan Kaufmann) and the book's subtitle."
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the PDF that Brett saved); Springer blocks scripts",
+   "note": ""
   },
   {
    "source_id": "peterman2011",
@@ -245,7 +206,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported)",
+   "supports_claims": "C04 (supported); U14 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported); U03 (supported)",
    "passages": [
     {
      "section_or_page": "p. 67",
@@ -282,6 +243,10 @@
     {
      "section_or_page": "p. 67",
      "quote": "if well-structured shared data bases had been created before, scientists might have noticed sooner how widespread the recent decline in sockeye productivity has been"
+    },
+    {
+     "section_or_page": "p. 16",
+     "quote": "The latter was necessary in several cases because of the lack of adequate \"meta-data\", i.e., background descriptions of the column headings and quantitative data in spreadsheets"
     }
    ],
    "passage_located": true,
@@ -401,7 +366,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C06 (supported); C12 (supported); C14 (supported)",
+   "supports_claims": "C06 (supported); C12 (supported); C14 (supported); U05 (supported); U07 (supported)",
    "passages": [
     {
      "section_or_page": "README",
@@ -414,6 +379,14 @@
     {
      "section_or_page": "README",
      "quote": "Repository for compiling, filtering, and making publicly available Pacific salmon spawner-recruitment time-series from various sources"
+    },
+    {
+     "section_or_page": "GitHub API repository record",
+     "quote": "\"license\":null"
+    },
+    {
+     "section_or_page": "README",
+     "quote": "Note that ADF&G retains intellectual property rights to data collected by or for ADF&G"
     }
    ],
    "passage_located": true,
@@ -457,36 +430,6 @@
    "note": "No change needed: a correction exists (10.1139/cjfas-2020-0401) but changes only the hatchery and SST estimates."
   },
   {
-   "source_id": "streamnet-cap-about",
-   "resource": "https://www.streamnet.org/cap/about-cap/",
-   "citation": "About CAP",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "case-study.md"
-   ],
-   "supports_claims": "C17 (supported); C17 (supported)",
-   "passages": [
-    {
-     "section_or_page": "About CAP",
-     "quote": "CAP is a collaborative process to efficiently share and provide access to standardized derived information"
-    },
-    {
-     "section_or_page": "DES 2026.1 entry",
-     "quote": "indicators of the health of natural origin populations: spawner abundance; R/S; SAR"
-    }
-   ],
-   "passage_located": true,
-   "url": "https://www.streamnet.org/cap/about-cap/",
-   "doi": "",
-   "retrieved_title": "",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch, status=200",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text (web page)",
-   "note": ""
-  },
-  {
    "source_id": "streamnet-funding",
    "resource": "https://www.streamnet.org/about/funding/",
    "citation": "Funding",
@@ -495,8 +438,16 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C18 (supported)",
+   "supports_claims": "C17 (supported); C17 (supported); C18 (supported)",
    "passages": [
+    {
+     "section_or_page": "Funding partners section",
+     "quote": "participating on the CAP Core Team, StreamNet Executive Committee, StreamNet Steering Committee and CAP Data Exchange Standard Development Team"
+    },
+    {
+     "section_or_page": "NOAA Fisheries section",
+     "quote": "Coordinated Assessments Data Exchange (CAX) system (e.g., adult spawner abundance and productivity)"
+    },
     {
      "section_or_page": "NOAA Fisheries section",
      "quote": "CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments"
@@ -510,6 +461,58 @@
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": true,
    "fulltext_how": "full text (web page)",
+   "note": ""
+  },
+  {
+   "source_id": "gomes2022",
+   "resource": "https://doi.org/10.1098/rspb.2022.1113",
+   "citation": "Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "U06 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Disincentives: Lack of incentives",
+     "quote": "There have historically been few apparent career incentives to making one's data and code publicly available"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1098/rspb.2022.1113",
+   "doi": "10.1098/rspb.2022.1113",
+   "retrieved_title": "Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (Europe PMC PMC9682438, JATS XML)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+  },
+  {
+   "source_id": "volk2014",
+   "resource": "https://doi.org/10.1007/s00267-014-0258-2",
+   "citation": "Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "U06 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 887",
+     "quote": "a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1007/s00267-014-0258-2",
+   "doi": "10.1007/s00267-014-0258-2",
+   "retrieved_title": "Why is Data Sharing in Collaborative Natural Resource Efforts so Hard and What can We Do to Improve it?",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the PDF that Brett saved); Springer blocks scripts",
    "note": ""
   },
   {
@@ -589,11 +592,15 @@
    "cards": [
     "data-stewardship-challenge.md"
    ],
-   "supports_claims": "C21 (supported)",
+   "supports_claims": "C21 (supported); U08 (supported)",
    "passages": [
     {
      "section_or_page": "abstract, p. 883",
      "quote": "The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data"
+    },
+    {
+     "section_or_page": "p. 889",
+     "quote": "maintaining the integrity of long-term datasets as project funding, objectives, techniques, and personnel change is critical"
     }
    ],
    "passage_located": true,
@@ -664,7 +671,7 @@
    "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
    "fulltext_obtained": true,
    "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
+   "note": "The URL is a homepage that returns HTTP 403 (500 on an earlier check). Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "wilkinson2016",
@@ -801,6 +808,32 @@
    "note": ""
   },
   {
+   "source_id": "cannon2024",
+   "resource": "https://doi.org/10.1139/facets-2023-0135",
+   "citation": "Cannon et al. (2024). Taking care of knowledge, taking care of salmon: Towards Indigenous data sovereignty in an era of climate change and cumulative effects",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C25 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Literature review, 'Indigenous data and salmon', para. 1",
+     "quote": "Pacific salmon in Canada provide a salient case study for examining the necessity of IDS."
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1139/facets-2023-0135",
+   "doi": "10.1139/facets-2023-0135",
+   "retrieved_title": "Taking care of knowledge, taking care of salmon: towards Indigenous data sovereignty in an era of climate change and cumulative effects",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (publisher page, read in the built-in browser)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref. The 27 named authors and the Collective also match the publisher's author metadata (FACETS article page, 2026-12-10)."
+  },
+  {
    "source_id": "tattersall-2025-ids-open-data",
    "resource": "https://doi.org/10.1002/pan3.70161",
    "citation": "Tattersall et al. (2025). Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data",
@@ -829,6 +862,62 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (the open-access PDF, which Brett saved from Wiley)",
    "note": ""
+  },
+  {
+   "source_id": "michener2012",
+   "resource": "https://doi.org/10.1016/j.tree.2011.11.016",
+   "citation": "Michener and Jones (2012). Ecoinformatics: Supporting ecology as a data-intensive science",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C48 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 86",
+     "quote": "a lack of standard protocols for acquiring, organizing and describing data and language barriers and cultural differences across disciplines, institutions and countries"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1016/j.tree.2011.11.016",
+   "doi": "10.1016/j.tree.2011.11.016",
+   "retrieved_title": "Ecoinformatics: supporting ecology as a data-intensive science",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (author copy, eScholarship, escholarship.org/uc/item/29c9x4zb)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+  },
+  {
+   "source_id": "connors2026",
+   "resource": "https://doi.org/10.1139/cjfas-2025-0250",
+   "citation": "Connors et al. (2026). Democratizing data to support the implementation of Canada's Wild Salmon Policy",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C49 (supported); U08 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Section 4.4",
+     "quote": "the data needed to support the implementation of the WSP are spread across a diversity of repositories and portals, hindering their discoverability, mobilization, and reuse"
+    },
+    {
+     "section_or_page": "4. Discussion, para. 5",
+     "quote": "continues to be partial, episodic, and poorly coordinated. Pulse injections of funding have largely been directed to disparate symptoms"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1139/cjfas-2025-0250",
+   "doi": "10.1139/cjfas-2025-0250",
+   "retrieved_title": "Democratizing data to support the implementation of Canada’s Wild Salmon Policy",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (publisher page, read in the built-in browser)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
   },
   {
    "source_id": "bull2022",
@@ -881,6 +970,32 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
    "note": ""
+  },
+  {
+   "source_id": "eartheconomics2021",
+   "resource": "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf",
+   "citation": "Earth Economics (2021). The sociocultural significance of Pacific salmon to Tribes and First Nations",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "consequences.md"
+   ],
+   "supports_claims": "U09 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 16",
+     "quote": "The 2019 Big Bar landslide underscored the vulnerability of many Fraser River salmon populations"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.psc.org/wp-content/uploads/wpfd/preview_files/The-Sociocultural-Significance-of-Salmon-to-Tribes-and-First-Nations(5da9942da9fb4fe0d77eb32bd6165e43).pdf",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (PSC PDF)",
+   "note": "The URL is a fragile PSC 'preview_files' address with a hash. Use a stable report page if PSC has one."
   },
   {
    "source_id": "bull2022",
@@ -1017,32 +1132,6 @@
    "note": ""
   },
   {
-   "source_id": "gofair-a12-auth",
-   "resource": "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
-   "citation": "A1.2: The protocol allows for an authentication and authorisation procedure, where necessary",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "coordinated-data-stewardship.md"
-   ],
-   "supports_claims": "C33 (supported)",
-   "passages": [
-    {
-     "section_or_page": "A1.2 page",
-     "quote": "need to know how they can be accessed, possibly including authentication and authorisation"
-    }
-   ],
-   "passage_located": true,
-   "url": "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
-   "doi": "",
-   "retrieved_title": "",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch, status=200",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text (web page)",
-   "note": "Remove the stray 'Web page.' (howpublished); update the URL to www.gofair.foundation (the old one redirects); an n.d. page needs a retrieval date, but the bib note 'Accessed 2026-02-20' is not rendered."
-  },
-  {
    "source_id": "landi-2020-a-of-fair",
    "resource": "https://doi.org/10.1162/dint_a_00027",
    "citation": "Landi et al. (2020). The “A” of FAIR – As Open as Possible, as Closed as Necessary",
@@ -1051,11 +1140,15 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C33 (supported)",
+   "supports_claims": "C33 (supported); C33 (supported)",
    "passages": [
     {
      "section_or_page": "title",
      "quote": "As Open as Possible, as Closed as Necessary"
+    },
+    {
+     "section_or_page": "p. 50",
+     "quote": "should be able to identify data requestors by using authentication and authorization procedures"
     }
    ],
    "passage_located": true,
@@ -1066,32 +1159,6 @@
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
    "fulltext_how": "full text (University of Barcelona repository copy)",
-   "note": ""
-  },
-  {
-   "source_id": "localcontexts2025",
-   "resource": "https://localcontexts.org/",
-   "citation": "Local Contexts (2025). Local Contexts: Grounding Indigenous rights in data and collections",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "coordinated-data-stewardship.md"
-   ],
-   "supports_claims": "C34 (supported)",
-   "passages": [
-    {
-     "section_or_page": "page text",
-     "quote": "Local Contexts Labels and Notices were created to ground intellectual and cultural property rights in cultural heritage, data, and genetic resources within digital environments"
-    }
-   ],
-   "passage_located": true,
-   "url": "https://localcontexts.org/",
-   "doi": "",
-   "retrieved_title": "",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch, status=200",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text (web page)",
    "note": ""
   },
   {
@@ -1177,6 +1244,58 @@
    "note": ""
   },
   {
+   "source_id": "katz2019",
+   "resource": "https://doi.org/10.1002/ecs2.2920",
+   "citation": "Katz et al. (2019). Data system design alters meaning in ecological data: Salmon habitat restoration across the U.S. Pacific Northwest",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C47 (supported)",
+   "passages": [
+    {
+     "section_or_page": "abstract, p. 1",
+     "quote": "the inferences drawn from the data can change with choice of data representation or ontology"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1002/ecs2.2920",
+   "doi": "10.1002/ecs2.2920",
+   "retrieved_title": "Data system design alters meaning in ecological data: salmon habitat restoration across the U.S. Pacific Northwest",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (published PDF, NOAA Institutional Repository copy, repository.library.noaa.gov/view/noaa/53625)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+  },
+  {
+   "source_id": "lin2020",
+   "resource": "https://doi.org/10.1038/s41597-020-0486-7",
+   "citation": "Lin et al. (2020). The TRUST Principles for digital repositories",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C50 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Context and History",
+     "quote": "to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1038/s41597-020-0486-7",
+   "doi": "10.1038/s41597-020-0486-7",
+   "retrieved_title": "The TRUST Principles for digital repositories",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (Europe PMC PMC7224370)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+  },
+  {
    "source_id": "peterman2012",
    "resource": "https://doi.org/10.1139/f2012-063",
    "citation": "Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America",
@@ -1203,25 +1322,30 @@
    "note": ""
   },
   {
-   "source_id": "plotkin2014",
-   "resource": "https://doi.org/10.1016/c2012-0-07057-3",
-   "citation": "Plotkin (2014). Data stewardship",
+   "source_id": "peng2018",
+   "resource": "https://doi.org/10.5334/dsj-2018-015",
+   "citation": "Peng et al. (2018). A conceptual enterprise framework for managing scientific data stewardship",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
     "discussion.md"
    ],
-   "supports_claims": "",
-   "passages": [],
-   "passage_located": false,
-   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
-   "doi": "10.1016/c2012-0-07057-3",
-   "retrieved_title": "Data Stewardship",
+   "supports_claims": "C39 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Enterprise Scientific Data Stewardship Framework; Table 3",
+     "quote": "These stewards are domain subject matter experts (SMEs) with an ethos of continuously improving institutional data assets that were initially produced by others (Table 3)"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.5334/dsj-2018-015",
+   "doi": "10.5334/dsj-2018-015",
+   "retrieved_title": "A Conceptual Enterprise Framework for Managing Scientific Data Stewardship",
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained (book)",
-   "note": "Minor: check the imprint (Morgan Kaufmann) and the book's subtitle."
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": ""
   },
   {
    "source_id": "roche2020",
@@ -1278,6 +1402,62 @@
    "fulltext_obtained": true,
    "fulltext_how": "published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts",
    "note": "Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
+  },
+  {
+   "source_id": "volk2014",
+   "resource": "https://doi.org/10.1007/s00267-014-0258-2",
+   "citation": "Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "U12 (supported); U12 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 892",
+     "quote": "Traditional natural resource coursework focuses on ecological principles, minimally preparing students for the sophisticated and rapidly evolving data management and software tools"
+    },
+    {
+     "section_or_page": "p. 887",
+     "quote": "a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.1007/s00267-014-0258-2",
+   "doi": "10.1007/s00267-014-0258-2",
+   "retrieved_title": "Why is Data Sharing in Collaborative Natural Resource Efforts so Hard and What can We Do to Improve it?",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the PDF that Brett saved); Springer blocks scripts",
+   "note": ""
+  },
+  {
+   "source_id": "gomes2022",
+   "resource": "https://doi.org/10.1098/rspb.2022.1113",
+   "citation": "Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "discussion.md"
+   ],
+   "supports_claims": "U12 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Disincentives: Scooping",
+     "quote": "Giving disproportionate credit to new analyses, rather than new data collection efforts is limiting our knowledge"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://doi.org/10.1098/rspb.2022.1113",
+   "doi": "10.1098/rspb.2022.1113",
+   "retrieved_title": "Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (Europe PMC PMC9682438, JATS XML)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
   },
   {
    "source_id": "github-com-salmon-data-mobilization-salmon-domai",
@@ -1700,9 +1880,9 @@
    "note": ""
   },
   {
-   "source_id": "coretrustseal-2022-requirements",
-   "resource": "https://doi.org/10.5281/zenodo.7051096",
-   "citation": "CoreTrustSeal (2022). CoreTrustSeal Trustworthy Digital Repositories Requirements 2023–2025 (Extended Guidance)",
+   "source_id": "lin2020",
+   "resource": "https://doi.org/10.1038/s41597-020-0486-7",
+   "citation": "Lin et al. (2020). The TRUST Principles for digital repositories",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -1711,19 +1891,19 @@
    "supports_claims": "C41 (supported)",
    "passages": [
     {
-     "section_or_page": "title page",
-     "quote": "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025"
+     "section_or_page": "Context and History",
+     "quote": "to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs) with sustainable governance and organizational frameworks, reliable infrastructure, and comprehensive policies"
     }
    ],
    "passage_located": true,
-   "url": "https://zenodo.org/records/7051096",
-   "doi": "10.5281/zenodo.7051096",
-   "retrieved_title": "CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025 Extended Guidance",
+   "url": "https://doi.org/10.1038/s41597-020-0486-7",
+   "doi": "10.1038/s41597-020-0486-7",
+   "retrieved_title": "The TRUST Principles for digital repositories",
    "resolution_status": "resolved",
-   "resolution_method": "datacite record; DOI resolves",
+   "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
-   "fulltext_how": "full text (Zenodo PDF)",
-   "note": "Minor: DataCite names the author as the CoreTrustSeal Standards and Certification Board."
+   "fulltext_how": "full text (Europe PMC PMC7224370)",
+   "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
   },
   {
    "source_id": "iso9241-210-2019",

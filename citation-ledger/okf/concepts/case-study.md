@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Case study"
-description: "Citation check of Case study: 18 supported, 5 needs citation."
+description: "Citation check of Case study: 22 supported, 1 needs citation."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -39,14 +39,20 @@ sources:
     title: "Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean"
     author: "Connors et al."
     published: "2020"
-  - id: streamnet-cap-about
-    resource: "https://www.streamnet.org/cap/about-cap/"
-    title: "About CAP"
-    author: "StreamNet"
   - id: streamnet-funding
     resource: "https://www.streamnet.org/about/funding/"
     title: "Funding"
     author: "StreamNet"
+  - id: gomes2022
+    resource: "https://doi.org/10.1098/rspb.2022.1113"
+    title: "Why don't we share data and code? Perceived barriers and benefits to public archiving practices"
+    author: "Gomes et al."
+    published: "2022"
+  - id: volk2014
+    resource: "https://doi.org/10.1007/s00267-014-0258-2"
+    title: "Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?"
+    author: "Volk et al."
+    published: "2014"
 alignment:
   gaps:
     - registry: external
@@ -77,17 +83,17 @@ How the claims in the case study in index.qmd ("Case Study: Updating a Sockeye S
 * **C45, supported.** The paper says: "could credit the data providers only in their acknowledgments". Source, Acknowledgements: "We are also grateful to the current biologists who provided these data to us".[^peterman2012] Note: Added on 2026-12-10 (suggestion 4 of the dataset-lineage session, accepted by Brett). The paper's Methods name no agency or provider (publisher page, read 2026-12-10). The Acknowledgements thank the biologists who provided the data and point to the footnote of Supplemental Table S1, which the lineage session read: it names the providers by stock number (supplement pp. 7-8).
 * **C15, supported.** The paper says: "might have detected the widespread decline in Sockeye Salmon productivity sooner". Source, p. 67: "if well-structured shared data bases had been created before, scientists might have noticed sooner how widespread the recent decline in sockeye productivity has been".[^peterman2011] Note: Minor: TR10 says scientists 'might have noticed sooner how widespread' the decline was. Fix: 'might have noticed sooner how widespread the decline in Sockeye Salmon productivity was'.
 * **C16, supported.** The paper says: "let later analysts reuse them directly". Source, Supplement, Table S1, note 1: "All data are archived at: https://doi.org/10.5063/F1891459".[^connors2020] Source, p. 944: "This dataset is updated from that described in Peterman and Dorner (2012)".[^connors2020] Note: Connors et al. used the earlier KNB version (10.5063/F1891459), which the cited version replaces. A 2020 correction (10.1139/cjfas-2020-0401) changes only the hatchery and SST estimates.
-* **C17, supported.** The paper says: "collaboratively developed data exchange standards for indicators that include recruits per spawner". Source, About CAP: "CAP is a collaborative process to efficiently share and provide access to standardized derived information".[^streamnet-cap-about] Source, DES 2026.1 entry: "indicators of the health of natural origin populations: spawner abundance; R/S; SAR".[^streamnet-cap-about]
+* **C17, supported.** The paper says: "collaboratively developed data exchange standards for indicators that include spawner abundance and productivity". Source, Funding partners section: "participating on the CAP Core Team, StreamNet Executive Committee, StreamNet Steering Committee and CAP Data Exchange Standard Development Team".[^streamnet-funding] Source, NOAA Fisheries section: "Coordinated Assessments Data Exchange (CAX) system (e.g., adult spawner abundance and productivity)".[^streamnet-funding] Note: Since commit 57fc597 (D6) the sentence cites only the StreamNet funding page. It names the CAP Data Exchange Standard Development Team, state and tribal data contributions, and the 'adult spawner abundance and productivity' indicators.
 * **C18, supported.** The paper says: "greatly reduced the time and effort needed to gather data for federal Endangered Species Act status assessments". Source, NOAA Fisheries section: "CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments".[^streamnet-funding]
 
 ## Claims that need a citation
 
 * **U14, supported.** The paper says: "They compiled this version for the Cohen Commission, Canada's federal inquiry into the decline of Fraser River Sockeye Salmon". Source, Introduction: "appointed Justice Bruce Cohen as a Commissioner under Part I of the Inquiries Act to investigate this decline of sockeye salmon in the Fraser River".[^peterman2011] Note: Added in commit 6ce55e0. The sentence has no citation of its own; the previous sentence cites TR10, which supports it: the title page names the Cohen Commission of Inquiry into the Decline of Sockeye Salmon in the Fraser River, and the Introduction says the Governor General in Council appointed the Commissioner under Part I of the Inquiries Act, so the inquiry was federal. Optional: repeat [@peterman2011] at the end.
-* **U03, needs citation.** The paper says: "In several cases they had to consult the biologists who compiled the data". Note: TR10 p. 16 supports it. Add [@peterman2011].
+* **U03, supported.** The paper says: "In several cases they had to consult the biologists who compiled the data". Source, p. 16: "The latter was necessary in several cases because of the lack of adequate 'meta-data', i.e., background descriptions of the column headings and quantitative data in spreadsheets".[^peterman2011] Note: Cited since commit 57fc597 (A0). TR10 p. 16: the team consulted data providers in several cases because spreadsheets lacked descriptions of column headings and values.
 * **U04, needs citation.** The paper says: "A 'year' field can mean the return year or the brood year.". Note: Optional: general knowledge; TR10 p. 15 discusses brood years.
-* **U05, needs citation.** The paper says: "However, it has no license, formal release, or persistent identifier". Note: True on 2026-12-10: the GitHub API shows no licence, releases or tags, and DataCite has no DOI for it; a raw file is named as a 2026 data request. Add [@pacificsalmonassess2026].
-* **U06, needs citation.** The paper says: "the original data contributors often lacked incentives, support, or recognition for their efforts". Note: Proposed 2026-12-10: say only what C45 shows (credit only in acknowledgments, Best Practice 6), then 'data contributors still often lack incentives and recognition for sharing data [@volk2014; @gomes2022]'. Volk p. 887; Gomes, Lack of incentives.
-* **U07, needs citation.** The paper says: "But no agency formally owns the combined series". Note: Partly shown by the README (ADF&G keeps rights to its data; data come from collaborators) and raw files named as data requests. Add [@pacificsalmonassess2026].
+* **U05, supported.** The paper says: "However, it has no license, formal release, or persistent identifier". Source, GitHub API repository record: "'license':null".[^pacificsalmonassess2026] Note: Cited since commit 57fc597 (A0). True on 2026-12-10: the GitHub API record has no licence, the repository has no releases or tags, and DataCite has no DOI for it.
+* **U06, supported.** The paper says: "the agency biologists who supplied the source series were credited only in acknowledgments". Source, Disincentives: Lack of incentives: "There have historically been few apparent career incentives to making one's data and code publicly available".[^gomes2022] Source, p. 887: "a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems".[^volk2014] Note: Reworded in commit a4fc223 (accepted by Brett on 2026-12-10). The first clause points to Best Practice 6, whose citation of Peterman and Dorner 2012 supports it (C45). Volk et al. 2014, p. 887: lack of credit for provided data, in citation and in job performance. Gomes et al. 2022, Lack of incentives.
+* **U07, supported.** The paper says: "But no agency formally owns the combined series". Source, README: "Note that ADF&G retains intellectual property rights to data collected by or for ADF&G".[^pacificsalmonassess2026] Note: Cited since commit 57fc597 (A0). A claim of absence, like C14: the README presents a research repository that compiles collaborators' data, ADF&G keeps rights to its own data, and the repository has no licence (U05).
 
 ## Citation ledger
 
@@ -95,20 +101,22 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`peterman2011`](https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf) | fetch (HTTP 200) | yes | p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2) | “Data sets from all four agencies suffered in this regard” |
+| [`peterman2011`](https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf) | fetch (HTTP 200) | yes | p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2); p. 16 | “Data sets from all four agencies suffered in this regard” |
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | Results and discussion; Acknowledgements | “productivity of most central and western Alaskan sockeye populations (regions 11–17) generally either increased or remained stable, rather than decreased” |
 | [`ogden2015`](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/359366.pdf) | fetch (HTTP 200) | yes | p. 22 | “differs and replaces the Canadian component of previously developed productivity databases” |
 | [`brenner2017`](https://doi.org/10.5063/CR5RR9) | datacite record; DOI resolves | yes | EML abstract; broodTableProcessing.Rmd, Reformatting; DataONE system metadata | “reformated and merged brood tables from Alaska, British Columbia, and Washington” |
-| [`pacificsalmonassess2026`](https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository) | fetch (HTTP 200) | yes | README | “the generosity of those that have taken time to collate and share it with us” |
+| [`pacificsalmonassess2026`](https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository) | fetch (HTTP 200) | yes | README; GitHub API repository record | “the generosity of those that have taken time to collate and share it with us” |
 | [`connors2020`](https://doi.org/10.1139/cjfas-2019-0422) | CrossRef | yes | Supplement, Table S1, note 1; p. 944 | “All data are archived at: https://doi.org/10.5063/F1891459” |
-| [`streamnet-cap-about`](https://www.streamnet.org/cap/about-cap/) | fetch (HTTP 200) | yes | About CAP | “CAP is a collaborative process to efficiently share and provide access to standardized derived information” |
-| [`streamnet-funding`](https://www.streamnet.org/about/funding/) | fetch (HTTP 200) | yes | NOAA Fisheries section | “CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments” |
+| [`streamnet-funding`](https://www.streamnet.org/about/funding/) | fetch (HTTP 200) | yes | Funding partners section; NOAA Fisheries section | “participating on the CAP Core Team, StreamNet Executive Committee, StreamNet Steering Committee and CAP Data Exchange Standard Development Team” |
+| [`gomes2022`](https://doi.org/10.1098/rspb.2022.1113) | CrossRef | yes | Disincentives: Lack of incentives | “There have historically been few apparent career incentives to making one's data and code publicly available” |
+| [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | p. 887 | “a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems” |
 
-[^peterman2011]: Peterman and Dorner (2011). Fraser River sockeye production dynamics. Checked at: p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2).
+[^peterman2011]: Peterman and Dorner (2011). Fraser River sockeye production dynamics. Checked at: p. 67; Introduction; p. 2; title page; pp. 4, 66 (Recommendation 2); p. 16.
 [^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: Results and discussion; Acknowledgements.
 [^ogden2015]: Ogden et al. (2015). Productivity (recruits-per-spawner) data for sockeye, pink, and chum salmon from British Columbia. Checked at: p. 22.
 [^brenner2017]: Brenner et al. (2017). Sockeye salmon brood tables, northeastern Pacific, 1922–2016. Checked at: EML abstract; broodTableProcessing.Rmd, Reformatting; DataONE system metadata.
-[^pacificsalmonassess2026]: Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository. Checked at: README.
+[^pacificsalmonassess2026]: Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository. Checked at: README; GitHub API repository record.
 [^connors2020]: Connors et al. (2020). Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean. Checked at: Supplement, Table S1, note 1; p. 944.
-[^streamnet-cap-about]: About CAP. Checked at: About CAP; DES 2026.1 entry.
-[^streamnet-funding]: Funding. Checked at: NOAA Fisheries section.
+[^streamnet-funding]: Funding. Checked at: Funding partners section; NOAA Fisheries section.
+[^gomes2022]: Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices. Checked at: Disincentives: Lack of incentives.
+[^volk2014]: Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?. Checked at: p. 887.

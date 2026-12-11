@@ -1,9 +1,7 @@
 claim_id,key,passage,locator,evidence
 C01,atkinson_2025_monitoring_fisheries_or_fish,Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023 ... the very same surveys are inconsistently updated in NuSEDS,abstract; Discussion,full text
 C01,diack2024,most datasets tend to remain inaccessible to the broader research community,p. 63,full text
-C01,inman2021,Opportunities and impediments for use of local data in the management of salmon fisheries,title,full text
 C01,marmorek2011,"incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement",p. 15,full text
-C01,price_moore_2026_policy_to_practice,Publicly reported annual counts of spawning populations have declined by 32% since the Policy's release,abstract,abstract
 C02,diack2024,"To address this, we present a strategy for Salmon Data Mobilization (SDM).","p. 61, abstract",full text
 C03,peterman2012,We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America,abstract; Introduction,full text
 C04,peterman2011,Data sets from all four agencies suffered in this regard,p. 67,full text
@@ -30,8 +28,6 @@ C45,peterman2012,We are also grateful to the current biologists who provided the
 C15,peterman2011,"if well-structured shared data bases had been created before, scientists might have noticed sooner how widespread the recent decline in sockeye productivity has been",p. 67,full text
 C16,connors2020,All data are archived at: https://doi.org/10.5063/F1891459,"Supplement, Table S1, note 1",full text
 C16,connors2020,This dataset is updated from that described in Peterman and Dorner (2012),p. 944,full text
-C17,streamnet_cap_about,CAP is a collaborative process to efficiently share and provide access to standardized derived information,About CAP,full text
-C17,streamnet_cap_about,indicators of the health of natural origin populations: spawner abundance; R/S; SAR,DES 2026.1 entry,full text
 C18,streamnet_funding,CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments,NOAA Fisheries section,full text
 C19,groot1991,,title,metadata
 C46,evans2004,"Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication","DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29",full text
@@ -53,24 +49,43 @@ C27,bull2022,"require immediate actions, requiring us to re-think the methods be
 C28,peterman2012,the large spatial scale of similar time trends in productivity for over 25 stocks in both relatively pristine and heavily disturbed habitats,Results and discussion,full text
 C29,environm2007,"Data stewardship encompasses all activities that preserve and improve the information content, accessibility, and usability of data and metadata",p. 41,full text
 C29,peng2018,"clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources",text,full text
-C29,plotkin2014,,,none
 C30,bull2022,existing and new data and models that are urgently needed for assisting the conservation and future stewardship of salmon stocks,p. 1445 (abstract),full text
 C30,ward_surveyjoin_2025,Combining data across jurisdictions can help address these challenges,Introduction (PeerJ version),full text
 C31,ward_surveyjoin_2025,"differences in data collection methods, priorities, and governance structures",Introduction (PeerJ version),full text
 C32,carroll2020,The CARE Principles for Indigenous Data Governance,title,full text
 C32,johnson2024,are moving towards open science and open data,p. 51,full text
 C32,wilkinson2016,The FAIR Guiding Principles for scientific data management and stewardship,title,full text
-C33,gofair_a12_auth,"need to know how they can be accessed, possibly including authentication and authorisation",A1.2 page,full text
 C33,landi_2020_a_of_fair,"As Open as Possible, as Closed as Necessary",title,full text
-C34,LocalContexts2025,"Local Contexts Labels and Notices were created to ground intellectual and cultural property rights in cultural heritage, data, and genetic resources within digital environments",page text,full text
 C34,montenegro2019,The TK labels are a set of 17 digital tags (see Figure 1) that can be included as associated metadata ... As a largely educational extra-legal initiative,p. 739,full text
 C34,montenegro2019,an open source platform that allows Indigenous communities to define privacy settings and levels of access to and circulation of their digital heritage materials,p. 731,full text
 C35,carroll_2021_operationalizing_care_fair,The CARE Principles should not be thought of as only applying to Indigenous Knowledge or Traditional Knowledge but also scientific data,text,full text
 C35,gbif_2020_sensitive_species_best_practices,Current Best Practices for Generalizing Sensitive Species Occurrence Data,title,full text
 C38,peterman2012,cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101,"OpenAlex, 2026-12-10",metadata
-C39,plotkin2014,,,none
 C40,roche2020,Two key recommendations of the Data Strategy Roadmap are the launch of a digital academy to develop digital and data skills of existing employees and the appointment of a Government of Canada Chief Data Steward to help coordinate decisions,PDF p. 14,full text
 C40,roche2020,stronger governance to ensure that data are managed holistically as a strategic asset,PDF p. 13,full text
-C41,coretrustseal_2022_requirements,CoreTrustSeal Trustworthy Digital Repositories Requirements 2023-2025,title page,full text
 C42,iso9241_210_2019,,title,metadata
 U11,ward_surveyjoin_2025,Fisheries and Oceans Canada) and U.S. waters by NOAA ... we make an effort to standardize all trawl survey data across regions and surveys,Introduction,full text
+C17,streamnet_funding,"participating on the CAP Core Team, StreamNet Executive Committee, StreamNet Steering Committee and CAP Data Exchange Standard Development Team",Funding partners section,full text
+C17,streamnet_funding,"Coordinated Assessments Data Exchange (CAX) system (e.g., adult spawner abundance and productivity)",NOAA Fisheries section,full text
+C25,cannon2024,Pacific salmon in Canada provide a salient case study for examining the necessity of IDS.,"Literature review, 'Indigenous data and salmon', para. 1",full text
+C33,landi_2020_a_of_fair,should be able to identify data requestors by using authentication and authorization procedures,p. 50,full text
+C39,peng2018,These stewards are domain subject matter experts (SMEs) with an ethos of continuously improving institutional data assets that were initially produced by others (Table 3),Enterprise Scientific Data Stewardship Framework; Table 3,full text
+C41,lin2020,"to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs) with sustainable governance and organizational frameworks, reliable infrastructure, and comprehensive policies",Context and History,full text
+C47,katz2019,the inferences drawn from the data can change with choice of data representation or ontology,"abstract, p. 1",full text
+C48,michener2012,"a lack of standard protocols for acquiring, organizing and describing data and language barriers and cultural differences across disciplines, institutions and countries",p. 86,full text
+C49,connors2026,"the data needed to support the implementation of the WSP are spread across a diversity of repositories and portals, hindering their discoverability, mobilization, and reuse",Section 4.4,full text
+C50,lin2020,to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs),Context and History,full text
+U01,diack2024,"salmon data are heterogeneous ... geographically dispersed (e.g., ICES 2020), and typically fo- ... cused on localized insights",p. 62,full text
+U03,peterman2011,"The latter was necessary in several cases because of the lack of adequate ""meta-data"", i.e., background descriptions of the column headings and quantitative data in spreadsheets",p. 16,full text
+U05,pacificsalmonassess2026,"""license"":null",GitHub API repository record,metadata
+U06,gomes2022,There have historically been few apparent career incentives to making one's data and code publicly available,Disincentives: Lack of incentives,full text
+U07,pacificsalmonassess2026,Note that ADF&G retains intellectual property rights to data collected by or for ADF&G,README,full text
+U02,diack2024,"poor funding and staffing for DM means it gets insufficient ... attention, or is an added burden to those collecting data",p. 63,full text
+U02,volk2014,relationships among team members are often worked out on an ad hoc basis without a priori guidelines,p. 890,full text
+U06,volk2014,"a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems",p. 887,full text
+U08,connors2026,"continues to be partial, episodic, and poorly coordinated. Pulse injections of funding have largely been directed to disparate symptoms","4. Discussion, para. 5",full text
+U08,volk2014,"maintaining the integrity of long-term datasets as project funding, objectives, techniques, and personnel change is critical",p. 889,full text
+U09,eartheconomics2021,The 2019 Big Bar landslide underscored the vulnerability of many Fraser River salmon populations,p. 16,full text
+U12,volk2014,"Traditional natural resource coursework focuses on ecological principles, minimally preparing students for the sophisticated and rapidly evolving data management and software tools",p. 892,full text
+U12,volk2014,"a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems",p. 887,full text
+U12,gomes2022,"Giving disproportionate credit to new analyses, rather than new data collection efforts is limiting our knowledge",Disincentives: Scooping,full text
