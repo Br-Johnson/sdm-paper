@@ -10,6 +10,8 @@ toc: false
 filters:
   - filters/review-marks.lua
   - filters/docx-title-page.lua
+  - path: filters/docx-box-mono.lua
+    at: post-render
 
 manuscript:
   article: index.qmd

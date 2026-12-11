@@ -233,7 +233,7 @@ Alt text: Three-panel chart of 4,259 public salmon dataset DOI records in DataCi
 
 ### The Role of Data Stewards
 
-::: callout-note
+::: {.callout-note icon=false}
 ## Box 1: Common Functions of Salmon Data Stewards
 
 Effective salmon data stewards often perform several common functions:
