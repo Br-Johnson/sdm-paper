@@ -6,7 +6,7 @@ Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement
 
 ## Files
 
-- `claims.csv`: one row for each cited claim in the main text (C01–C55; C36 and C37 left the text in commit 116fb37, and C52 in commit 4e1889d; C20 moved to `appendix-claims.csv`) and for each uncited claim that needs a source (U01–U16; U10 left the text in commit 116fb37; U11, U14, U15 and U16 are supported without a citation of their own). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
+- `claims.csv`: one row for each cited claim in the main text (C01–C55; C36 and C37 left the text in commit 116fb37, and C52 in commit 4e1889d; C20 moved to `appendix-claims.csv`) and for each uncited claim that needs a source (U01–U16; U10 left the text in commit 116fb37; U11, U14 and U15 are supported without a citation of their own; U16 is cited since commit d0f9277). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
 - `evidence.csv`: the supporting passage for each claim and key (25 words or fewer), with its page or section and how much of the source was read.
 - `appendix-claims.csv`: the Table 1 claims (T1-…), the Supplement S1 claims (A1-…) and the Appendix claims (A2-…), each checked against the page it links. C20 is here too, because the main text now links its source instead of citing it.
 - `references.csv`: one row for each `references.bib` entry. It gives whether the entry is cited, its DOI and registry record, metadata that differs from the registry, how much of the source was read, and the APA problem with its fix. `reference-check.json` is the raw registry output.
@@ -36,7 +36,7 @@ Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement
 | Supplement S1 (72 A1 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
 | Appendix (25 A2 rows) | 25 | 0 | 0 | 0 | – |
 
-- All 182 manuscript quotes occur in the text at commit 4c5d66b (1 differs only in punctuation).
+- All 182 manuscript quotes occur in the text at commit d0f9277 (1 differs only in punctuation).
 - All 200 quoted source passages occur in the cached source texts (19 only after punctuation and spacing are normalized).
 - Not checked in the main text: C19 (Groot and Margolis, not read) and C20 (the Fraser River Panel application blocks scripts).
 - Still open: A1-2.2a. The Zenodo counts are right, but alone they do not show that public infrastructure "can substantially increase discoverability".
@@ -178,8 +178,8 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 **Added or changed on 2026-12-11**
 
-- **C53 (Fragmented Data Landscapes).** New sentence on Conway's law [@conway1968] (commit 4e1889d). Supported: Conway's thesis (Conclusion, p. 31). "tend to" is weaker than his "constrained to", which fits his own hedge on p. 30. Optional: add the locator p. 31.
-- **U16 (Coordinated Data Stewardship).** New sentence with no citation, an inference from C53. Supported: Conway makes the same argument (pp. 28–29). Optional, at no reference cost: cite [@conway1968, pp. 28–29].
+- **C53 (Fragmented Data Landscapes).** New sentence on Conway's law [@conway1968] (commit 4e1889d). Supported: Conway's thesis (Conclusion, p. 31). "tend to" is weaker than his "constrained to", which fits his own hedge on p. 30. The citation has no page numbers, which APA allows for a paraphrase.
+- **U16 (Coordinated Data Stewardship).** New sentence, an inference from C53; commit d0f9277 added [@conway1968], with no page numbers. Supported: Conway makes the same argument (pp. 28–29).
 - **C54 and C55 (Framework for Action).** New ontology definition [@studer1998, p. 184]. The quote matches word for word in the authors' copy in the KIT repository (Section 6.1). The page 184 comes from an OCR copy of the published article. "Shared" means "consensual knowledge … accepted by a group", which supports the social-task clause.
 - **C52** left the text (commit 4e1889d removed the Kleppmann sentence). **C20** now rests on an in-text link to the Fraser River Panel application, not a citation. The entries `kleppmann2017` and `noauthor_fraser_2025` stay in `references.bib` but are not cited.
 - **T1-18.** Fixed in commit 4c5d66b: "Ontology Mappings", as the linked page says.
