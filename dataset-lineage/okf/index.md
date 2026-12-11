@@ -16,7 +16,7 @@ One card for each version, use or primary source of the multistock sockeye spawn
 * [Cohen Commission Technical Report 6 (2011)](concepts/cohen-tr6.md) — reuses the TR10 series; database not deposited.
 * [Peterman and Dorner 2012 (CJFAS)](concepts/peterman-dorner-2012.md) — the citation later work uses.
 * [Ogden et al. 2015 BC productivity database (DFO)](concepts/ogden-2015.md) — replaces the BC part, on Open Data.
-* [Ruggerone and Connors 2015 (CJFAS)](concepts/ruggerone-connors-2015.md) — up to 36 stocks; source not verified.
+* [Ruggerone and Connors 2015 (CJFAS)](concepts/ruggerone-connors-2015.md) — 36 of the Peterman and Dorner stocks; Fraser data from PSC staff; no deposit.
 * [Pink–chum database (sibling branch, 2015–2022)](concepts/pink-chum-database.md) — Zenodo, CC0, versioned DOIs.
 * [KNB brood tables: first release and revisions to January 2019](concepts/knb-2017.md) — 48 to 49 stocks, 1922–2017.
 * [KNB version 10.5063/F18S4N6X (2019-03-19)](concepts/knb-f18s4n6x.md) — cited by Malick 2020.

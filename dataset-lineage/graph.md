@@ -12,7 +12,7 @@ flowchart TB
   tr6["Cohen TR6, 2011<br/>cumulative-impacts database"]
   pd12["Peterman and Dorner 2012"]
   ogden["Ogden et al. 2015<br/>DFO, Open Data"]
-  rc15["Ruggerone and Connors 2015"]
+  rc15["Ruggerone and Connors 2015<br/>36 stocks"]
   pc["Pink–chum database<br/>Zenodo v1.0 2015, v1.1 2022"]
   subgraph KNB["KNB and SASAP, 2017–2021"]
     k17["knb.92102.1<br/>2017-11-21, 48 stocks"]
@@ -40,7 +40,8 @@ flowchart TB
   pd12 -->|wasDerivedFrom| tr10
   ogden ==>|"supersedes (BC part)"| pd12
   ogden -->|hadPrimarySource| agency
-  rc15 -.->|"wasDerivedFrom (unverified)"| pd12
+  rc15 -->|wasDerivedFrom| pd12
+  rc15 -->|hadPrimarySource| agency
   pc -->|wasDerivedFrom| dorner
   k17 -->|hadPrimarySource| agency
   k17 -.->|"wasDerivedFrom (inferred)"| ogden

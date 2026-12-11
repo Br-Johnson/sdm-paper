@@ -18,7 +18,7 @@ timeline
         2011-04 : Technical Report 6, cumulative-impacts database, no deposit
         2012 : Peterman and Dorner in CJFAS, providers named in the supplement
     section New compilations
-        2015 : Ogden et al., DFO BC database on Open Data : Ruggerone and Connors, up to 36 stocks : Pink–chum database v1.0 on Zenodo, CC0
+        2015 : Ogden et al., DFO BC database on Open Data : Ruggerone and Connors, 36 Peterman and Dorner stocks, no deposit : Pink–chum database v1.0 on Zenodo, CC0
     section KNB and SASAP
         2017-11 : First release, 48 stocks, 1922–2016
         2018 : Nass added : First DOI F13F4MTK : F1K64G94 holds stream temperature metadata, replaced the same day

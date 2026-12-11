@@ -14,7 +14,7 @@ E12,peterman-dorner-2012,prov:wasDerivedFrom,cohen-tr10,depends_on,"Same 64 stoc
 E13,ogden-2015,,peterman-dorner-2012,supersedes,The authors say their BC data replace the Canadian component of earlier databases such as PD2012; PROV has no term for a replacement that was not derived from the older set,Ogden et al. 2015,p. 22,full-text
 E14,ogden-2015,prov:hadPrimarySource,agency-brood-tables,depends_on,Data from regional experts; recruitment calculated with the data providers' guidance,Ogden et al. 2015,p. 2,full-text
 E15,ogden-2015,prov:wasAttributedTo,agent:dfo,,Authors at the DFO Pacific Biological Station,Ogden et al. 2015,title page,full-text
-E16,ruggerone-connors-2015,prov:wasDerivedFrom,peterman-dorner-2012,depends_on,UNVERIFIED: plausible from region and period; the full text was not read,Ruggerone and Connors 2015,abstract,unverified
+E16,ruggerone-connors-2015,prov:wasDerivedFrom,peterman-dorner-2012,depends_on,"The Methods point to PD2012 and Connors et al. 2012 for the series; Table 1 lists TR10 and PD2012 stocks 1-37 without Pitt, and no series is longer than in TR10",Ruggerone and Connors 2015; Peterman and Dorner 2011,"Materials and methods; Table 1; TR10 Table 1",full-text
 E17,pink-chum-database,prov:wasDerivedFrom,dorner-2008,depends_on,The pink and chum series are updated versions of the Dorner et al. 2008 sets,Malick and Cox 2016,Methods,full-text
 E18,zenodo-6478751,prov:wasRevisionOf,zenodo-20354,supersedes,v1.1 (2022) and v1.0 (2015) are versions of one Zenodo concept record (10.5281/zenodo.593879),DataCite records,relatedIdentifiers IsVersionOf and HasVersion,metadata
 E19,knb-2017,prov:hadPrimarySource,agency-brood-tables,depends_on,"Source list names WDFW, ADF&G, DFO, PSC, LGL and university providers, dated 2014-2018, with intermediaries",KNB source list (Brenner et al.),rows 1-12,metadata
@@ -41,3 +41,4 @@ E39,psc-2010-workshop,prov:wasAttributedTo,agent:psc-expert-panel,,"Expert panel
 E40,cohen-tr6,prov:wasDerivedFrom,cohen-tr10,depends_on,Uses the TR10 analysis of 64 stocks (Figure 4.1-2) and the residuals that Peterman and Dorner provided,Marmorek et al. 2011 (TR6),"pp. 16, 30, 205",full-text
 E41,cohen-tr6,prov:wasDerivedFrom,psc-2010-workshop,depends_on,Figure 4.1-1 and a trend analysis of residuals use data from Peterman et al. (2010),Marmorek et al. 2011 (TR6),"p. 29; p. 44, note 9",full-text
 E42,cohen-tr6,prov:wasAttributedTo,agent:essa,,"ESSA Technologies Ltd., for the Cohen Commission",Marmorek et al. 2011 (TR6),cover; recommended citation,full-text
+E43,ruggerone-connors-2015,prov:hadPrimarySource,agency-brood-tables,depends_on,PSC staff provided the Fraser sockeye data and length data for 15 Fraser populations,Ruggerone and Connors 2015,Acknowledgements; Materials and methods,full-text
