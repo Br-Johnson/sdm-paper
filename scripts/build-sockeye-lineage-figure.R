@@ -1,13 +1,14 @@
 #!/usr/bin/env Rscript
 
-# Draws the versions of the multistock sockeye spawner-recruit data set
-# (@fig-sockeye-lineage in index.qmd) from the records in dataset-lineage/.
+# Draws @fig-sockeye-lineage in index.qmd from the records in dataset-lineage/:
+# panel A shows when each best practice in Table 1 was in place in a version of the
+# multistock sockeye spawner-recruit data set, and panel B shows the versions.
 # Run from the repository root:
 #   Rscript scripts/build-sockeye-lineage-figure.R
 
 options(warn = 1)
 
-required_packages <- c("ggplot2", "readr")
+required_packages <- c("ggplot2", "readr", "gtable")
 missing_packages <- required_packages[!vapply(required_packages, requireNamespace, logical(1), quietly = TRUE)]
 if (length(missing_packages) > 0) {
   stop("Missing required R package(s): ", paste(missing_packages, collapse = ", "), call. = FALSE)
@@ -16,12 +17,84 @@ if (length(missing_packages) > 0) {
 figure_png_path <- file.path("figures", "fig-sockeye-lineage.png")
 figure_pdf_path <- file.path("figures", "fig-sockeye-lineage.pdf")
 figure_width_in <- 7
-figure_height_in <- 4.2
+figure_height_in <- 6.6
 
 timeline <- readr::read_csv(file.path("dataset-lineage", "timeline.csv"), show_col_types = FALSE)
 edges <- readr::read_csv(file.path("dataset-lineage", "edges.csv"), show_col_types = FALSE)
 
-# Rows, top to bottom. Each row names the reference that the paper cites for that copy.
+ink <- "#191919"
+secondary_ink <- "#666666"
+link_ink <- "#4d4d4d"
+hairline <- "#e7e7e7"
+outline <- "#0e3d7e"
+period_fill <- "#e3e3e3"
+period_outline <- "#9e9e9e"
+version_fill <- "#4d4d4d"
+current_fill <- "#f2f2f2"
+
+x_limits <- c(2010.4, 2027.1)
+x_breaks <- seq(2012, 2026, 2)
+
+# Panel A ---------------------------------------------------------------------------
+
+# Names follow the numbered best practices in Table 1 (index.qmd).
+practice_names <- c(
+  bp1 = "1. Explicit governance",
+  bp2 = "2. Proven infrastructure",
+  bp3 = "3. Persistent identifiers",
+  bp4 = "4. Shared metadata\nand vocabularies",
+  bp5 = "5. Access, use, and trust",
+  bp6 = "6. Credit and reuse\ntracking",
+  bp7 = "7. Community\nco-development"
+)
+
+status_labels <- c(
+  in_place = "In place",
+  partly = "Partly in place",
+  not_found = "Not found"
+)
+status_fill <- c(in_place = "#1757ac", partly = "#6aabf1", not_found = "#ffffff")
+
+# Each mark names the ledger row (timeline.csv) whose fields, or whose card in
+# dataset-lineage/okf/concepts/, record the practice. Marks at 2026-08-31 give the
+# state of the current GitHub version at its latest push. The 2011 working-group
+# recommendation (bp7) is Recommendation 2 of T08, pp. 4 and 66 (citation ledger C13). The Ogden et al. copy is
+# drawn at its portal release date, 2015-10-29 (T10). label_side says where the
+# label sits: left-aligned at the first year, right-aligned at the last.
+practice_marks <- read.csv(text = "
+practice,date,status,label,ledger_id,label_side
+bp2,2011-02-15,not_found,No data\\ndeposit,T08,start
+bp2,2015-10-29,in_place,Open data\\nportal,T10,centre
+bp2,2017-11-21,in_place,KNB,T13,centre
+bp2,2020-05-07,in_place,Zenodo,T23,centre
+bp2,2026-08-31,partly,\"GitHub, not\\narchived\",T29,end
+bp4,2011-02-15,not_found,Metadata\\nmissing,T08,start
+bp4,2015-10-29,partly,Data\\ndictionaries,T10,centre
+bp4,2017-11-21,in_place,EML\\nstandard,T13,centre
+bp4,2021-08-12,in_place,Semantic\\nannotations,T26,centre
+bp4,2026-08-31,partly,Stock\\nmetadata file,T29,end
+bp5,2015-10-29,partly,\"CSV files,\\nquality ratings\",T10,centre
+bp5,2017-12-21,in_place,Versions\\nand API,T14,centre
+bp5,2020-05-07,in_place,Code\\narchived,T23,centre
+bp5,2026-08-31,partly,\"Code, no\\nreleases\",T29,end
+bp3,2015-10-29,not_found,No DOI,T10,centre
+bp3,2018-08-27,in_place,KNB DOI,T17,centre
+bp3,2020-05-07,in_place,Zenodo\\nDOI,T23,centre
+bp3,2026-08-31,not_found,No DOI,T29,end
+bp6,2012-07-01,partly,Credit in a\\ntable note,T09,start
+bp6,2015-10-29,partly,Open\\nlicense,T10,centre
+bp6,2020-02-17,in_place,DOI cited\\nin a paper,T22,centre
+bp6,2026-08-31,partly,No license;\\ncredit to ADF&G,T28,end
+bp1,2015-10-29,partly,Agency owner\\n(DFO),T10,centre
+bp1,2026-08-31,not_found,No charter or\\nagency owner,T29,end
+bp7,2011-02-15,not_found,Working group\\nrecommended,T08,start
+bp7,2026-08-31,not_found,No working\\ngroup named,T29,end
+", stringsAsFactors = FALSE)
+practice_marks$label <- gsub("\\n", "\n", practice_marks$label, fixed = TRUE)
+
+# Panel B ---------------------------------------------------------------------------
+
+# Rows, bottom to top. Each row names the reference that the paper cites for that copy.
 row_labels <- c(
   cohen = "Peterman and Dorner\n(2011, 2012)",
   ogden = "Ogden et al. (2015),\nopen data portal",
@@ -29,36 +102,20 @@ row_labels <- c(
   connors = "Connors et al. (2020),\nZenodo",
   github = "Pacific-salmon-assess\n(2026), GitHub"
 )
-row_y <- stats::setNames(rev(seq_along(row_labels)), names(row_labels))
-
-status_labels <- c(
-  none = "No public copy found",
-  public = "Public copy, no DOI",
-  doi = "Public copy with DOI"
-)
-status_fill <- c(none = "#ffffff", public = "#6aabf1", doi = "#1757ac")
-outline <- "#0e3d7e"
-ink <- "#191919"
-secondary_ink <- "#666666"
-link_ink <- "#4d4d4d"
-hairline <- "#e7e7e7"
-period_fill <- "#e3e3e3"
-period_outline <- "#9e9e9e"
+row_y <- stats::setNames(seq_along(row_labels), names(row_labels))
 
 # Each element names the ledger row (timeline.csv) or edge (edges.csv) that it draws.
 # A date that the ledger gives only as a year is drawn at mid-year, or at the start
 # of the copy's period when that is later.
 versions <- data.frame(
   row = c("cohen", "cohen", "ogden", "knb", "connors", "github"),
-  date = c("2011-02-15", "2012-07-01", "2015-07-01", "2017-11-21", "2020-05-07", "2023-08-18"),
-  status = c("none", "none", "public", "public", "doi", "public"),
+  date = c("2011-02-15", "2012-07-01", "2015-10-29", "2017-11-21", "2020-05-07", "2023-08-18"),
   ledger_id = c("T08", "T09", "T10", "T13", "T23", "T27")
 )
 
 knb_dois <- data.frame(
   row = "knb",
   date = c("2018-08-27", "2018-11-16", "2018-11-16", "2019-01-04", "2019-03-19", "2019-11-12", "2021-08-12"),
-  status = "doi",
   ledger_id = c("T17", "T18", "T18", "T19", "T20", "T21", "T26")
 )
 
@@ -72,20 +129,22 @@ update_periods <- data.frame(
 
 agency_inputs <- data.frame(
   row = c("cohen", "ogden", "knb", "github", "github"),
-  date = c("2011-02-15", "2015-07-01", "2017-11-21", "2023-08-18", "2025-07-01"),
+  date = c("2011-02-15", "2015-10-29", "2017-11-21", "2023-08-18", "2025-07-01"),
   edge_id = c("E06", "E14", "E19", "E35", "E35"),
   ledger_id = c("T08", "T10", "T13", "T28", "T28")
 )
 
-# The long link from the 2012 paper bends above the Ogden et al. row.
+# The long link from the 2012 paper bends below the Ogden et al. point.
 links <- data.frame(
   edge_id = c("E12", "E29", "E20", "E31", "E34"),
   from_row = c("cohen", "cohen", "ogden", "knb", "knb"),
-  from_date = c("2011-02-15", "2012-07-01", "2015-07-01", "2019-11-12", "2019-11-12"),
+  from_date = c("2011-02-15", "2012-07-01", "2015-10-29", "2019-11-12", "2019-11-12"),
   to_row = c("cohen", "knb", "knb", "connors", "github"),
   to_date = c("2012-07-01", "2019-11-12", "2017-11-21", "2020-05-07", "2023-08-18"),
   curved = c(FALSE, TRUE, FALSE, FALSE, FALSE)
 )
+
+# Checks ----------------------------------------------------------------------------
 
 decimal_year <- function(date) {
   date <- as.Date(date)
@@ -122,6 +181,12 @@ check_edges <- function(ids, prov_terms) {
   }
 }
 
+stopifnot(
+  all(practice_marks$practice %in% names(practice_names)),
+  all(practice_marks$status %in% names(status_labels)),
+  all(practice_marks$label_side %in% c("start", "centre", "end"))
+)
+check_ledger_dates(practice_marks$ledger_id, practice_marks$date)
 check_ledger_dates(versions$ledger_id, versions$date)
 check_ledger_dates(knb_dois$ledger_id, knb_dois$date)
 check_ledger_dates(c(update_periods$start_id, update_periods$end_id), c(update_periods$start, update_periods$end))
@@ -129,16 +194,105 @@ check_ledger_dates(agency_inputs$ledger_id, agency_inputs$date)
 check_edges(agency_inputs$edge_id, "prov:hadPrimarySource")
 check_edges(links$edge_id, c("prov:wasDerivedFrom", "prov:wasRevisionOf"))
 
-# A link is dashed when the ledger marks it as inferred.
-links$evidence <- edges$evidence[match(links$edge_id, edges$id)]
-links$link_type <- ifelse(links$evidence == "inferred", "Inferred", "Documented")
+# Shared theme ----------------------------------------------------------------------
 
-x_limits <- c(2010.4, 2027.1)
-y_limits <- c(0.35, 5.55)
+base_theme <- ggplot2::theme_minimal(base_size = 8.5) +
+  ggplot2::theme(
+    panel.grid.major.y = ggplot2::element_blank(),
+    panel.grid.minor = ggplot2::element_blank(),
+    panel.grid.major.x = ggplot2::element_line(colour = hairline, linewidth = 0.25),
+    axis.text.y = ggplot2::element_text(colour = ink, size = 8, lineheight = 0.95, hjust = 1),
+    axis.text.x = ggplot2::element_text(colour = secondary_ink, size = 7.5),
+    axis.title.x = ggplot2::element_text(colour = secondary_ink, size = 7.5, margin = ggplot2::margin(t = 3)),
+    plot.title = ggplot2::element_text(colour = ink, size = 8.5, face = "bold", margin = ggplot2::margin(b = 4)),
+    plot.title.position = "plot",
+    plot.tag = ggplot2::element_text(colour = ink, size = 12, face = "bold"),
+    plot.tag.position = "topleft",
+    legend.position = "bottom",
+    legend.justification = "left",
+    legend.title = ggplot2::element_text(colour = ink, size = 7.5, face = "bold"),
+    legend.text = ggplot2::element_text(colour = ink, size = 7.5),
+    legend.key.size = grid::unit(3.6, "mm"),
+    legend.margin = ggplot2::margin(0, 4, 0, 0),
+    plot.margin = ggplot2::margin(6, 10, 4, 4)
+  )
+
+x_scale <- function(name) {
+  ggplot2::scale_x_continuous(name = name, limits = x_limits, breaks = x_breaks, expand = c(0, 0))
+}
+
+# Panel A plot ----------------------------------------------------------------------
+
+mark_df <- practice_marks
+mark_df$x <- decimal_year(mark_df$date)
+
+# Rows rise in the order that each practice was first in place; practices never in
+# place sit at the top, in Table 1 order.
+first_in_place <- tapply(mark_df$x[mark_df$status == "in_place"], mark_df$practice[mark_df$status == "in_place"], min)
+never <- setdiff(names(practice_names), names(first_in_place))
+practice_order <- c(names(sort(first_in_place)), never)
+practice_y <- stats::setNames(seq_along(practice_order), practice_order)
+
+mark_df$y <- practice_y[mark_df$practice]
+mark_df$status <- factor(mark_df$status, levels = names(status_labels))
+mark_df$hjust <- c(start = 0, centre = 0.5, end = 1)[mark_df$label_side]
+mark_df$label_x <- mark_df$x + c(start = -0.15, centre = 0, end = 0.15)[mark_df$label_side]
+
+# The current version is the GitHub copy, from its creation (T27) to its latest push.
+current_start <- decimal_year(timeline$date[timeline$id == "T27"])
+top_y <- length(practice_y) + 1.25
+
+plot_practices <- ggplot2::ggplot(mark_df) +
+  ggplot2::annotate(
+    "rect", xmin = current_start, xmax = x_limits[2], ymin = -Inf, ymax = Inf,
+    fill = current_fill, colour = NA
+  ) +
+  ggplot2::annotate(
+    "text", x = (current_start + x_limits[2]) / 2, y = top_y - 0.3,
+    label = "Current version", size = 7 / ggplot2::.pt, fontface = "bold", colour = ink
+  ) +
+  ggplot2::geom_hline(yintercept = practice_y, colour = hairline, linewidth = 0.3) +
+  ggplot2::geom_text(
+    ggplot2::aes(x = .data$label_x, y = .data$y + 0.25, label = .data$label, hjust = .data$hjust),
+    vjust = 0,
+    size = 7 / ggplot2::.pt,
+    lineheight = 0.9,
+    colour = ink
+  ) +
+  ggplot2::geom_point(
+    ggplot2::aes(x = .data$x, y = .data$y, fill = .data$status),
+    shape = 21,
+    size = 3.2,
+    stroke = 0.45,
+    colour = outline
+  ) +
+  ggplot2::scale_fill_manual(
+    name = "Practice in that version",
+    values = status_fill,
+    labels = status_labels,
+    breaks = names(status_labels),
+    drop = FALSE
+  ) +
+  x_scale(NULL) +
+  ggplot2::scale_y_continuous(
+    name = NULL,
+    limits = c(0.55, top_y),
+    breaks = unname(practice_y),
+    labels = unname(practice_names[names(practice_y)]),
+    expand = c(0, 0)
+  ) +
+  ggplot2::guides(fill = ggplot2::guide_legend(override.aes = list(size = 3))) +
+  ggplot2::labs(tag = "A", title = "Best practices in each version") +
+  base_theme +
+  ggplot2::theme(legend.direction = "horizontal")
+
+# Panel B plot ----------------------------------------------------------------------
+
+y_limits <- c(0.5, 5.6)
 
 # Approximate panel scale (inches per unit), used to stop links short of the points.
 panel_width_in <- 5.3
-panel_height_in <- 2.85
+panel_height_in <- 1.75
 x_inch <- panel_width_in / diff(x_limits)
 y_inch <- panel_height_in / diff(y_limits)
 
@@ -156,10 +310,13 @@ shorten <- function(x0, y0, x1, y1, gap_in) {
   )
 }
 
-point_df <- rbind(versions[, c("row", "date", "status")], knb_dois[, c("row", "date", "status")])
+# A link is dashed when the ledger marks it as inferred.
+links$evidence <- edges$evidence[match(links$edge_id, edges$id)]
+links$link_type <- ifelse(links$evidence == "inferred", "Inferred", "Documented")
+
+point_df <- rbind(versions[, c("row", "date")], knb_dois[, c("row", "date")])
 point_df$x <- decimal_year(point_df$date)
 point_df$y <- row_y[point_df$row]
-point_df$status <- factor(point_df$status, levels = names(status_labels))
 
 period_df <- update_periods
 period_df$xmin <- decimal_year(period_df$start)
@@ -169,7 +326,7 @@ period_df$key <- "period"
 
 agency_df <- agency_inputs
 agency_df$x <- decimal_year(agency_df$date)
-agency_df$y <- row_y[agency_df$row] + 0.3
+agency_df$y <- row_y[agency_df$row] + 0.32
 agency_df$key <- "agency"
 
 link_df <- cbind(
@@ -179,17 +336,17 @@ link_df <- cbind(
     y0 = row_y[links$from_row],
     x1 = decimal_year(links$to_date),
     y1 = row_y[links$to_row],
-    gap_in = 0.09
+    gap_in = 0.08
   )
 )
 
 link_arrow <- grid::arrow(length = grid::unit(1.5, "mm"), type = "closed")
 
-plot <- ggplot2::ggplot() +
+plot_versions <- ggplot2::ggplot() +
   ggplot2::geom_hline(yintercept = row_y, colour = hairline, linewidth = 0.3) +
   ggplot2::geom_rect(
     data = period_df,
-    ggplot2::aes(xmin = .data$xmin, xmax = .data$xmax, ymin = .data$y - 0.09, ymax = .data$y + 0.09, colour = .data$key),
+    ggplot2::aes(xmin = .data$xmin, xmax = .data$xmax, ymin = .data$y - 0.11, ymax = .data$y + 0.11, colour = .data$key),
     fill = period_fill,
     linewidth = 0.3
   ) +
@@ -203,18 +360,19 @@ plot <- ggplot2::ggplot() +
   ggplot2::geom_curve(
     data = link_df[link_df$curved, ],
     ggplot2::aes(x = .data$x, y = .data$y, xend = .data$xend, yend = .data$yend, linetype = .data$link_type),
-    curvature = -0.3,
+    curvature = 0.15,
     arrow = link_arrow,
     colour = link_ink,
     linewidth = 0.35
   ) +
   ggplot2::geom_point(
     data = point_df,
-    ggplot2::aes(x = .data$x, y = .data$y, fill = .data$status),
+    ggplot2::aes(x = .data$x, y = .data$y),
     shape = 21,
-    size = 3.2,
-    stroke = 0.45,
-    colour = outline
+    size = 2.4,
+    stroke = 0.4,
+    fill = version_fill,
+    colour = "#ffffff"
   ) +
   ggplot2::geom_point(
     data = agency_df,
@@ -222,21 +380,6 @@ plot <- ggplot2::ggplot() +
     size = 1.7,
     fill = link_ink,
     colour = link_ink
-  ) +
-  ggplot2::annotate(
-    "text", x = 2019.55, y = row_y[["knb"]] - 0.36, label = "Versioned DOIs",
-    hjust = 1, size = 2.6, colour = ink
-  ) +
-  ggplot2::annotate(
-    "text", x = decimal_year("2026-08-31"), y = row_y[["github"]] - 0.36,
-    label = "No license, release, or DOI", hjust = 1, size = 2.6, colour = ink
-  ) +
-  ggplot2::scale_fill_manual(
-    name = "Data copy",
-    values = status_fill,
-    labels = status_labels,
-    breaks = names(status_labels),
-    drop = FALSE
   ) +
   ggplot2::scale_linetype_manual(
     name = "Built from an earlier version",
@@ -253,12 +396,7 @@ plot <- ggplot2::ggplot() +
     values = c(agency = 25),
     labels = c(agency = "New source series\nfrom agency staff")
   ) +
-  ggplot2::scale_x_continuous(
-    name = "Year",
-    limits = x_limits,
-    breaks = seq(2012, 2026, 2),
-    expand = c(0, 0)
-  ) +
+  x_scale("Year") +
   ggplot2::scale_y_continuous(
     name = NULL,
     limits = y_limits,
@@ -267,31 +405,39 @@ plot <- ggplot2::ggplot() +
     expand = c(0, 0)
   ) +
   ggplot2::guides(
-    fill = ggplot2::guide_legend(order = 1, override.aes = list(size = 3)),
-    linetype = ggplot2::guide_legend(order = 2, override.aes = list(linewidth = 0.45)),
-    shape = ggplot2::guide_legend(order = 3),
-    colour = ggplot2::guide_legend(order = 4)
+    linetype = ggplot2::guide_legend(order = 1, override.aes = list(linewidth = 0.45)),
+    shape = ggplot2::guide_legend(order = 2),
+    colour = ggplot2::guide_legend(order = 3)
   ) +
-  ggplot2::theme_minimal(base_size = 8.5) +
+  ggplot2::labs(tag = "B", title = "Versions of the dataset") +
+  base_theme +
   ggplot2::theme(
-    panel.grid.major.y = ggplot2::element_blank(),
-    panel.grid.minor = ggplot2::element_blank(),
-    panel.grid.major.x = ggplot2::element_line(colour = hairline, linewidth = 0.25),
-    axis.text.y = ggplot2::element_text(colour = ink, size = 8, lineheight = 0.95, hjust = 1),
-    axis.text.x = ggplot2::element_text(colour = secondary_ink, size = 7.5),
-    axis.title.x = ggplot2::element_text(colour = secondary_ink, size = 7.5, margin = ggplot2::margin(t = 3)),
-    legend.position = "bottom",
     legend.direction = "vertical",
     legend.box = "horizontal",
     legend.box.just = "top",
-    legend.justification = "left",
-    legend.title = ggplot2::element_text(colour = ink, size = 7.5, face = "bold"),
-    legend.text = ggplot2::element_text(colour = ink, size = 7.5),
-    legend.key.size = grid::unit(3.6, "mm"),
-    legend.spacing.x = grid::unit(4, "mm"),
-    legend.margin = ggplot2::margin(0, 4, 0, 0),
-    plot.margin = ggplot2::margin(6, 10, 4, 4)
+    legend.spacing.x = grid::unit(4, "mm")
   )
+
+# Stack the panels with their plotting areas aligned ----------------------------------
+
+stack_panels <- function(top, bottom, panel_heights) {
+  g_top <- ggplot2::ggplotGrob(top)
+  g_bottom <- ggplot2::ggplotGrob(bottom)
+  if (length(g_top$widths) != length(g_bottom$widths)) {
+    stop("The two panels have different layouts and cannot be aligned.", call. = FALSE)
+  }
+  widths <- grid::unit.pmax(g_top$widths, g_bottom$widths)
+  g_top$widths <- widths
+  g_bottom$widths <- widths
+  panel_row <- function(g) unique(g$layout$t[grepl("^panel", g$layout$name)])
+  g_top$heights[panel_row(g_top)] <- grid::unit(panel_heights[1], "null")
+  g_bottom$heights[panel_row(g_bottom)] <- grid::unit(panel_heights[2], "null")
+  rbind(g_top, g_bottom, size = "first")
+}
+
+figure_grob <- stack_panels(plot_practices, plot_versions, panel_heights = c(length(practice_y) + 0.35, 5.1))
+
+# Output ----------------------------------------------------------------------------
 
 # cairo_pdf needs XQuartz on macOS; without it, use the Quartz PDF device, which also embeds fonts.
 open_pdf_device <- function(path, width, height) {
@@ -324,7 +470,8 @@ write_figure <- function(path, device) {
     open_pdf_device(path, figure_width_in, figure_height_in)
   }
   on.exit(grDevices::dev.off(), add = TRUE)
-  print(plot)
+  grid::grid.newpage()
+  grid::grid.draw(figure_grob)
 }
 
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
