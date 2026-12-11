@@ -88,6 +88,56 @@ If you have library access to journals, sign in to it in the app's browser. The 
 - **Removals.** Change these web pages and standards to in-text URLs: `streamnet_cap_about` or `streamnet_funding` (they are in the same sentence), `iso9241_210_2019` and `streamnet_des_2024_1` (both only in Appendix 1), and `noauthor_fraser_2025`.
 - **Ask the editor.** Ask whether references in supplementary material count toward the 40.
 
+## Proposal: drop and add (2026-12-10)
+
+The paper cites 39 of the 40 allowed references, and the Data Availability DOI needs the last slot. So each new source needs a drop. The agent scored each cited reference by the claims it supports, whether it is the only support, and how much of it was read. Brett decides; nothing below is applied.
+
+**Drop or replace.** These add little, because another source in the same place already supports the claim.
+
+| # | Reference | Where | Why it adds little | Change | Slots |
+|---|---|---|---|---|---|
+| D1 | Price and Moore 2026 | C01 (1 of 5 sources) | Read as abstract only. Atkinson et al. 2025 makes the same point and was read in full. | Delete the key. | −1 |
+| D2 | Inman et al. 2021 | C01 (1 of 5 sources) | Only its title supports the claim. | Delete the key. | −1 |
+| D3 | Plotkin 2014 | C29 (1 of 3), C39 (only source) | Not read. A corporate data-governance book. Peng et al. 2018, already cited and read in full, defines data, technology and scientific steward roles and itself cites Plotkin. | C29: delete the key. C39: cite [@peng2018]. | −1 |
+| D4 | GO FAIR A1.2 page | C33 (1 of 2) | A web page. Landi et al. 2020, read in full, covers authentication, authorization and machine-readable access conditions. | Delete the key, or swap it for Mons et al. 2017 (0). | −1 |
+| D5 | Local Contexts 2025 | C34 (1 of 2) | Montenegro 2019 now supports both parts of the sentence. | Optional: delete the key, or keep it as the tool's home. | −1 |
+| D6 | StreamNet CAP page | C17 (only source) | The StreamNet funding page (C18, same sentence) names the CAP Data Exchange Standard team, the state and tribal partners and the "adult spawner abundance and productivity" indicators. | Optional: cite only [@streamnet_funding], and write "productivity" for "recruits per spawner". | −1 |
+
+**Keep, although used once:** Groot and Margolis 1991 (the standard salmon life-history book; not read, low risk), the PSC Fraser app (the only treaty-commission example; Brett should confirm what it combines), Evans 2004 (Brett's new framing; supported), Connors et al. 2020, Roche et al. 2020, Earth Economics 2021 (fix its URL), Volk et al. 2014 and Ween et al. 2013.
+
+**Appendix only.** Ask the editor whether Appendix 1 references count toward the 40. If they do: name ISO 9241-210 in the text without a reference (not read), make `streamnet_des_2024_1` a link, and swap CoreTrustSeal for Lin et al. 2020 (A6).
+
+**Add.** First the fixes that cost no slot, then new sources in order of need.
+
+| # | Source | Where | Why | Slots |
+|---|---|---|---|---|
+| A0 | Already in the bib | U01 [@diack2024]; U03 [@peterman2011]; U05 and U07 [@pacificsalmonassess2026]; C39 [@peng2018] (D3) | Each source supports the claim (see `claims.csv`). | 0 |
+| A1 | A Zenodo release of this repository | Data Availability, Code Availability, U13 (the DataCite audit) | The journal asks how readers can get the data. One DOI covers all three. | +1 |
+| A2 | Katz et al. 2019 | "**Deep interoperability** demands precise definitions…" (no citation now) | Salmon evidence: the same records gave different answers under three classifications. | +1 |
+| A3 | Michener and Jones 2012 | "Each uses its own domain-specific conventions, workflows, standards, and metadata…" (no citation now) | The standard source on heterogeneous ecological data (p. 86; Box 3, p. 91). Evans 2004 supports only the next sentence. | +1 |
+| A4 | Cannon et al. 2024 | "CARE principles are particularly salient in salmon data contexts…" (C25) | The only peer-reviewed paper found on Indigenous data sovereignty for salmon data. British Columbia only, so add it to the two sources there. | +1 |
+| A5 | K. Connors et al. 2026 | The first Fragmented Data Landscapes paragraph | Key DFO salmon datasets are spread across many portals under inconsistent policies (Section 4.4). A 2026 *CJFAS* paper on this topic that reviewers may know. | +1 |
+| A6 | Lin et al. 2020 (TRUST) | "route suitable datasets through trusted repositories" (Framework for Action), and Appendix 1 in place of CoreTrustSeal | The canonical source for trustworthy repositories. | 0 (swap) |
+| A7 | Gomes et al. 2022 | The end of the U06 sentence: "conditions that persist in many data environments today" | Few career incentives to share data and code (Section 4c). It does not support the claim about Peterman's contributors. | +1 |
+
+**The count.** With D1–D6 and A1–A7 the paper cites 39 references (39 − 6 + 6), and one slot stays free. Without D5 and D6, drop A7 too and reword U06 (below); the count is then 40.
+
+**Uncited claims that no source found supports.** Reword each as the authors' view, or give a source:
+
+- U02: "critical tasks often treated as ad hoc responsibilities rather than core management functions";
+- U06, first part: "the original data contributors often lacked incentives, support, or recognition". C45 now shows that the 2012 paper could credit its data providers only in the acknowledgments, but no source says they lacked incentives;
+- U08: "salmon data collection is largely funded through project-based grants";
+- U09: "landslides caused by deforestation". Give a source, or drop "caused by deforestation";
+- U12: "diffuse and undervalued". Hampton et al. 2017 supports only the "without … training" part (+1).
+
+U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
+
+**Notes.**
+
+- Self-citation: coauthors of this paper wrote A2 (Barnas), A3 (Jones) and A5 (Peacock, Hertz and Carturan). Check the other names.
+- The appendix links to the salmon ontology repositories should stay links. If they become reference entries with Zenodo DOIs, each one uses a slot.
+- The citations add about 4 words each. The main text has about 4,400 of the recommended 4,500 words.
+
 ## Problems, most serious first
 
 Each item gives the claim ID, the exact text and the fix. The full fix wording is in `claims.csv` or `appendix-claims.csv`.
@@ -135,7 +185,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 13. **Data Availability and Code Availability.** Both say that the data and code are "included in this repository" but give no URL or DOI, so a reader of the article cannot find them. The journal asks authors to "indicate how they may be accessed" (General Instructions, "Data Availability").
     - Fix: archive a release (for example, on Zenodo) and cite it. This adds one reference.
 14. **C39.** Plotkin 2014 (not read), a book about corporate data governance, supports "the emergence of the data steward as a professional role".
-    - Fix: a research-data source fits better, for example Mons 2018.
+    - Fix: cite [@peng2018], which is already cited and read in full (see D3 in the proposal). Mons 2018 also fits, but it is a closed book and costs a slot.
 
 **Table 1 and the appendices: wrong facts and broken links**
 
