@@ -8,7 +8,7 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 - `evidence.csv`: the supporting passage for each claim and key (25 words or fewer), with its page or section and how much of the source was read.
 - `appendix-claims.csv`: the Table 1 claims (T1-…) and the Appendix 1–2 claims (A1-…, A2-…), each checked against the page it links.
 - `references.csv`: one row for each `references.bib` entry. It gives whether the entry is cited, its DOI and registry record, metadata that differs from the registry, how much of the source was read, and the APA problem with its fix. `reference-check.json` is the raw registry output.
-- `literature-gaps.csv`: 41 papers that the manuscript does not cite but could, ranked as should cite (10), consider (17) and optional (14). Each row gives the sentence the paper fits, its DOI and the evidence for it.
+- `literature-gaps.csv`: 42 papers that the manuscript does not cite but could, ranked as should cite (11), consider (17) and optional (14). Katz et al. 2019 (rank 42) was found later by a manual search. Each row gives the sentence the paper fits, its DOI and the evidence for it.
 - `okf/`: the same ledger as an OKF bundle, in the Salmon Knowledge Commons format: one card for each manuscript section, plus `ledger.json`. `scripts/build_bundle.py` writes this folder, so do not edit it by hand.
 - `private/` (git-ignored): source PDFs, full texts and fetched pages. Keep it out of the public repository.
 
@@ -80,7 +80,7 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 - The search used OpenAlex, Crossref and DataCite only. The agent has no access to Web of Science, Scopus or Google Scholar. A manual search of the NOAA repository found a salmon data paper that the search had missed (Katz et al. 2019, *Ecosphere*). Run a Web of Science or Scopus search and export the results as RIS or CSV, so that the agent can screen them.
 - Grey literature is under-covered: DFO research documents, NPAFC bulletins, PSC technical reports and agency data strategies. Ask your coauthors which reports a reviewer would expect to see.
-- The agent read 8 of the top 10 candidates in full (see the last section). Michener and Jones 2012 is free on eScholarship, but the site blocks scripts: save it as `michener_jones_2012.pdf`, or ask Matt Jones. The other 31 candidates were judged from abstracts, and 2 of them from titles only. 26 of the 31 are open access, so the agent can read them in full. The other 5 are closed: Broman and Woo 2018, Poisot et al. 2019, Hughes et al. 2017, Mueter et al. 2002 and Dorner et al. 2008.
+- The agent read 8 of the top 10 candidates, and Katz et al. 2019, in full (see the last section). Michener and Jones 2012 is free on eScholarship, but the site blocks scripts: save it as `michener_jones_2012.pdf`, or ask Matt Jones. The other 31 candidates were judged from abstracts, and 2 of them from titles only. 26 of the 31 are open access, so the agent can read them in full. The other 5 are closed: Broman and Woo 2018, Poisot et al. 2019, Hughes et al. 2017, Mueter et al. 2002 and Dorner et al. 2008.
 
 ## Critical: the reference limit
 
@@ -195,7 +195,7 @@ Each item gives the claim ID, the exact text and the fix. The full fix wording i
 
 ## Papers the manuscript should consider citing
 
-From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved at Crossref or DataCite. The agent read 8 of these 10 in full. Some have coauthors of this paper among their authors, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), and Michener and Jones 2012 and Hampton et al. 2017 if their Jones is Matt Jones. Change the titles to sentence case before you use them.
+From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved at Crossref or DataCite. The agent read 9 of these 11 in full. Coauthors of this paper appear among the authors of four of them, which a reviewer may notice: Connors et al. 2026 (Peacock, Hertz and Carturan), Katz et al. 2019 (Barnas), and Michener and Jones 2012 and Hampton et al. 2017 (Jones). Check that the names are the same people. Change the titles to sentence case before you use them.
 
 1. **Michener and Jones 2012** (not read; see "The literature search"). For the domain-specific conventions in Fragmented Data Landscapes. Four of the paper's own references cite it.
 2. **Gomes et al. 2022** (read). For the end of the Challenge 3 sentence: "conditions that persist in many data environments today". It does not support the claim about Peterman's contributors, so put the citation at the end of the sentence.
@@ -207,5 +207,6 @@ From `literature-gaps.csv`, which gives the passage for each. Every DOI resolved
 8. **Hampton et al. 2017** (read). For "support and upskill biologists" (Discussion) and the Appendix 2 training roadmap. It does not discuss a data-steward role.
 9. **Robinson-Garcia et al. 2017** (read, the accepted manuscript on arXiv). For "These counts are a partial trace…" (Framework for Action): many DataCite records lack values in many fields. Cite it for the kind of gap, not for current figures, because its records are from 2016.
 10. **K. Connors et al. 2026** (read; partly fits). For "a systemic lack of support", it is about access to DFO data more than support for stewardship work. It fits the first Fragmented Data Landscapes paragraph fully: key DFO datasets are spread across many portals, under inconsistent policies.
+11. **Katz et al. 2019** (read; found by a manual search). For "**Deep interoperability** demands precise definitions…" (Framework for Action), which has no citation now. The same 49,619 salmon habitat-restoration records gave different answers under three classifications. It also fits the first Fragmented Data Landscapes paragraph. Caveat: these are restoration project records, not fish data.
 
 The paper already covers CARE and Indigenous data sovereignty, FAIR basics, the decline in monitoring, and the rebuilds of the stock-recruitment dataset well.
