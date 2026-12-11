@@ -48,7 +48,7 @@ peterman2011,yes,report,,,,error: curl exit 60 (self-signed certificate in chain
 ogden2015,yes,report,,,,200,,full text (DFO PDF),
 brenner2017,yes,dataset,10.5063/CR5RR9,datacite,yes,,,"KNB metadata (EML), processing script and source table",
 connors2020,yes,article-journal,10.1139/cjfas-2019-0422,crossref,yes,,,"full text (NOAA Institutional Repository copy, CC BY; SHA-256 matches the record); supplement read in the browser",No change needed: a correction exists (10.1139/cjfas-2020-0401) but changes only the hatchery and SST estimates.
-pacificsalmonassess2026,yes,dataset,,,,200,,"README, file tree and commit history (GitHub API)","Fixed in commit a8de5d8: the year is gone, so apa.csl prints (n.d.) and 'Retrieved December 10, 2026, from' the URL. The author stays the GitHub organization name."
+pacificsalmonassess2026,yes,dataset,,,,200,,"README, file tree and commit history (GitHub API)","Fixed in commit f8ed21a, which replaces a8de5d8: the URL pins commit 2cacba4 (2026-08-31, head of main; the repository has no releases or tags), the year is 2026 again, and urldate is gone, because a pinned commit does not change. The author stays the GitHub organization name."
 streamnet_cap_about,no,webpage,,,,200,,full text (web page),"No longer cited: commit 57fc597 removed it (D6, accepted by Brett on 2026-12-10). The entry can stay in references.bib; uncited entries do not print."
 streamnet_funding,yes,webpage,,,,200,,full text (web page),
 katz2019,yes,article-journal,10.1002/ecs2.2920,crossref,yes,,,"full text (published PDF, NOAA Institutional Repository copy, repository.library.noaa.gov/view/noaa/53625)","Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."

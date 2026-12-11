@@ -359,8 +359,8 @@
   },
   {
    "source_id": "pacificsalmonassess2026",
-   "resource": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository",
-   "citation": "Northeast Pacific salmon spawner-recruitment repository",
+   "resource": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository/tree/2cacba409fcdda78018709134270b3509cc9dd36",
+   "citation": "Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -390,14 +390,14 @@
     }
    ],
    "passage_located": true,
-   "url": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository",
+   "url": "https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository/tree/2cacba409fcdda78018709134270b3509cc9dd36",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
    "resolution_method": "fetch, status=200",
    "fulltext_obtained": true,
    "fulltext_how": "README, file tree and commit history (GitHub API)",
-   "note": "Fixed in commit a8de5d8: the year is gone, so apa.csl prints (n.d.) and 'Retrieved December 10, 2026, from' the URL. The author stays the GitHub organization name."
+   "note": "Fixed in commit f8ed21a, which replaces a8de5d8: the URL pins commit 2cacba4 (2026-08-31, head of main; the repository has no releases or tags), the year is 2026 again, and urldate is gone, because a pinned commit does not change. The author stays the GitHub organization name."
   },
   {
    "source_id": "connors2020",

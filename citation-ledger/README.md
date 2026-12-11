@@ -34,7 +34,7 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 | Appendix 1 (72 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
 | Appendix 2 (25) | 25 | 0 | 0 | 0 | – |
 
-- All 179 manuscript quotes occur in the text at commit a8de5d8 (1 differs only in punctuation).
+- All 179 manuscript quotes occur in the text at commit f8ed21a (1 differs only in punctuation).
 - All 194 quoted source passages occur in the cached source texts (19 only after punctuation and spacing are normalized).
 - Not checked in the main text: C19 (Groot and Margolis, not read), C20 (the PSC app blocks scripts) and C52 (Kleppmann 2017: no copy of the book).
 - U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
@@ -200,13 +200,13 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 **Metadata and APA 7** (details in `references.csv`)
 
-Commits ee6aa0a and a8de5d8 applied 20, 21, 22 and 25 in full, and 23 in part. The reference check was run again afterwards: the only differences left are format-only ("Article 43" against the registry's "43"), and the DataCite records for the two NPAFC articles have no pages.
+Commits ee6aa0a and f8ed21a applied 20, 21, 22 and 25 in full, and 23 in part. The reference check was run again afterwards: the only differences left are format-only ("Article 43" against the registry's "43"), and the DataCite records for the two NPAFC articles have no pages.
 
 20. **`ward_surveyjoin_2025`.** Closed: the bib cites PeerJ 13, Article e19964.
 21. **Missing parts of references.** Closed: the Montenegro subtitle, the Diack and Johnson page ranges and the Carroll article numbers are in. Pandoc maps no bib field to the CSL article number, so the article numbers are in `pages = {Article N}`.
 22. **Format problems.**
     - Groot and Margolis: closed. They are editors, and the URL and page count are gone. The Open Library record matches.
-    - `pacificsalmonassess2026`: closed in commit a8de5d8. The year is gone, so the reference shows (n.d.) and "Retrieved December 10, 2026, from" the repository URL, the APA 7 form for a source that changes and has no archived version. The author stays the GitHub organization name, as the repository shows it.
+    - `pacificsalmonassess2026`: closed in commit f8ed21a, which replaces a8de5d8. The URL pins commit 2cacba4 (2026-08-31), the head of main when the ledger checked it on 2026-12-10, so U05 and U07 hold at the cited commit. The year is 2026, and there is no retrieval date, because a pinned commit does not change. The author stays the GitHub organization name, as the repository shows it.
 23. **Fragile URLs.**
     - Marmorek et al. 2011 and Peterman and Dorner 2011: closed. Both point to the Library and Archives Canada copies. curl cannot check them (a self-signed certificate in the chain), so the appendix review session opened both in the app's browser: each is a PDF of the right report.
     - Still open: Earth Economics points to a PSC "preview_files" address. No stable URL is known.
