@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-11
+
+* Read the Open Government Portal record of the Ogden et al. database. It was published on 2016-09-25 under the Open Government Licence – Canada, has no DOI and holds 8 files. Recorded this on T10 and the ogden-2015 card, and closed the gap.
+
 ## 2026-12-10
 
 * Read the Connors et al. 2020 correction in full. It fixes two calculations and says the code was archived as version 1.1, but Zenodo and DataCite hold only V1.0.0, and the V1.1.0 fix (five code files, no data file) is only on GitHub. Checked the abundance-index sources in the Ruggerone and Connors 2015 card against the full text and made them complete.
