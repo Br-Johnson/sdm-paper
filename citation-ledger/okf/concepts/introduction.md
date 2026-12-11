@@ -20,7 +20,7 @@ sources:
     author: "Diack et al."
     published: "2024"
   - id: marmorek2011
-    resource: "http://www.cohencommission.ca/"
+    resource: "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
     title: "Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts"
     author: "Marmorek et al."
     published: "2011"
@@ -77,7 +77,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 |---|---|---|---|---|
 | [`atkinson-2025-monitoring-fisheries-or-fish`](https://doi.org/10.1139/cjfas-2024-0387) | CrossRef | yes | abstract; Discussion | “Almost two-thirds of historically monitored salmon populations have no reported estimates in 2014–2023 ... the very same surveys are inconsistently updated in NuSEDS” |
 | [`diack2024`](https://doi.org/10.23849/npafcb7/x3rlpo23a) | CrossRef | yes | p. 63; p. 61, abstract; p. 62 | “most datasets tend to remain inaccessible to the broader research community” |
-| [`marmorek2011`](http://www.cohencommission.ca/) | fetch | yes | p. 15 | “incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement” |
+| [`marmorek2011`](https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF) | fetch | yes | p. 15 | “incomplete time series of information (both within each stage of the life cycle and over multiple years), incomplete spatial coverage ... inconsistent methods of measurement” |
 | [`peterman2012`](https://doi.org/10.1139/f2012-063) | CrossRef | yes | abstract; Introduction | “We used data on 64 stocks of sockeye salmon ... throughout their geographic range in western North America” |
 | [`environm2007`](https://doi.org/10.17226/12017) | CrossRef | record only | p. 41 | “Data stewardship encompasses all activities that preserve and improve the information content, accessibility, and usability of data and metadata” |
 | [`peng2018`](https://doi.org/10.5334/dsj-2018-015) | CrossRef | yes | text | “clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources” |

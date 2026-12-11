@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Appendix 2"
-description: "Citation check of Appendix 2: 23 supported, 1 not supported, 1 partly supported."
+description: "Citation check of Appendix 2: 25 supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -12,9 +12,9 @@ sources:
   - id: go-fair-org-fair-principles
     resource: "https://www.go-fair.org/fair-principles/"
     title: "Web page linked from the manuscript: go-fair.org/fair-principles/"
-  - id: gida-global-org-care
-    resource: "https://www.gida-global.org/care"
-    title: "Web page linked from the manuscript: gida-global.org/care"
+  - id: gida-global-org-careprinciples
+    resource: "https://www.gida-global.org/careprinciples"
+    title: "Web page linked from the manuscript: gida-global.org/careprinciples"
   - id: doi-org-10-1038-sdata-2016-18
     resource: "https://doi.org/10.1038/sdata.2016.18"
     title: "Web page linked from the manuscript: doi.org/10.1038/sdata.2016.18"
@@ -100,7 +100,7 @@ How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), check
 ## Claims
 
 * **A2-01, supported.** The paper says: "FAIR Data Principles". Linked page, page title (after redirects): "FAIR | GO FAIR Foundation".[^go-fair-org-fair-principles] Note: Note: update the link to https://www.gofair.foundation/fair-principles.
-* **A2-02, not supported.** The paper says: "CARE Principles for Indigenous Data Governance". Linked page, page title (after redirects): "We couldn't find the page you were looking for.".[^gida-global-org-care] Note: Fix: link https://www.gida-global.org/careprinciples (200, 'The CARE Principles for Indigenous Data Governance').
+* **A2-02, supported.** The paper says: "CARE Principles for Indigenous Data Governance". Linked page, page title: "The CARE Principles for Indigenous Data Governance".[^gida-global-org-careprinciples] Note: Fixed in commit b9eb393: the link now goes to the CARE principles page (HTTP 200).
 * **A2-03, supported.** The paper says: "FAIR Guiding Principles [@wilkinson2016]". Linked page, page title (after redirects): "The FAIR Guiding Principles for scientific data management and stewardship".[^doi-org-10-1038-sdata-2016-18]
 * **A2-04, supported.** The paper says: "Indigenous Data Governance [@carroll2020]". Linked page, page title (after redirects): "The CARE Principles for Indigenous Data Governance".[^doi-org-10-5334-dsj-2020-043] Note: Changed in commit f87714e from Carroll et al. (2019) to Carroll et al. (2020). Optional: make the link text 'CARE Principles for Indigenous Data Governance', the paper's title.
 * **A2-05, supported.** The paper says: "DMPTool templates". Linked page, page title (after redirects): "DMP Templates ... Funder Requirements".[^dmptool-org-public-templates-page-all]
@@ -123,7 +123,7 @@ How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), check
 * **A2-22, supported.** The paper says: "Salmon Domain Ontology". Linked page, ontology documentation page (WIDOCO), version 0.0.3: "Salmon Domain Ontology: Overview".[^salmon-data-mobilization-github-io-salmon-domain] Note: Added in commit 69d2f01.
 * **A2-23, supported.** The paper says: "Salmon Data Package specification". Linked page, repository description: "A salmon data specific profile of the Frictionless Data Package specification".[^github-com-salmon-data-mobilization-smn-data-pkg] Note: Added in commit 69d2f01.
 * **A2-24, supported.** The paper says: "metasalmon R package". Linked page, page title: "metasalmon: Salmon Data Package Utilities".[^salmon-data-mobilization-github-io-metasalmon] Note: Added in commit 69d2f01.
-* **A2-25, partly supported.** The paper says: "Salmon Data Integration Workshop materials". Linked page, page title: "Salmon Data Standards Workshop: Summary and Setup".[^salmon-data-mobilization-github-io-salmon-data-s] Note: Added in commit 69d2f01. Fix: make the link text 'Salmon Data Standards Workshop materials', as in A1-7.1b.
+* **A2-25, supported.** The paper says: "Salmon Data Standards Workshop materials". Linked page, page title: "Salmon Data Standards Workshop: Summary and Setup".[^salmon-data-mobilization-github-io-salmon-data-s] Note: Fixed in commit b9eb393 with the proposed wording.
 
 ## Citation ledger
 
@@ -132,7 +132,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
 | [`go-fair-org-fair-principles`](https://www.go-fair.org/fair-principles/) | fetch (HTTP 200) | yes | page title (after redirects) | “FAIR \| GO FAIR Foundation” |
-| [`gida-global-org-care`](https://www.gida-global.org/care) | unresolved |  |  |  |
+| [`gida-global-org-careprinciples`](https://www.gida-global.org/careprinciples) | fetch (HTTP 200) | yes | page title | “The CARE Principles for Indigenous Data Governance” |
 | [`doi-org-10-1038-sdata-2016-18`](https://doi.org/10.1038/sdata.2016.18) | CrossRef | yes | page title (after redirects) | “The FAIR Guiding Principles for scientific data management and stewardship” |
 | [`doi-org-10-5334-dsj-2020-043`](https://doi.org/10.5334/dsj-2020-043) | CrossRef | yes | page title (after redirects) | “The CARE Principles for Indigenous Data Governance” |
 | [`dmptool-org-public-templates-page-all`](https://dmptool.org/public_templates?page=ALL) | fetch (HTTP 200) | yes | page title (after redirects) | “DMP Templates ... Funder Requirements” |
@@ -158,7 +158,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`salmon-data-mobilization-github-io-salmon-data-s`](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) | fetch (HTTP 200) | yes | page title | “Salmon Data Standards Workshop: Summary and Setup” |
 
 [^go-fair-org-fair-principles]: Web page, https://www.go-fair.org/fair-principles/. Checked at: page title (after redirects).
-[^gida-global-org-care]: Web page, https://www.gida-global.org/care. Checked at: page title (after redirects).
+[^gida-global-org-careprinciples]: Web page, https://www.gida-global.org/careprinciples. Checked at: page title.
 [^doi-org-10-1038-sdata-2016-18]: Web page, https://doi.org/10.1038/sdata.2016.18. Checked at: page title (after redirects).
 [^doi-org-10-5334-dsj-2020-043]: Web page, https://doi.org/10.5334/dsj-2020-043. Checked at: page title (after redirects).
 [^dmptool-org-public-templates-page-all]: Web page, https://dmptool.org/public_templates?page=ALL. Checked at: page title (after redirects).

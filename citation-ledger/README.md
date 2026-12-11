@@ -28,14 +28,16 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text, cited (46 C rows and 12 U rows) | 56 | 0 | 0 | 2 | – |
+| Main text, cited (48 C rows and 12 U rows) | 57 | 0 | 0 | 3 | – |
 | Main text, uncited (U04 and U13) | – | – | – | – | 2 |
-| Table 1 (17) | 17 | 0 | 0 | 0 | – |
-| Appendix 1 (71 rows, plus C41 and C42) | 52 | 10 | 4 | 7 | – |
-| Appendix 2 (25) | 23 | 1 | 1 | 0 | – |
+| Table 1 (18) | 17 | 1 | 0 | 0 | – |
+| Appendix 1 (71 rows, plus C41 and C42) | 66 | 1 | 0 | 6 | – |
+| Appendix 2 (25) | 25 | 0 | 0 | 0 | – |
 
-- All 175 manuscript quotes occur in the text at commit a4fc223 (1 differs only in punctuation).
-- All 190 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- All 178 manuscript quotes occur in the text at commit ce40088 (1 differs only in punctuation).
+- All 193 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
+- Not checked in the main text: C19 (Groot and Margolis, not read), C20 (the PSC app blocks scripts) and C52 (Kleppmann 2017: no copy of the book).
+- Still open in Table 1 and the appendices: T1-18 (SSSOM's name: the linked page says "Ontology Mappings") and A1-2.2a (the Zenodo counts are right, but alone they do not show "substantially increase discoverability").
 - U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
@@ -139,6 +141,17 @@ U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
 - Self-citation: coauthors of this paper wrote A2 (Barnas), A3 (Jones) and A5 (Peacock, Hertz and Carturan). Check the other names.
 - The appendix links to the salmon ontology repositories should stay links. If they become reference entries with Zenodo DOIs, each one uses a slot.
 - The citations add about 4 words each. The main text has 4,233 of the recommended 4,500 words (commit 7979f80).
+
+## Proposed on 2026-12-11 (not yet approved by Brett)
+
+| Item | Verdict | Basis |
+|---|---|---|
+| B1 Conant and Ashby 1970 | Supported. "be a model" is right: it is the paper's title. The second clause is the authors' inference. | Crossref metadata match (IJSS 1(2), 89–97). |
+| B2 Meadows 2008 | Supported. Information flows (6), rules (5) and self-organization (4) are in the upper half of the 12. | Meadows's 1999 essay (Donella Meadows Project) has the same 12-item list. Chapter 6 is pp. 145–165 by a search result; confirm in print. |
+| B3 Gruber 1993 | Supported. Definitions pair human-readable text with formal axioms, which supports "people and software". | Author copy (KSL 92-71, revised 1993), Introduction, pp. 199–200. |
+| B4 Ostrom 1990 | Needs a change. The long-enduring cases are mountain commons (Switzerland, Japan) and irrigation systems (Spain, Philippines), not fisheries. Principle 8 applies to resources that are parts of larger systems. | Cambridge Core chapter summaries of chapters 3 and 5. The design principles were not read in the book. |
+| C1–C3 | No support is lost: each claim rests on the linked page. | Ledger rows C20, A1 ISO and StreamNet rows. |
+| C4 | Supported: Peng et al. 2018 quote the NRC 2007 definition. | Peng et al., Introduction. |
 
 ## Problems, most serious first
 

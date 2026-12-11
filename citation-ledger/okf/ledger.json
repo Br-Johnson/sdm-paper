@@ -69,7 +69,7 @@
   },
   {
    "source_id": "marmorek2011",
-   "resource": "http://www.cohencommission.ca/",
+   "resource": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF",
    "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
@@ -199,7 +199,7 @@
   },
   {
    "source_id": "peterman2011",
-   "resource": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
+   "resource": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT10_REPORT.PDF",
    "citation": "Peterman and Dorner (2011). Fraser River sockeye production dynamics",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
@@ -464,6 +464,27 @@
    "note": ""
   },
   {
+   "source_id": "kleppmann2017",
+   "resource": "scope: book, Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+   "citation": "Kleppmann (2017). Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "case-study.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://openlibrary.org/isbn/9781449373320",
+   "doi": "",
+   "retrieved_title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": false,
+   "fulltext_how": "not read (closed book; O'Reilly's pages return HTTP 403)",
+   "note": "No change needed. Title, subtitle, author, publisher and ISBN match the Open Library record for ISBN 978-1-4493-7332-0 (published 2 April 2017)."
+  },
+  {
    "source_id": "gomes2022",
    "resource": "https://doi.org/10.1098/rspb.2022.1113",
    "citation": "Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
@@ -517,7 +538,7 @@
   },
   {
    "source_id": "groot1991",
-   "resource": "https://books.google.ca/books?id=I_S0xCME0CYC",
+   "resource": "scope: book, Pacific salmon life histories",
    "citation": "Groot and Margolis (1991). Pacific salmon life histories",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
@@ -649,7 +670,7 @@
   },
   {
    "source_id": "marmorek2011",
-   "resource": "http://www.cohencommission.ca/",
+   "resource": "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF",
    "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
@@ -1026,7 +1047,7 @@
   {
    "source_id": "ward-surveyjoin-2025",
    "resource": "https://doi.org/10.1101/2025.03.14.643022",
-   "citation": "Ward et al. (2025). surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean",
+   "citation": "Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -1164,7 +1185,7 @@
   {
    "source_id": "montenegro2019",
    "resource": "https://doi.org/10.1108/jd-08-2018-0124",
-   "citation": "Montenegro (2019). Subverting the universality of metadata standards",
+   "citation": "Montenegro (2019). Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -1296,6 +1317,36 @@
    "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
   },
   {
+   "source_id": "evans2004",
+   "resource": "scope: book, Domain-driven design: Tackling complexity in the heart of software",
+   "citation": "Evans (2004). Domain-driven design: Tackling complexity in the heart of software",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C51 (supported); C51 (supported)",
+   "passages": [
+    {
+     "section_or_page": "DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3",
+     "quote": "calls for a versatile, shared team language"
+    },
+    {
+     "section_or_page": "DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4",
+     "quote": "Recognize that a change in the language is a change to the model"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://openlibrary.org/isbn/9780321125217",
+   "doi": "",
+   "retrieved_title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": false,
+   "fulltext_how": "not read (closed book); checked against the author's free Domain-Driven Design Reference (2015, CC BY 4.0), which summarizes the book's patterns",
+   "note": "No change needed. Title, author, publisher and ISBN match the Open Library record for ISBN 978-0-321-12521-7 (that record's 2008 date is a later printing)."
+  },
+  {
    "source_id": "peterman2012",
    "resource": "https://doi.org/10.1139/f2012-063",
    "citation": "Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\\emphOncorhynchus nerka) populations in western North America",
@@ -1350,7 +1401,7 @@
   {
    "source_id": "roche2020",
    "resource": "https://doi.org/10.1139/facets-2020-0008",
-   "citation": "Roche et al. (2020). Open government data and environmental science: a federal Canadian perspective",
+   "citation": "Roche et al. (2020). Open government data and environmental science: A federal Canadian perspective",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -1380,7 +1431,7 @@
   {
    "source_id": "ward-surveyjoin-2025",
    "resource": "https://doi.org/10.1101/2025.03.14.643022",
-   "citation": "Ward et al. (2025). surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean",
+   "citation": "Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -1689,6 +1740,32 @@
    ],
    "passage_located": true,
    "url": "https://github.com/salmon-data-mobilization/smn-data-pkg",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "mapping-commons-github-io-sssom",
+   "resource": "https://mapping-commons.github.io/sssom/",
+   "citation": "Web page linked from the manuscript: mapping-commons.github.io/sssom/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-18 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "A Simple Standard for Sharing Ontology Mappings (SSSOM)"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://mapping-commons.github.io/sssom/",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
@@ -2008,7 +2085,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-1.2a (partly supported)",
+   "supports_claims": "A1-1.2a (supported)",
    "passages": [
     {
      "section_or_page": "home page, 'Fisheries Services Website Objective'; site menu",
@@ -2060,7 +2137,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-1.4a (partly supported)",
+   "supports_claims": "A1-1.4a (supported)",
    "passages": [
     {
      "section_or_page": "InPort XML export, support-roles (record 18587); compared with records 17247 and 20587",
@@ -2107,7 +2184,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-2.1a (partly supported)",
+   "supports_claims": "A1-2.1a (supported)",
    "passages": [
     {
      "section_or_page": "OBIS API v3 dataset record: title, citation, institutes, source URL (OBIS Canada IPT)",
@@ -2133,11 +2210,11 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-5.3b (supported); A1-5.3d (supported)",
+   "supports_claims": "A1-2.2a (partly supported); A1-5.3b (supported); A1-5.3d (supported)",
    "passages": [
     {
-     "section_or_page": "Zenodo versions API, stats (cumulative over all 4 versions since 2024-11-20); Salmon Data Library page data (\"exportcount\":230, no view count)",
-     "quote": "\"views\": 764 ... \"unique_views\": 688"
+     "section_or_page": "Zenodo records API, stats for all versions (first version 2024-11-20; checked 2026-12-11)",
+     "quote": "\"downloads\": 359"
     },
     {
      "section_or_page": "Zenodo record description (latest version, record 19959144)",
@@ -2167,7 +2244,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-2.3a (partly supported)",
+   "supports_claims": "A1-2.3a (supported)",
    "passages": [
     {
      "section_or_page": "page introduction; Table 1 'External Platform Use Guidelines'",
@@ -2323,7 +2400,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-3.3a (supported); A1-4.1b (supported)",
+   "supports_claims": "A1-3.3a (supported); A1-4.1b (supported); A1-6.1a (supported)",
    "passages": [
     {
      "section_or_page": "CKAN API package_search (89 datasets, organization 'iys'); DataCite API for 10.21966/a59e-0t51 and prefix 10.21966 (client hakai.dfukgl, 'Hakai Institute')",
@@ -2461,7 +2538,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-4.1a (partly supported)",
+   "supports_claims": "A1-4.1a (supported)",
    "passages": [
     {
      "section_or_page": "Data Submission Form - PSF Marine Data Centre: 'Metadata format' choices; fields for data without metadata",
@@ -2647,7 +2724,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "",
+   "supports_claims": "A1-4.3d (supported)",
    "passages": [
     {
      "section_or_page": "metadata PDF, 'Creators' and 'Contributors' lists",
@@ -2718,14 +2795,14 @@
   },
   {
    "source_id": "data-npafc-org-dataset-ca-cioos-2dac6609-3541-45",
-   "resource": "https://data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621?local=en",
-   "citation": "Web page linked from the manuscript: data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621?local=en",
+   "resource": "https://data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621",
+   "citation": "Web page linked from the manuscript: data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-5.2a (partly supported); A1-6.2a (partly supported)",
+   "supports_claims": "A1-5.2a (supported); A1-6.2a (supported)",
    "passages": [
     {
      "section_or_page": "DataCite API 10.21966/a59e-0t51 (title, publisher NPAFC, CC BY 4.0); landing page without '?local=en' (200)",
@@ -2737,13 +2814,13 @@
     }
    ],
    "passage_located": true,
-   "url": "https://data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621?local=en",
+   "url": "https://data.npafc.org/dataset/ca-cioos_2dac6609-3541-458c-88b1-5564599d9621",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=404",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
    "note": ""
   },
   {
@@ -2825,29 +2902,29 @@
    "note": ""
   },
   {
-   "source_id": "bookdown-org-salmonwatersheds-1-nuseds-collation",
-   "resource": "https://bookdown.org/salmonwatersheds/1_nuseds_collation/",
-   "citation": "Web page linked from the manuscript: bookdown.org/salmonwatersheds/1_nuseds_collation/",
+   "source_id": "salmonwatersheds-github-io-population-indicators",
+   "resource": "https://salmonwatersheds.github.io/population-indicators/spawner-surveys/code/1_nuseds_collation.html",
+   "citation": "Web page linked from the manuscript: salmonwatersheds.github.io/population-indicators/spawner-surveys/code/1_nuseds_collation.h",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "",
+   "supports_claims": "A1-5.3c (supported)",
    "passages": [
     {
-     "section_or_page": "bookdown URL (also /index.html: 403); links in the Zenodo description; spawner-surveys/README.md on GitHub",
-     "quote": "<Code>AccessDenied</Code>"
+     "section_or_page": "GitHub Pages copy of 1_nuseds_collation (checked 2026-12-11)",
+     "quote": "The goal of the script is to merge the two constituent datasets all_areas_nuseds"
     }
    ],
    "passage_located": true,
-   "url": "https://bookdown.org/salmonwatersheds/1_nuseds_collation/",
+   "url": "https://salmonwatersheds.github.io/population-indicators/spawner-surveys/code/1_nuseds_collation.html",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=403",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
    "note": ""
   },
   {
@@ -3041,7 +3118,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "",
+   "supports_claims": "A1-6.4a (supported)",
    "passages": [
     {
      "section_or_page": "Bulletin 7 issue page (npafc.org/bulletin-7/); Crossref (issue 2024-12-06)",
@@ -3067,7 +3144,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-6.4b (partly supported)",
+   "supports_claims": "A1-6.4b (supported)",
    "passages": [
     {
      "section_or_page": "Bulletin 7 article 1 PDF (003_IYS.pdf): reference-list entry for the IYS High Seas Expeditions dataset (Version v4), cited author-year in the Results",
@@ -3093,7 +3170,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-6.4c (partly supported)",
+   "supports_claims": "A1-6.4c (supported)",
    "passages": [
     {
      "section_or_page": "Crossref reference list of 10.1139/cjfas-2024-0387 (ref9); description of the current Zenodo version (record 19959144)",
@@ -3145,7 +3222,7 @@
    "cards": [
     "appendix-1.md"
    ],
-   "supports_claims": "A1-7.1b (partly supported)",
+   "supports_claims": "A1-7.1b (supported)",
    "passages": [
     {
      "section_or_page": "workshop home page",
@@ -3543,29 +3620,29 @@
    "note": ""
   },
   {
-   "source_id": "gida-global-org-care",
-   "resource": "https://www.gida-global.org/care",
-   "citation": "Web page linked from the manuscript: gida-global.org/care",
+   "source_id": "gida-global-org-careprinciples",
+   "resource": "https://www.gida-global.org/careprinciples",
+   "citation": "Web page linked from the manuscript: gida-global.org/careprinciples",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
     "appendix-2.md"
    ],
-   "supports_claims": "",
+   "supports_claims": "A2-02 (supported)",
    "passages": [
     {
-     "section_or_page": "page title (after redirects)",
-     "quote": "We couldn't find the page you were looking for."
+     "section_or_page": "page title",
+     "quote": "The CARE Principles for Indigenous Data Governance"
     }
    ],
    "passage_located": true,
-   "url": "https://www.gida-global.org/care",
+   "url": "https://www.gida-global.org/careprinciples",
    "doi": "",
    "retrieved_title": "",
-   "resolution_status": "unresolved",
-   "resolution_method": "fetch, status=404",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
    "note": ""
   },
   {
@@ -4144,7 +4221,7 @@
    "cards": [
     "appendix-2.md"
    ],
-   "supports_claims": "A2-25 (partly supported)",
+   "supports_claims": "A2-25 (supported)",
    "passages": [
     {
      "section_or_page": "page title",

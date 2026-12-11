@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-11
+
+* Recorded commit ce40088: C51 (Evans 2004, shared language) is supported; C52 (Kleppmann 2017, derived data) is not checked, because the book is closed and O'Reilly blocks scripts; T1-18 (SSSOM link) is partly supported, because the page says "Ontology Mappings". Synced 19 appendix rows with commit b9eb393, which applied the ledger fixes; A1-2.2a stays partly supported. Checked the four proposed sources (Conant and Ashby, Meadows, Gruber, Ostrom) and the four reference-to-link swaps; verdicts are in the README.
+
 ## 2026-12-10
 
 * Synced U06 and U09 with commit 7979f80. U06 now says the providers were credited in acknowledgments and a table note, as C45 shows. U09 now says the Big Bar landslide was found in 2019; the BC government incident page gives 23 June 2019 as the report date. Both stay supported.

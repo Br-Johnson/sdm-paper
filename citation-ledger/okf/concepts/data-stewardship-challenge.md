@@ -10,7 +10,7 @@ generated:
   at: 2026-12-10T00:00:00Z
 sources:
   - id: groot1991
-    resource: "https://books.google.ca/books?id=I_S0xCME0CYC"
+    resource: "scope: book, Pacific salmon life histories"
     title: "Pacific salmon life histories"
     author: "Groot and Margolis"
     published: "1991"
@@ -35,7 +35,7 @@ sources:
     author: "Diack et al."
     published: "2024"
   - id: marmorek2011
-    resource: "http://www.cohencommission.ca/"
+    resource: "https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
     title: "Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts"
     author: "Marmorek et al."
     published: "2011"
@@ -122,12 +122,12 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 | Source | Resolved by | Full text | Passage | Quote |
 |---|---|---|---|---|
-| [`groot1991`](https://books.google.ca/books?id=I_S0xCME0CYC) | fetch (HTTP 200) | record only | record only |  |
+| `groot1991` | fetch (HTTP 200) | record only | record only |  |
 | `evans2004` | fetch (HTTP 200) | record only | DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29 | “Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication” |
 | [`noauthor-fraser-2025`](https://psc1.shinyapps.io/PSC_In_Season_Fraser/) | fetch | record only | record only |  |
 | [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | abstract, p. 883; p. 889 | “The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data” |
 | [`diack2024`](https://doi.org/10.23849/npafcb7/x3rlpo23a) | CrossRef | yes | p. 63; p. 66; p. 61, abstract | “poor funding and staffing for DM means it gets insufficient” |
-| [`marmorek2011`](http://www.cohencommission.ca/) | fetch | yes | Executive Summary (unnumbered page); Section 5.2 | “The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage” |
+| [`marmorek2011`](https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF) | fetch | yes | Executive Summary (unnumbered page); Section 5.2 | “The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage” |
 | [`wilkinson2016`](https://doi.org/10.1038/sdata.2016.18) | CrossRef | yes | p. 1; title | “Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation” |
 | [`jennings2023a`](https://doi.org/10.1038/s41559-023-02161-2) | CrossRef | yes | title | “Applying the 'CARE Principles for Indigenous Data Governance' to ecology and biodiversity research” |
 | [`carroll2020`](https://doi.org/10.5334/dsj-2020-043) | CrossRef | yes | Introduction | “CARE Principles for Indigenous Data Governance ... (Collective Benefit, Authority to Control, Responsibility, and Ethics)” |

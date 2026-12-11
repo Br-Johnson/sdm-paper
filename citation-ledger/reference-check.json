@@ -1843,6 +1843,24 @@
     ]
    },
    "mismatches": []
+  },
+  {
+   "key": "kleppmann2017",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "book",
+   "doi": null,
+   "url": "https://openlibrary.org/isbn/9781449373320",
+   "registry": {
+    "registry": "openlibrary",
+    "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+    "publisher": "O'Reilly Media",
+    "isbn_13": "9781449373320"
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "note": "added by hand on 2026-12-11 from the Open Library ISBN record"
   }
  ]
 }

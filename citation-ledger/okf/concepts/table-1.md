@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Table 1"
-description: "Citation check of Table 1: 17 supported."
+description: "Citation check of Table 1: 17 supported, 1 partly supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -36,6 +36,9 @@ sources:
   - id: github-com-salmon-data-mobilization-smn-data-pkg
     resource: "https://github.com/salmon-data-mobilization/smn-data-pkg"
     title: "Web page linked from the manuscript: github.com/salmon-data-mobilization/smn-data-pkg"
+  - id: mapping-commons-github-io-sssom
+    resource: "https://mapping-commons.github.io/sssom/"
+    title: "Web page linked from the manuscript: mapping-commons.github.io/sssom/"
   - id: api-gbif-org-v1-dataset-72de3af4-1572-4f2d-8006
     resource: "https://api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c"
     title: "Web page named in the manuscript: api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c"
@@ -82,6 +85,7 @@ How the claims in Table 1 of index.qmd (the best practices), checked against the
 * **T1-08, supported.** The paper says: "Model datasets using the Darwin Core Data Package model or the Salmon Data Package.". Page checked (named, not linked), repository description (GitHub API): "Darwin Core Data Package schemas".[^api-github-com-repos-gbif-dwc-dp] Note: Aligned in commit 69d2f01: Table 1 now also names the Salmon Data Package, as Appendix 1 row 4.2 does (see T1-17).
 * **T1-16, supported.** The paper says: "Salmon Domain Ontology". Linked page, repository README: "The Salmon Domain Ontology (smn:) provides an umbrella for connecting salmon data across organizations".[^github-com-salmon-data-mobilization-salmon-domai] Note: Added in commit 69d2f01.
 * **T1-17, supported.** The paper says: "Salmon Data Package". Linked page, repository description: "A salmon data specific profile of the Frictionless Data Package specification".[^github-com-salmon-data-mobilization-smn-data-pkg] Note: Added in commit 69d2f01.
+* **T1-18, partly supported.** The paper says: "Simple Standard for Sharing Ontological Mappings". Linked page, page title: "A Simple Standard for Sharing Ontology Mappings (SSSOM)".[^mapping-commons-github-io-sssom] Note: Added in commit ce40088 (accepted by Brett). The 2022 SSSOM paper in Database uses 'Ontological Mappings', but the linked page uses 'Ontology Mappings'. Fix: 'Simple Standard for Sharing Ontology Mappings', to match the linked page.
 * **T1-09, supported.** The paper says: "Global Biodiversity Information Facility". Page checked (named, not linked), GBIF API dataset record: "'title':'Hakai Institute Juvenile Salmon Program'".[^api-gbif-org-v1-dataset-72de3af4-1572-4f2d-8006]
 * **T1-10, supported.** The paper says: "Federated Research Data Repository". Page checked (named, not linked), page title: "Home | FRDR-DFDR".[^frdr-dfdr-ca-repo]
 * **T1-11, supported.** The paper says: "U.S. Geological Survey ScienceBase". Page checked (named, not linked), page title: "ScienceBase Catalog Home".[^sciencebase-gov-catalog]
@@ -105,6 +109,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`eml-ecoinformatics-org`](https://eml.ecoinformatics.org/) | fetch (HTTP 200) | yes | page title | “Ecological Metadata Language (EML)” |
 | [`api-github-com-repos-gbif-dwc-dp`](https://api.github.com/repos/gbif/dwc-dp) | fetch (HTTP 200) | yes | repository description (GitHub API) | “Darwin Core Data Package schemas” |
 | [`github-com-salmon-data-mobilization-smn-data-pkg`](https://github.com/salmon-data-mobilization/smn-data-pkg) | fetch (HTTP 200) | yes | repository description | “A salmon data specific profile of the Frictionless Data Package specification” |
+| [`mapping-commons-github-io-sssom`](https://mapping-commons.github.io/sssom/) | fetch (HTTP 200) | yes | page title | “A Simple Standard for Sharing Ontology Mappings (SSSOM)” |
 | [`api-gbif-org-v1-dataset-72de3af4-1572-4f2d-8006`](https://api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c) | fetch (HTTP 200) | yes | GBIF API dataset record |  |
 | [`frdr-dfdr-ca-repo`](https://www.frdr-dfdr.ca/repo/) | fetch (HTTP 200) | yes | page title | “Home \| FRDR-DFDR” |
 | [`sciencebase-gov-catalog`](https://www.sciencebase.gov/catalog/) | fetch (HTTP 200) | yes | page title | “ScienceBase Catalog Home” |
@@ -122,6 +127,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^eml-ecoinformatics-org]: Web page, https://eml.ecoinformatics.org/. Checked at: page title.
 [^api-github-com-repos-gbif-dwc-dp]: Web page, https://api.github.com/repos/gbif/dwc-dp. Checked at: repository description (GitHub API).
 [^github-com-salmon-data-mobilization-smn-data-pkg]: Web page, https://github.com/salmon-data-mobilization/smn-data-pkg. Checked at: repository description.
+[^mapping-commons-github-io-sssom]: Web page, https://mapping-commons.github.io/sssom/. Checked at: page title.
 [^api-gbif-org-v1-dataset-72de3af4-1572-4f2d-8006]: Web page, https://api.gbif.org/v1/dataset/72de3af4-1572-4f2d-8006-2bfa2007065c. Checked at: GBIF API dataset record.
 [^frdr-dfdr-ca-repo]: Web page, https://www.frdr-dfdr.ca/repo/. Checked at: page title.
 [^sciencebase-gov-catalog]: Web page, https://www.sciencebase.gov/catalog/. Checked at: page title.

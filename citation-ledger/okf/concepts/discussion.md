@@ -21,12 +21,12 @@ sources:
     published: "2018"
   - id: roche2020
     resource: "https://doi.org/10.1139/facets-2020-0008"
-    title: "Open government data and environmental science: a federal Canadian perspective"
+    title: "Open government data and environmental science: A federal Canadian perspective"
     author: "Roche et al."
     published: "2020"
   - id: ward-surveyjoin-2025
     resource: "https://doi.org/10.1101/2025.03.14.643022"
-    title: "surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean"
+    title: "surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean"
     author: "Ward et al."
     published: "2025"
   - id: volk2014
@@ -80,7 +80,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 
 [^peterman2012]: Peterman and Dorner (2012). A widespread decrease in productivity of sockeye salmon (\emphOncorhynchus nerka) populations in western North America. Checked at: OpenAlex, 2026-12-10.
 [^peng2018]: Peng et al. (2018). A conceptual enterprise framework for managing scientific data stewardship. Checked at: Enterprise Scientific Data Stewardship Framework; Table 3.
-[^roche2020]: Roche et al. (2020). Open government data and environmental science: a federal Canadian perspective. Checked at: PDF p. 14; PDF p. 13.
-[^ward-surveyjoin-2025]: Ward et al. (2025). surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean. Checked at: Introduction.
+[^roche2020]: Roche et al. (2020). Open government data and environmental science: A federal Canadian perspective. Checked at: PDF p. 14; PDF p. 13.
+[^ward-surveyjoin-2025]: Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. Checked at: Introduction.
 [^volk2014]: Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?. Checked at: p. 892; p. 887.
 [^gomes2022]: Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices. Checked at: Disincentives: Scooping.

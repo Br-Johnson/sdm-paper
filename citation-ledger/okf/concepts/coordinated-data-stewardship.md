@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Coordinated data stewardship"
-description: "Citation check of Coordinated data stewardship: 8 supported."
+description: "Citation check of Coordinated data stewardship: 9 supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -16,7 +16,7 @@ sources:
     published: "2022"
   - id: ward-surveyjoin-2025
     resource: "https://doi.org/10.1101/2025.03.14.643022"
-    title: "surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean"
+    title: "surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean"
     author: "Ward et al."
     published: "2025"
   - id: carroll2020
@@ -41,7 +41,7 @@ sources:
     published: "2020"
   - id: montenegro2019
     resource: "https://doi.org/10.1108/jd-08-2018-0124"
-    title: "Subverting the universality of metadata standards"
+    title: "Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty"
     author: "Montenegro"
     published: "2019"
   - id: carroll-2021-operationalizing-care-fair
@@ -64,6 +64,11 @@ sources:
     title: "The TRUST Principles for digital repositories"
     author: "Lin et al."
     published: "2020"
+  - id: evans2004
+    resource: "scope: book, Domain-driven design: Tackling complexity in the heart of software"
+    title: "Domain-driven design: Tackling complexity in the heart of software"
+    author: "Evans"
+    published: "2004"
 alignment:
   gaps:
     - registry: external
@@ -87,6 +92,7 @@ How the claims in "Coordinated Data Stewardship" in index.qmd (framework for act
 * **C35, supported.** The paper says: "particularly critical for sensitive data such as Traditional Knowledge and sensitive habitat locations". Source, text: "The CARE Principles should not be thought of as only applying to Indigenous Knowledge or Traditional Knowledge but also scientific data".[^carroll-2021-operationalizing-care-fair] Source, title: "Current Best Practices for Generalizing Sensitive Species Occurrence Data".[^gbif-2020-sensitive-species-best-practices]
 * **C47, supported.** The paper says: "demands precise definitions of domain-specific terms and methods". Source, abstract, p. 1: "the inferences drawn from the data can change with choice of data representation or ontology".[^katz2019] Note: Added in commit 57fc597 (A2). Katz et al. 2019 put the same 49,619 salmon habitat-restoration records through three ontologies and got different inferences (abstract, p. 1). Read in full (NOAA repository copy of the published PDF).
 * **C50, supported.** The paper says: "route suitable datasets through trusted repositories". Source, Context and History: "to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs)".[^lin2020] Note: Added in commit 57fc597 (A6). Lin et al. 2020 (Context and History): keeping data FAIR over time needs trustworthy digital repositories.
+* **C51, supported.** The paper says: "by helping them build a shared language for data needs and system features". Source, DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3: "calls for a versatile, shared team language".[^evans2004] Source, DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4: "Recognize that a change in the language is a change to the model".[^evans2004] Note: Added in commit ce40088 (accepted by Brett). Checked against Evans's Domain-Driven Design Reference (2015), the author's own summary of the book: Ubiquitous Language calls for a shared team language used by developers and domain experts (p. 3) and says that a change in the language is a change to the model (p. 4), which supports 'keeping that language current'. Evans places the language inside one bounded context and one team; applying it to stewards who bridge biologists and IT staff is the authors' extension. The 2004 book was not read (closed).
 
 ## Citation ledger
 
@@ -105,15 +111,17 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`gbif-2020-sensitive-species-best-practices`](https://doi.org/10.15468/doc-5jp4-5g10) | datacite record; DOI resolves | yes | title | “Current Best Practices for Generalizing Sensitive Species Occurrence Data” |
 | [`katz2019`](https://doi.org/10.1002/ecs2.2920) | CrossRef | yes | abstract, p. 1 | “the inferences drawn from the data can change with choice of data representation or ontology” |
 | [`lin2020`](https://doi.org/10.1038/s41597-020-0486-7) | CrossRef | yes | Context and History | “to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs)” |
+| `evans2004` | fetch (HTTP 200) | record only | DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3; DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4 | “calls for a versatile, shared team language” |
 
 [^bull2022]: Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\emphSalmo salar) stocks across multiple scales. Checked at: p. 1445 (abstract).
-[^ward-surveyjoin-2025]: Ward et al. (2025). surveyjoin: A standardized database of fisheries bottom trawl surveys in the Northeast Pacific Ocean. Checked at: Introduction (PeerJ version).
+[^ward-surveyjoin-2025]: Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. Checked at: Introduction (PeerJ version).
 [^carroll2020]: Carroll et al. (2020). The CARE Principles for Indigenous Data Governance. Checked at: title.
 [^johnson2024]: Johnson and van der Stap (2024). Data mobilization through the International Year of the Salmon ocean observing system. Checked at: p. 51.
 [^wilkinson2016]: Wilkinson et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Checked at: title.
 [^landi-2020-a-of-fair]: Landi et al. (2020). The “A” of FAIR – As Open as Possible, as Closed as Necessary. Checked at: title; p. 50.
-[^montenegro2019]: Montenegro (2019). Subverting the universality of metadata standards. Checked at: p. 739; p. 731.
+[^montenegro2019]: Montenegro (2019). Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty. Checked at: p. 739; p. 731.
 [^carroll-2021-operationalizing-care-fair]: Carroll et al. (2021). Operationalizing the CARE and FAIR principles for Indigenous data futures. Checked at: text.
 [^gbif-2020-sensitive-species-best-practices]: Chapman (2020). Current Best Practices for Generalizing Sensitive Species Occurrence Data. Checked at: title.
 [^katz2019]: Katz et al. (2019). Data system design alters meaning in ecological data: Salmon habitat restoration across the U.S. Pacific Northwest. Checked at: abstract, p. 1.
 [^lin2020]: Lin et al. (2020). The TRUST Principles for digital repositories. Checked at: Context and History.
+[^evans2004]: Evans (2004). Domain-driven design: Tackling complexity in the heart of software. Checked at: DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3; DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4.

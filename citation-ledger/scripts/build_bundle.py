@@ -62,6 +62,7 @@ SECTION_CARD = {
     "Coordinated Data Stewardship": "coordinated-data-stewardship",
     "Framework for Action": "coordinated-data-stewardship",
     "The Role of Salmon Data Stewards": "coordinated-data-stewardship",
+    "The Role of Data Stewards": "coordinated-data-stewardship",
     "Box 1": "coordinated-data-stewardship",
     "Discussion": "discussion",
 }
