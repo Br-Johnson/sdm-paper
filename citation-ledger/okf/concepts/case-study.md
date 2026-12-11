@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Case study"
-description: "Citation check of Case study: 22 supported, 1 not checked, 1 needs citation."
+description: "Citation check of Case study: 22 supported, 1 needs citation."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -43,11 +43,6 @@ sources:
     resource: "https://www.streamnet.org/about/funding/"
     title: "Funding"
     author: "StreamNet"
-  - id: kleppmann2017
-    resource: "scope: book, Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems"
-    title: "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems"
-    author: "Kleppmann"
-    published: "2017"
   - id: gomes2022
     resource: "https://doi.org/10.1098/rspb.2022.1113"
     title: "Why don't we share data and code? Perceived barriers and benefits to public archiving practices"
@@ -90,7 +85,6 @@ How the claims in the case study in index.qmd ("Case Study: Updating a Sockeye S
 * **C16, supported.** The paper says: "let later analysts reuse them directly". Source, Supplement, Table S1, note 1: "All data are archived at: https://doi.org/10.5063/F1891459".[^connors2020] Source, p. 944: "This dataset is updated from that described in Peterman and Dorner (2012)".[^connors2020] Note: Connors et al. used the earlier KNB version (10.5063/F1891459), which the cited version replaces. A 2020 correction (10.1139/cjfas-2020-0401) changes only the hatchery and SST estimates.
 * **C17, supported.** The paper says: "collaboratively developed data exchange standards for indicators that include spawner abundance and productivity". Source, Funding partners section: "participating on the CAP Core Team, StreamNet Executive Committee, StreamNet Steering Committee and CAP Data Exchange Standard Development Team".[^streamnet-funding] Source, NOAA Fisheries section: "Coordinated Assessments Data Exchange (CAX) system (e.g., adult spawner abundance and productivity)".[^streamnet-funding] Note: Since commit 57fc597 (D6) the sentence cites only the StreamNet funding page. It names the CAP Data Exchange Standard Development Team, state and tribal data contributions, and the 'adult spawner abundance and productivity' indicators.
 * **C18, supported.** The paper says: "greatly reduced the time and effort needed to gather data for federal Endangered Species Act status assessments". Source, NOAA Fisheries section: "CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments".[^streamnet-funding]
-* **C52, not checked.** The paper says: "the merged tables are derived data with no repeatable path back to each agency's system of record". Source: no supporting passage recorded.[^kleppmann2017] Note: Added in commit ce40088 (accepted by Brett). The book (1st ed., 2017) is closed, and O'Reilly's web pages return HTTP 403 to scripts and to the app's browser. Search results for the publisher's pages show that Part III is titled 'Derived Data' and that its introduction has a section 'Systems of Record and Derived Data', so the two terms are the book's; their definitions were not read. Locator to use: Part III introduction, section 'Systems of Record and Derived Data'. Page not verified. Needs a copy of the book.
 
 ## Claims that need a citation
 
@@ -114,7 +108,6 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`pacificsalmonassess2026`](https://github.com/Pacific-salmon-assess/Northeast-Pacific-salmon-spawner-recruitment-repository/tree/2cacba409fcdda78018709134270b3509cc9dd36) | fetch (HTTP 200) | yes | README; GitHub API repository record | “the generosity of those that have taken time to collate and share it with us” |
 | [`connors2020`](https://doi.org/10.1139/cjfas-2019-0422) | CrossRef | yes | Supplement, Table S1, note 1; p. 944 | “All data are archived at: https://doi.org/10.5063/F1891459” |
 | [`streamnet-funding`](https://www.streamnet.org/about/funding/) | fetch (HTTP 200) | yes | Funding partners section; NOAA Fisheries section | “participating on the CAP Core Team, StreamNet Executive Committee, StreamNet Steering Committee and CAP Data Exchange Standard Development Team” |
-| `kleppmann2017` | fetch (HTTP 200) | record only | record only |  |
 | [`gomes2022`](https://doi.org/10.1098/rspb.2022.1113) | CrossRef | yes | Disincentives: Lack of incentives | “There have historically been few apparent career incentives to making one's data and code publicly available” |
 | [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | p. 887 | “a lack of credit after providing data, e.g., proper citation/acknowledgement of the data and in terms of job performance, were seen as problems” |
 
@@ -125,6 +118,5 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^pacificsalmonassess2026]: Pacific-salmon-assess (2026). Northeast Pacific salmon spawner-recruitment repository. Checked at: README; GitHub API repository record.
 [^connors2020]: Connors et al. (2020). Climate and competition influence sockeye salmon population dynamics across the Northeast Pacific Ocean. Checked at: Supplement, Table S1, note 1; p. 944.
 [^streamnet-funding]: Funding. Checked at: Funding partners section; NOAA Fisheries section.
-[^kleppmann2017]: Kleppmann (2017). Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems. No passage located.
 [^gomes2022]: Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices. Checked at: Disincentives: Lack of incentives.
 [^volk2014]: Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?. Checked at: p. 887.

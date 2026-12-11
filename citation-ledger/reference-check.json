@@ -865,9 +865,7 @@
   },
   {
    "key": "noauthor_fraser_2025",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "(none)",
    "doi": null,
    "url": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
@@ -1851,9 +1849,7 @@
   },
   {
    "key": "kleppmann2017",
-   "cited_in": [
-    "index.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "book",
    "doi": null,
    "url": "https://openlibrary.org/isbn/9781449373320",
@@ -1866,6 +1862,60 @@
    "mismatches": [],
    "url_status": 200,
    "note": "added by hand on 2026-12-11 from the Open Library ISBN record"
+  },
+  {
+   "key": "conway1968",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": null,
+   "url": "https://www.melconway.com/Home/pdf/committees.pdf",
+   "registry": {
+    "registry": "author's site (scan of the Datamation pages)",
+    "title": "How Do Committees Invent?",
+    "publisher": "Datamation, April 1968, pp. 28-31"
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "note": "added by hand on 2026-12-11: no DOI exists; the author's scan shows the title, 'April 1968' and pages 28-31"
+  },
+  {
+   "key": "studer1998",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "article-journal",
+   "doi": "10.1016/S0169-023X(97)00056-6",
+   "url": null,
+   "doi_resolves": true,
+   "doi_target": "https://linkinghub.elsevier.com/retrieve/pii/S0169023X97000566",
+   "registry": {
+    "registry": "crossref",
+    "type": "journal-article",
+    "title": "Knowledge engineering: Principles and methods",
+    "container": "Data &amp; Knowledge Engineering",
+    "authors": [
+     "studer",
+     "benjamins",
+     "fensel"
+    ],
+    "author_count": 3,
+    "year_issued": 1998,
+    "year_print": 1998,
+    "year_online": null,
+    "volume": "25",
+    "issue": "1-2",
+    "page": "161-197",
+    "publisher": "Elsevier BV",
+    "license": [
+     "https://www.elsevier.com/tdm/userlicense/1.0/"
+    ],
+    "has_abstract": false,
+    "update_to": [],
+    "relation": []
+   },
+   "mismatches": []
   }
  ]
 }

@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+* Recorded commits 724618e, 4e1889d and 4c5d66b. The appendix cards are now Supplement S1 and the Appendix. Added C53, C54, C55 and U16 (Conway 1968 and Studer et al. 1998, all supported), removed C52, moved C20 to an in-text link row, and marked T1-18 fixed. Conway was checked against the author's scan of the Datamation pages, and Studer et al. against the authors' copy in the KIT repository.
+
 * Recorded commit f8ed21a, which replaces a8de5d8: the spawner-recruitment repository reference now pins commit 2cacba4 (2026-08-31, the head of main on 2026-12-10). U05 and U07 hold at that commit.
 
 * Recorded commits b9eb393 and ee6aa0a from the appendix review session. Added A1-5.3e (the Yukon Chinook Zenodo archive, supported) and gave A1-6.4b and A2-01 and A2-21 their new links. Problems 15–22 and 25 are closed (22 by commit a8de5d8 too), and 23 is closed in part. Ran the reference check again after the bib changes and added the Open Library record for Groot and Margolis, whose URL is gone.

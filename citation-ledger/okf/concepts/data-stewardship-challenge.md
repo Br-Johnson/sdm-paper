@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: The data stewardship challenge"
-description: "Citation check of The data stewardship challenge: 11 supported, 2 not checked."
+description: "Citation check of The data stewardship challenge: 12 supported, 2 not checked."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -19,11 +19,6 @@ sources:
     title: "Domain-driven design: Tackling complexity in the heart of software"
     author: "Evans"
     published: "2004"
-  - id: noauthor-fraser-2025
-    resource: "https://psc1.shinyapps.io/PSC_In_Season_Fraser/"
-    title: "Fraser River Panel data application"
-    author: "Pacific Salmon Commission"
-    published: "2025"
   - id: volk2014
     resource: "https://doi.org/10.1007/s00267-014-0258-2"
     title: "Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?"
@@ -84,6 +79,14 @@ sources:
     title: "Democratizing data to support the implementation of Canada's Wild Salmon Policy"
     author: "Connors et al."
     published: "2026"
+  - id: conway1968
+    resource: "scope: article, How do committees invent?"
+    title: "How do committees invent?"
+    author: "Conway"
+    published: "1968"
+  - id: psc1-shinyapps-io-psc-in-season-fraser
+    resource: "https://psc1.shinyapps.io/PSC_In_Season_Fraser/"
+    title: "Web page linked from the manuscript: psc1.shinyapps.io/PSC_In_Season_Fraser/"
 alignment:
   gaps:
     - registry: external
@@ -101,7 +104,6 @@ How the claims in "The Data Stewardship Challenge" in index.qmd (fragmented data
 
 * **C19, not checked.** The paper says: "mirror the complexity of their life cycle, life histories, and migrations across ecological regions". Source: no supporting passage recorded.[^groot1991] Note: Book; only the title (Pacific Salmon Life Histories) was checked. Low risk.
 * **C46, supported.** The paper says: "each discipline works within its own bounded context". Source, DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29: "Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication".[^evans2004] Note: Added in commit 6ce55e0. The 2004 book was not read (closed). Checked against Evans's free Domain-Driven Design Reference (2015, CC BY 4.0), the author's own summaries of the book's patterns: Bounded Context (p. 2) and Context Map (p. 29). The 'year' example is the authors' own.
-* **C20, not checked.** The paper says: "localized successes in data coordination exist". Source: no supporting passage recorded.[^noauthor-fraser-2025] Note: Not read: the built-in browser refused tool access to psc1.shinyapps.io. One example supports 'successes exist' only.
 * **C21, supported.** The paper says: "Collaborative natural resource efforts struggle to share data because requests are unclear and documentation is poor". Source, abstract, p. 883: "The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data".[^volk2014] Source, p. 63: "poor funding and staffing for DM means it gets insufficient".[^diack2024] Note: Fixed in commit 9419459 with the proposed wording. Volk et al., now read in full: unclear data requests and 'various insufficiencies in documentation' (abstract, p. 883). Diack et al.: 'poor funding and staffing for DM' (p. 63). Optional, closer to the heading 'Lack of Institutional Support': Volk et al.'s survey respondents also named 'lack of resources, agency politics' as obstacles, and the authors say that natural resource coursework prepares students poorly for data management (p. 892).
 * **C22, supported.** The paper says: "despite repeated calls for coordinated, multi-agency data collection and policy leadership". Source, Executive Summary (unnumbered page); Section 5.2: "The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage".[^marmorek2011] Source, p. 66: "Policy leadership in the area of SDM would help".[^diack2024] Note: Marmorek et al. (2011, Executive Summary) give 'coordinated, multi-agency collection of data' as the first of three themes in recommendations drawn from four sources, including a 2010 PSC workshop report (Peterman et al. 2010). Diack et al. call for policy leadership. Optional: add [@peterman2011] (p. 66) as a further call.
 * **C23, supported.** The paper says: "data management practices are not yet deeply embedded in the culture of salmon research and conservation". Source, p. 1: "Good data management is not a goal in itself, but rather is the key conduit leading to knowledge discovery and innovation".[^wilkinson2016] Source, p. 61, abstract: "have not permeated deeply into the culture of salmon research and conservation".[^diack2024] Note: Fixed in commits 9419459 and 5d7d9c8, close to the proposed wording. Diack et al.: data management practices 'have not permeated deeply into the culture of salmon research and conservation' (p. 61). Wilkinson et al.: good data management is 'the key conduit leading to knowledge discovery and innovation' and to reuse (p. 1).
@@ -111,6 +113,8 @@ How the claims in "The Data Stewardship Challenge" in index.qmd (fragmented data
 * **C43, supported.** The paper says: "Ignoring Indigenous data sovereignty can erode trust between collaborators". Source, Section 3, p. 2664: "Exclusively adopting open data policies while failing to consider IDS for wildlife data may exacerbate historical conflicts and result in a loss of trust between collaborators".[^tattersall-2025-ids-open-data] Note: Added in commit 9419459. Tattersall et al.: adopting open data policies 'while failing to consider IDS' may 'result in a loss of trust between collaborators' (Section 3, p. 2664).
 * **C48, supported.** The paper says: "Each uses its own domain-specific conventions, workflows, standards, and metadata". Source, p. 86: "a lack of standard protocols for acquiring, organizing and describing data and language barriers and cultural differences across disciplines, institutions and countries".[^michener2012] Note: Added in commit 57fc597 (A3). Michener and Jones 2012, p. 86: ecological data are heterogeneous partly because standard protocols are lacking and because of differences across disciplines and institutions.
 * **C49, supported.** The paper says: "Even within organizations, data can be siloed by data type". Source, Section 4.4: "the data needed to support the implementation of the WSP are spread across a diversity of repositories and portals, hindering their discoverability, mobilization, and reuse".[^connors2026] Note: Added in commit 57fc597 (A5). K. Connors et al. 2026, Section 4.4: the DFO data needed for the Wild Salmon Policy are spread across many repositories and portals, which hinders discovery and reuse. The data-type examples and the identifier point are the authors' own.
+* **C53, supported.** The paper says: "organizations tend to design systems that mirror their own communication structures". Source, Conclusion, p. 31: "organizations which design systems (in the broad sense used here) are constrained to produce designs which are copies of the communication structures of these organizations".[^conway1968] Source, p. 30: "To the extent that an organization is not completely flexible in its communication structure, that organization will stamp out an image of itself in every design it produces".[^conway1968] Note: Added in commit 4e1889d (approved by Brett). Conway's thesis (Conclusion, p. 31): organizations that design systems 'are constrained to produce designs which are copies of the communication structures of these organizations'. 'tend to' is weaker than 'constrained', and fits Conway's own hedge on p. 30: the effect grows as an organization's communication structure is less flexible. Conway uses 'system' in a broad sense; applying the law to data boundaries is the authors' extension. Checked against the author's scan of the Datamation pages (melconway.com). Optional: add the locator [@conway1968, p. 31].
+* **C20, not checked.** The paper says: "localized successes in data coordination exist". Linked page: no supporting passage recorded.[^psc1-shinyapps-io-psc-in-season-fraser] Note: Commit 4e1889d replaced the citation to noauthor_fraser_2025 with an in-text link to the Fraser River Panel data application. Not read. One example supports 'successes exist' only.
 
 ## Claims that need a citation
 
@@ -124,7 +128,6 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 |---|---|---|---|---|
 | `groot1991` | fetch (HTTP 200) | record only | record only |  |
 | `evans2004` | fetch (HTTP 200) | record only | DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29 | “Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication” |
-| [`noauthor-fraser-2025`](https://psc1.shinyapps.io/PSC_In_Season_Fraser/) | fetch | record only | record only |  |
 | [`volk2014`](https://doi.org/10.1007/s00267-014-0258-2) | CrossRef | yes | abstract, p. 883; p. 889 | “The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data” |
 | [`diack2024`](https://doi.org/10.23849/npafcb7/x3rlpo23a) | CrossRef | yes | p. 63; p. 66; p. 61, abstract | “poor funding and staffing for DM means it gets insufficient” |
 | [`marmorek2011`](https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF) | fetch | yes | Executive Summary (unnumbered page); Section 5.2 | “The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage” |
@@ -137,10 +140,11 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`tattersall-2025-ids-open-data`](https://doi.org/10.1002/pan3.70161) | CrossRef | yes | abstract; Section 4.1.2, p. 2667; Section 3, p. 2664 | “creating possible tensions in collaborations ... the FAIR principles for open data ... and the CARE Principles of IDS ... can be implemented iteratively” |
 | [`michener2012`](https://doi.org/10.1016/j.tree.2011.11.016) | CrossRef | yes | p. 86 | “a lack of standard protocols for acquiring, organizing and describing data and language barriers and cultural differences across disciplines, institutions and countries” |
 | [`connors2026`](https://doi.org/10.1139/cjfas-2025-0250) | CrossRef | yes | 4. Discussion, para. 5 | “continues to be partial, episodic, and poorly coordinated. Pulse injections of funding have largely been directed to disparate symptoms” |
+| `conway1968` | fetch (HTTP 200) | yes | Conclusion, p. 31; p. 30 | “organizations which design systems (in the broad sense used here) are constrained to produce designs which are copies of the communication structures of these organizations” |
+| [`psc1-shinyapps-io-psc-in-season-fraser`](https://psc1.shinyapps.io/PSC_In_Season_Fraser/) | fetch | yes | not located |  |
 
 [^groot1991]: Groot and Margolis (1991). Pacific salmon life histories. No passage located.
 [^evans2004]: Evans (2004). Domain-driven design: Tackling complexity in the heart of software. Checked at: DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29.
-[^noauthor-fraser-2025]: Pacific Salmon Commission (2025). Fraser River Panel data application. No passage located.
 [^volk2014]: Volk et al. (2014). Why is data sharing in collaborative natural resource efforts so hard and what can we do to improve it?. Checked at: abstract, p. 883; p. 889.
 [^diack2024]: Diack et al. (2024). Salmon Data Mobilization. Checked at: p. 63; p. 66; p. 61, abstract.
 [^marmorek2011]: Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts. Checked at: Executive Summary (unnumbered page); Section 5.2.
@@ -153,3 +157,5 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^tattersall-2025-ids-open-data]: Tattersall et al. (2025). Affirming Indigenous data sovereignty in collaborative wildlife conservation in the era of open data. Checked at: abstract; Section 4.1.2, p. 2667; Section 3, p. 2664.
 [^michener2012]: Michener and Jones (2012). Ecoinformatics: Supporting ecology as a data-intensive science. Checked at: p. 86.
 [^connors2026]: Connors et al. (2026). Democratizing data to support the implementation of Canada's Wild Salmon Policy. Checked at: Section 4.4; 4. Discussion, para. 5.
+[^conway1968]: Conway (1968). How do committees invent?. Checked at: Conclusion, p. 31; p. 30.
+[^psc1-shinyapps-io-psc-in-season-fraser]: Web page, https://psc1.shinyapps.io/PSC_In_Season_Fraser/. No passage located.

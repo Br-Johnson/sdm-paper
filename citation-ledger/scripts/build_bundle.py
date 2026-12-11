@@ -47,9 +47,9 @@ CARDS = OrderedDict([
     ("coordinated-data-stewardship", ("Coordinated data stewardship", "\"Coordinated Data Stewardship\" in index.qmd (framework for action, the role of salmon data stewards and Box 1)")),
     ("discussion", ("Discussion", "the Discussion of index.qmd")),
     ("table-1", ("Table 1", "Table 1 of index.qmd (the best practices), checked against the pages it links")),
-    ("appendix-1", ("Appendix 1", "Appendix 1 (appendices/appendix-1-real-world-examples.qmd), checked against the pages it links")),
-    ("appendix-2", ("Appendix 2", "Appendix 2 (appendices/appendix-2-training-roadmap.qmd), checked against the pages it links")),
-    ("appendix-3", ("Appendix 3", "Appendix 3 (appendices/appendix-3-getting-started-checklist.qmd)")),
+    ("supplement-s1", ("Supplement S1", "Supplement S1, the real-world examples (appendices/appendix-1-real-world-examples.qmd; Appendix 1 before commit 724618e), checked against the pages it links")),
+    ("appendix", ("Appendix", "the Appendix, the training road map (appendices/appendix-2-training-roadmap.qmd; Appendix 2 before commit 724618e), checked against the pages it links")),
+    ("supplement-s2", ("Supplement S2", "Supplement S2, the getting-started checklist (appendices/appendix-3-getting-started-checklist.qmd; Appendix 3 before commit 724618e)")),
 ])
 
 SECTION_CARD = {
@@ -346,9 +346,11 @@ def card_for(section):
         return SECTION_CARD[section]
     if section.startswith("Table 1"):
         return "table-1"
-    m = re.match(r"Appendix (\d)", section)
+    m = re.match(r"Supplement S(\d)", section)
     if m:
-        return f"appendix-{m.group(1)}"
+        return f"supplement-s{m.group(1)}"
+    if re.match(r"Appendix\b(?! \d)", section):
+        return "appendix"
     sys.exit(f"error: no card for section {section!r}; add it to SECTION_CARD")
 
 
@@ -380,7 +382,7 @@ def main():
     failed = False
 
     # 1. manuscript anchors
-    ms_files = [REPO / "index.qmd"] + sorted((REPO / "appendices").glob("*.qmd"))
+    ms_files = [REPO / "index.qmd"] + sorted((REPO / "appendices").glob("*.qmd")) + sorted((REPO / "supplements").glob("*.qmd"))
     flat = "\n".join(flatten_md(p.read_text(encoding="utf-8")) for p in ms_files)
     hay = (norm(flat), norm(strip_citations(flat)))
     hay_alnum = alnum(strip_citations(flat))

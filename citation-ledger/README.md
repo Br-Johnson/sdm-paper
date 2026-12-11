@@ -2,11 +2,13 @@
 
 This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit 5d7d9c8, which applied nine of the fixes below. On 2026-12-10 the ledger was synced again with commits 116fb37, 6ce55e0, f87714e and 69d2f01, and with three sentences from the dataset-lineage session that Brett accepted. An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
 
+Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement S1, Appendix 2 (the training road map) is now the Appendix, and Appendix 3 is now Supplement S2. Row IDs keep their old prefixes: A1-… rows belong to Supplement S1 and A2-… rows to the Appendix. Problems written before the rename keep the old names.
+
 ## Files
 
-- `claims.csv`: one row for each cited claim in the main text (C01–C46; C36 and C37 left the text in commit 116fb37) and for each uncited claim that needs a source (U01–U15; U10 left the text in commit 116fb37; U11, U14 and U15 are supported without a citation of their own). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
+- `claims.csv`: one row for each cited claim in the main text (C01–C55; C36 and C37 left the text in commit 116fb37, and C52 in commit 4e1889d; C20 moved to `appendix-claims.csv`) and for each uncited claim that needs a source (U01–U16; U10 left the text in commit 116fb37; U11, U14, U15 and U16 are supported without a citation of their own). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
 - `evidence.csv`: the supporting passage for each claim and key (25 words or fewer), with its page or section and how much of the source was read.
-- `appendix-claims.csv`: the Table 1 claims (T1-…) and the Appendix 1–2 claims (A1-…, A2-…), each checked against the page it links.
+- `appendix-claims.csv`: the Table 1 claims (T1-…), the Supplement S1 claims (A1-…) and the Appendix claims (A2-…), each checked against the page it links. C20 is here too, because the main text now links its source instead of citing it.
 - `references.csv`: one row for each `references.bib` entry. It gives whether the entry is cited, its DOI and registry record, metadata that differs from the registry, how much of the source was read, and the APA problem with its fix. `reference-check.json` is the raw registry output.
 - `literature-gaps.csv`: 42 papers that the manuscript does not cite but could, ranked as should cite (11), consider (17) and optional (14). Katz et al. 2019 (rank 42) was found later by a manual search. Each row gives the sentence the paper fits, its DOI and the evidence for it.
 - `okf/`: the same ledger as an OKF bundle, in the Salmon Knowledge Commons format: one card for each manuscript section, plus `ledger.json`. `scripts/build_bundle.py` writes this folder, so do not edit it by hand.
@@ -28,21 +30,22 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text, cited (48 C rows and 12 U rows) | 57 | 0 | 0 | 3 | – |
+| Main text, cited (50 C rows, including C20, and 13 U rows) | 61 | 0 | 0 | 2 | – |
 | Main text, uncited (U04 and U13) | – | – | – | – | 2 |
-| Table 1 (18) | 17 | 1 | 0 | 0 | – |
-| Appendix 1 (72 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
-| Appendix 2 (25) | 25 | 0 | 0 | 0 | – |
+| Table 1 (18) | 18 | 0 | 0 | 0 | – |
+| Supplement S1 (72 A1 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
+| Appendix (25 A2 rows) | 25 | 0 | 0 | 0 | – |
 
-- All 179 manuscript quotes occur in the text at commit f8ed21a (1 differs only in punctuation).
-- All 194 quoted source passages occur in the cached source texts (19 only after punctuation and spacing are normalized).
-- Not checked in the main text: C19 (Groot and Margolis, not read), C20 (the PSC app blocks scripts) and C52 (Kleppmann 2017: no copy of the book).
+- All 182 manuscript quotes occur in the text at commit 4c5d66b (1 differs only in punctuation).
+- All 200 quoted source passages occur in the cached source texts (19 only after punctuation and spacing are normalized).
+- Not checked in the main text: C19 (Groot and Margolis, not read) and C20 (the Fraser River Panel application blocks scripts).
+- Still open: A1-2.2a. The Zenodo counts are right, but alone they do not show that public infrastructure "can substantially increase discoverability".
 - U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
-- `ledger_check.py --from-card` passes 7 cards and fails 2 (Appendix 1 and Appendix 2). The failures are 9 sources that have no passage to quote:
-  - 7 sources that could not be opened: ISO 9241-210, the ISO 19115 page, the NOAA handbook, FWS 274 FW 1, and the three broken links in problem 18;
-  - the gbif.org and ror.org home pages, which block scripts. The GBIF and ROR APIs confirmed both organizations.
+- `ledger_check.py --from-card` passes 6 cards and fails 3 (Supplement S1, the Appendix and "The data stewardship challenge"). Each failure is a source with no passage to quote:
+  - pages that could not be opened: ISO 9241-210, the ISO 19115 page, the NOAA handbook and FWS 274 FW 1;
+  - pages that block scripts: the gbif.org and ror.org home pages (the GBIF and ROR APIs confirmed both organizations) and the Fraser River Panel application (C20).
 
 ## Limitations you can fix
 
@@ -141,7 +144,9 @@ U04 ("A 'year' field can mean…") is general knowledge and needs no citation.
 - The appendix links to the salmon ontology repositories should stay links. If they become reference entries with Zenodo DOIs, each one uses a slot.
 - The citations add about 4 words each. The main text has 4,233 of the recommended 4,500 words (commit 7979f80).
 
-## Proposed on 2026-12-11 (not yet approved by Brett)
+## Proposed on 2026-12-11 (not adopted)
+
+Commit 4e1889d grounded the same points with Conway 1968 and Studer et al. 1998 instead (rows C53–C55 and U16), so none of B1–B4 was added.
 
 | Item | Verdict | Basis |
 |---|---|---|
@@ -170,6 +175,14 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 7. **C34.** Since commit 116fb37 the citations follow "documenting consent constraints and access levels in metadata". Montenegro, read in full, supports both parts: TK Labels are digital tags added as metadata (p. 739), and the Mukurtu CMS lets communities set privacy settings and levels of access (p. 731).
 8. **C27.** "adaptive" and the Marmorek citation are gone.
 9. **C26.** Now "they can be implemented iteratively", as the source says (p. 2667). The trust sentence now cites Tattersall et al. too (new row C43, supported, p. 2664).
+
+**Added or changed on 2026-12-11**
+
+- **C53 (Fragmented Data Landscapes).** New sentence on Conway's law [@conway1968] (commit 4e1889d). Supported: Conway's thesis (Conclusion, p. 31). "tend to" is weaker than his "constrained to", which fits his own hedge on p. 30. Optional: add the locator p. 31.
+- **U16 (Coordinated Data Stewardship).** New sentence with no citation, an inference from C53. Supported: Conway makes the same argument (pp. 28–29). Optional, at no reference cost: cite [@conway1968, pp. 28–29].
+- **C54 and C55 (Framework for Action).** New ontology definition [@studer1998, p. 184]. The quote matches word for word in the authors' copy in the KIT repository (Section 6.1). The page 184 comes from an OCR copy of the published article. "Shared" means "consensual knowledge … accepted by a group", which supports the social-task clause.
+- **C52** left the text (commit 4e1889d removed the Kleppmann sentence). **C20** now rests on an in-text link to the Fraser River Panel application, not a citation. The entries `kleppmann2017` and `noauthor_fraser_2025` stay in `references.bib` but are not cited.
+- **T1-18.** Fixed in commit 4c5d66b: "Ontology Mappings", as the linked page says.
 
 **Added or changed on 2026-12-10**
 

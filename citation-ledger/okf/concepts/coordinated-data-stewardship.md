@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Coordinated data stewardship"
-description: "Citation check of Coordinated data stewardship: 9 supported."
+description: "Citation check of Coordinated data stewardship: 12 supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -69,6 +69,16 @@ sources:
     title: "Domain-driven design: Tackling complexity in the heart of software"
     author: "Evans"
     published: "2004"
+  - id: studer1998
+    resource: "https://doi.org/10.1016/S0169-023X(97)00056-6"
+    title: "Knowledge engineering: Principles and methods"
+    author: "Studer et al."
+    published: "1998"
+  - id: conway1968
+    resource: "scope: article, How do committees invent?"
+    title: "How do committees invent?"
+    author: "Conway"
+    published: "1968"
 alignment:
   gaps:
     - registry: external
@@ -93,6 +103,12 @@ How the claims in "Coordinated Data Stewardship" in index.qmd (framework for act
 * **C47, supported.** The paper says: "demands precise definitions of domain-specific terms and methods". Source, abstract, p. 1: "the inferences drawn from the data can change with choice of data representation or ontology".[^katz2019] Note: Added in commit 57fc597 (A2). Katz et al. 2019 put the same 49,619 salmon habitat-restoration records through three ontologies and got different inferences (abstract, p. 1). Read in full (NOAA repository copy of the published PDF).
 * **C50, supported.** The paper says: "route suitable datasets through trusted repositories". Source, Context and History: "to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs)".[^lin2020] Note: Added in commit 57fc597 (A6). Lin et al. 2020 (Context and History): keeping data FAIR over time needs trustworthy digital repositories.
 * **C51, supported.** The paper says: "by helping them build a shared language for data needs and system features". Source, DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3: "calls for a versatile, shared team language".[^evans2004] Source, DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4: "Recognize that a change in the language is a change to the model".[^evans2004] Note: Added in commit ce40088 (accepted by Brett). Checked against Evans's Domain-Driven Design Reference (2015), the author's own summary of the book: Ubiquitous Language calls for a shared team language used by developers and domain experts (p. 3) and says that a change in the language is a change to the model (p. 4), which supports 'keeping that language current'. Evans places the language inside one bounded context and one team; applying it to stewards who bridge biologists and IT staff is the authors' extension. The 2004 book was not read (closed).
+* **C54, supported.** The paper says: "a formal, explicit specification of a shared conceptualisation". Source, Section 6.1, p. 184 (authors' copy, KIT repository, p. 25): "An ontology is a formal, explicit specification of a shared conceptualisation.".[^studer1998] Note: Added in commit 4e1889d (approved by Brett). The quote matches word for word, with the British spelling. Section 6.1, 'Definition of Ontology', p. 184 (authors' copy in the KIT repository, p. 25). The page number 184 comes from the running header of an OCR copy of the Elsevier article that the main session's subagent read; the Elsevier PDF is closed. Studer et al. say the definition is based on earlier ones in the literature.
+* **C55, supported.** The paper says: "building one is a social task of reaching agreement as well as a technical one". Source, Section 6.1, p. 184 (authors' copy, KIT repository, p. 25): "reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted by a group".[^studer1998] Note: Added in commit 4e1889d. Same page: 'shared' means that an ontology 'captures consensual knowledge', not private to an individual but accepted by a group. 'A social task of reaching agreement' is the authors' fair reading of that.
+
+## Claims that need a citation
+
+* **U16, supported.** The paper says: "integrating data across organizations first requires communication across them". Source, p. 29: "must have negotiated and agreed upon an interface specification to permit communication between the two corresponding nodes of the design organization".[^conway1968] Source, p. 28: "there is a class of design alternatives which cannot be effectively pursued by such an organization because the necessary communication paths do not exist".[^conway1968] Note: Added in commit 4e1889d with no citation, as an inference from C53. Conway makes the argument himself: design groups whose subsystems interface 'must have negotiated and agreed upon an interface specification' (p. 29), and an organization cannot pursue designs for which 'the necessary communication paths do not exist' (p. 28). The inference is sound. Optional, at no reference cost: cite [@conway1968, pp. 28-29].
 
 ## Citation ledger
 
@@ -112,6 +128,8 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`katz2019`](https://doi.org/10.1002/ecs2.2920) | CrossRef | yes | abstract, p. 1 | “the inferences drawn from the data can change with choice of data representation or ontology” |
 | [`lin2020`](https://doi.org/10.1038/s41597-020-0486-7) | CrossRef | yes | Context and History | “to make data FAIR whilst preserving them over time requires trustworthy digital repositories (TDRs)” |
 | `evans2004` | fetch (HTTP 200) | record only | DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3; DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4 | “calls for a versatile, shared team language” |
+| [`studer1998`](<https://doi.org/10.1016/S0169-023X(97)00056-6>) | CrossRef | yes | Section 6.1, p. 184 (authors' copy, KIT repository, p. 25) | “An ontology is a formal, explicit specification of a shared conceptualisation” |
+| `conway1968` | fetch (HTTP 200) | yes | p. 29; p. 28 | “must have negotiated and agreed upon an interface specification to permit communication between the two corresponding nodes of the design organization” |
 
 [^bull2022]: Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\emphSalmo salar) stocks across multiple scales. Checked at: p. 1445 (abstract).
 [^ward-surveyjoin-2025]: Ward et al. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. Checked at: Introduction (PeerJ version).
@@ -125,3 +143,5 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^katz2019]: Katz et al. (2019). Data system design alters meaning in ecological data: Salmon habitat restoration across the U.S. Pacific Northwest. Checked at: abstract, p. 1.
 [^lin2020]: Lin et al. (2020). The TRUST Principles for digital repositories. Checked at: Context and History.
 [^evans2004]: Evans (2004). Domain-driven design: Tackling complexity in the heart of software. Checked at: DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3; DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4.
+[^studer1998]: Studer et al. (1998). Knowledge engineering: Principles and methods. Checked at: Section 6.1, p. 184 (authors' copy, KIT repository, p. 25).
+[^conway1968]: Conway (1968). How do committees invent?. Checked at: p. 29; p. 28.

@@ -1,7 +1,7 @@
 ---
 type: Reference
-title: "Citation check: Appendix 1"
-description: "Citation check of Appendix 1: 67 supported, 6 not checked, 1 partly supported."
+title: "Citation check: Supplement S1"
+description: "Citation check of Supplement S1: 67 supported, 6 not checked, 1 partly supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -214,9 +214,9 @@ alignment:
       note: "This card records how one manuscript's claims were checked against their sources. It is a record about a paper, not a domain concept, so no ontology term applies and none should be minted."
 ---
 
-# Citation check: Appendix 1
+# Citation check: Supplement S1
 
-How the claims in Appendix 1 (appendices/appendix-1-real-world-examples.qmd), checked against the pages it links were checked against their sources. The manuscript is "Practical Data Stewardship for Salmon Biologists". Claim IDs match `citation-ledger/claims.csv` (C, U) and `citation-ledger/appendix-claims.csv` (others). Each quote from a source is short and gives its place in the source.
+How the claims in Supplement S1, the real-world examples (appendices/appendix-1-real-world-examples.qmd; Appendix 1 before commit 724618e), checked against the pages it links were checked against their sources. The manuscript is "Practical Data Stewardship for Salmon Biologists". Claim IDs match `citation-ledger/claims.csv` (C, U) and `citation-ledger/appendix-claims.csv` (others). Each quote from a source is short and gives its place in the source.
 
 ## Claims
 

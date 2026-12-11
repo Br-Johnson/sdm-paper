@@ -1,7 +1,7 @@
 ---
 type: Reference
-title: "Citation check: Appendix 2"
-description: "Citation check of Appendix 2: 25 supported."
+title: "Citation check: Appendix"
+description: "Citation check of Appendix: 25 supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -93,9 +93,9 @@ alignment:
       note: "This card records how one manuscript's claims were checked against their sources. It is a record about a paper, not a domain concept, so no ontology term applies and none should be minted."
 ---
 
-# Citation check: Appendix 2
+# Citation check: Appendix
 
-How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), checked against the pages it links were checked against their sources. The manuscript is "Practical Data Stewardship for Salmon Biologists". Claim IDs match `citation-ledger/claims.csv` (C, U) and `citation-ledger/appendix-claims.csv` (others). Each quote from a source is short and gives its place in the source.
+How the claims in the Appendix, the training road map (appendices/appendix-2-training-roadmap.qmd; Appendix 2 before commit 724618e), checked against the pages it links were checked against their sources. The manuscript is "Practical Data Stewardship for Salmon Biologists". Claim IDs match `citation-ledger/claims.csv` (C, U) and `citation-ledger/appendix-claims.csv` (others). Each quote from a source is short and gives its place in the source.
 
 ## Claims
 

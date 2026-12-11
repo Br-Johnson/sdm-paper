@@ -464,27 +464,6 @@
    "note": ""
   },
   {
-   "source_id": "kleppmann2017",
-   "resource": "scope: book, Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
-   "citation": "Kleppmann (2017). Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "case-study.md"
-   ],
-   "supports_claims": "",
-   "passages": [],
-   "passage_located": false,
-   "url": "https://openlibrary.org/isbn/9781449373320",
-   "doi": "",
-   "retrieved_title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch, status=200",
-   "fulltext_obtained": false,
-   "fulltext_how": "not read (closed book; O'Reilly's pages return HTTP 403)",
-   "note": "No change needed. Title, subtitle, author, publisher and ISBN match the Open Library record for ISBN 978-1-4493-7332-0 (published 2 April 2017)."
-  },
-  {
    "source_id": "gomes2022",
    "resource": "https://doi.org/10.1098/rspb.2022.1113",
    "citation": "Gomes et al. (2022). Why don't we share data and code? Perceived barriers and benefits to public archiving practices",
@@ -582,27 +561,6 @@
    "fulltext_obtained": false,
    "fulltext_how": "not read (closed book); checked against the author's free Domain-Driven Design Reference (2015, CC BY 4.0), which summarizes the book's patterns",
    "note": "No change needed. Title, author, publisher and ISBN match the Open Library record for ISBN 978-0-321-12521-7 (that record's 2008 date is a later printing)."
-  },
-  {
-   "source_id": "noauthor-fraser-2025",
-   "resource": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
-   "citation": "Pacific Salmon Commission (2025). Fraser River Panel data application",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "data-stewardship-challenge.md"
-   ],
-   "supports_claims": "",
-   "passages": [],
-   "passage_located": false,
-   "url": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
-   "doi": "",
-   "retrieved_title": "",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch, status=202",
-   "fulltext_obtained": false,
-   "fulltext_how": "not read: the built-in browser refused tool access to psc1.shinyapps.io",
-   "note": ""
   },
   {
    "source_id": "volk2014",
@@ -939,6 +897,57 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (publisher page, read in the built-in browser)",
    "note": "Added in commit 57fc597. Authors, year, title, journal, volume, issue and pages match Crossref."
+  },
+  {
+   "source_id": "conway1968",
+   "resource": "scope: article, How do committees invent?",
+   "citation": "Conway (1968). How do committees invent?",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C53 (supported); C53 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Conclusion, p. 31",
+     "quote": "organizations which design systems (in the broad sense used here) are constrained to produce designs which are copies of the communication structures of these organizations"
+    },
+    {
+     "section_or_page": "p. 30",
+     "quote": "To the extent that an organization is not completely flexible in its communication structure, that organization will stamp out an image of itself in every design it produces"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.melconway.com/Home/pdf/committees.pdf",
+   "doi": "",
+   "retrieved_title": "How Do Committees Invent?",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the author's scan of the Datamation pages, melconway.com)",
+   "note": "No change needed. Datamation articles of 1968 have no DOI. The scan shows the title, the author, 'April 1968' and pages 28-31, which match the bib entry; April 1968 is volume 14, issue 4."
+  },
+  {
+   "source_id": "psc1-shinyapps-io-psc-in-season-fraser",
+   "resource": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
+   "citation": "Web page linked from the manuscript: psc1.shinyapps.io/PSC_In_Season_Fraser/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "",
+   "passages": [],
+   "passage_located": false,
+   "url": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=202",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
   },
   {
    "source_id": "bull2022",
@@ -1345,6 +1354,66 @@
    "fulltext_obtained": false,
    "fulltext_how": "not read (closed book); checked against the author's free Domain-Driven Design Reference (2015, CC BY 4.0), which summarizes the book's patterns",
    "note": "No change needed. Title, author, publisher and ISBN match the Open Library record for ISBN 978-0-321-12521-7 (that record's 2008 date is a later printing)."
+  },
+  {
+   "source_id": "studer1998",
+   "resource": "https://doi.org/10.1016/S0169-023X(97)00056-6",
+   "citation": "Studer et al. (1998). Knowledge engineering: Principles and methods",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "C54 (supported); C55 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Section 6.1, p. 184 (authors' copy, KIT repository, p. 25)",
+     "quote": "An ontology is a formal, explicit specification of a shared conceptualisation."
+    },
+    {
+     "section_or_page": "Section 6.1, p. 184 (authors' copy, KIT repository, p. 25)",
+     "quote": "reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted by a group"
+    }
+   ],
+   "passage_located": true,
+   "url": "",
+   "doi": "10.1016/S0169-023X(97)00056-6",
+   "retrieved_title": "Knowledge engineering: Principles and methods",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the authors' copy in the KIT repository; the Elsevier PDF is closed)",
+   "note": "No change needed. Title, authors, journal, volume 25, issue 1-2, pages 161-197 and year 1998 match Crossref."
+  },
+  {
+   "source_id": "conway1968",
+   "resource": "scope: article, How do committees invent?",
+   "citation": "Conway (1968). How do committees invent?",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "coordinated-data-stewardship.md"
+   ],
+   "supports_claims": "U16 (supported); U16 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 29",
+     "quote": "must have negotiated and agreed upon an interface specification to permit communication between the two corresponding nodes of the design organization"
+    },
+    {
+     "section_or_page": "p. 28",
+     "quote": "there is a class of design alternatives which cannot be effectively pursued by such an organization because the necessary communication paths do not exist"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://www.melconway.com/Home/pdf/committees.pdf",
+   "doi": "",
+   "retrieved_title": "How Do Committees Invent?",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (the author's scan of the Datamation pages, melconway.com)",
+   "note": "No change needed. Datamation articles of 1968 have no DOI. The scan shows the title, the author, 'April 1968' and pages 28-31, which match the bib entry; April 1968 is volume 14, issue 4."
   },
   {
    "source_id": "peterman2012",
@@ -1757,7 +1826,7 @@
    "cards": [
     "table-1.md"
    ],
-   "supports_claims": "T1-18 (partly supported)",
+   "supports_claims": "T1-18 (supported)",
    "passages": [
     {
      "section_or_page": "page title",
@@ -1963,7 +2032,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "C41 (supported)",
    "passages": [
@@ -1989,7 +2058,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "C42 (supported)",
    "passages": [],
@@ -2010,7 +2079,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-1.1a (supported)",
    "passages": [
@@ -2036,7 +2105,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-1.1b (supported)",
    "passages": [
@@ -2062,7 +2131,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "",
    "passages": [],
@@ -2083,7 +2152,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-1.2a (supported)",
    "passages": [
@@ -2109,7 +2178,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-1.3a (supported)",
    "passages": [
@@ -2135,7 +2204,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-1.4a (supported)",
    "passages": [
@@ -2161,7 +2230,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "",
    "passages": [],
@@ -2182,7 +2251,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.1a (supported)",
    "passages": [
@@ -2208,7 +2277,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.2a (partly supported); A1-5.3b (supported); A1-5.3d (supported)",
    "passages": [
@@ -2242,7 +2311,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.3a (supported)",
    "passages": [
@@ -2268,7 +2337,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.3b (supported)",
    "passages": [
@@ -2294,7 +2363,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.1a (supported)",
    "passages": [
@@ -2320,7 +2389,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.1b (supported)",
    "passages": [
@@ -2346,7 +2415,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.2a (supported)",
    "passages": [
@@ -2372,7 +2441,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.2b (supported)",
    "passages": [
@@ -2398,7 +2467,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.3a (supported); A1-4.1b (supported); A1-6.1a (supported)",
    "passages": [
@@ -2432,7 +2501,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.3b (supported)",
    "passages": [
@@ -2458,7 +2527,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.3c (supported)",
    "passages": [
@@ -2484,7 +2553,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.4a (supported)",
    "passages": [
@@ -2510,7 +2579,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.5a (supported)",
    "passages": [
@@ -2536,7 +2605,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.1a (supported)",
    "passages": [
@@ -2562,7 +2631,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.2a (supported); A1-5.2b (supported)",
    "passages": [
@@ -2592,7 +2661,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.2b (supported)",
    "passages": [
@@ -2618,7 +2687,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.2c (supported)",
    "passages": [
@@ -2644,7 +2713,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.3a (supported)",
    "passages": [
@@ -2670,7 +2739,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.3b (supported)",
    "passages": [
@@ -2696,7 +2765,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.3c (supported)",
    "passages": [
@@ -2722,7 +2791,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.3d (supported)",
    "passages": [
@@ -2748,7 +2817,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.1a (supported)",
    "passages": [
@@ -2774,7 +2843,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.1b (supported)",
    "passages": [
@@ -2800,7 +2869,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.2a (supported); A1-6.2a (supported)",
    "passages": [
@@ -2830,7 +2899,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.2c (supported)",
    "passages": [
@@ -2856,7 +2925,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.2d (supported)",
    "passages": [
@@ -2882,7 +2951,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.3a (supported)",
    "passages": [
@@ -2908,7 +2977,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.3c (supported)",
    "passages": [
@@ -2934,7 +3003,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.3e (supported)",
    "passages": [
@@ -2960,7 +3029,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.4a (supported)",
    "passages": [
@@ -2986,7 +3055,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.5a (supported)",
    "passages": [
@@ -3012,7 +3081,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.5b (supported)",
    "passages": [
@@ -3038,7 +3107,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.6a (supported)",
    "passages": [
@@ -3064,7 +3133,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-5.6b (supported)",
    "passages": [
@@ -3090,7 +3159,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-6.2b (supported)",
    "passages": [
@@ -3116,7 +3185,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-6.3a (supported)",
    "passages": [
@@ -3142,7 +3211,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-6.4a (supported)",
    "passages": [
@@ -3168,7 +3237,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-6.4b (supported)",
    "passages": [
@@ -3194,7 +3263,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-6.4c (supported)",
    "passages": [
@@ -3220,7 +3289,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-7.1a (supported)",
    "passages": [
@@ -3246,7 +3315,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-7.1b (supported)",
    "passages": [
@@ -3272,7 +3341,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-7.2a (supported)",
    "passages": [
@@ -3298,7 +3367,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-7.3a (supported)",
    "passages": [
@@ -3324,7 +3393,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-7.3b (supported)",
    "passages": [
@@ -3350,7 +3419,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.1-L1 (supported)",
    "passages": [
@@ -3376,7 +3445,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.1-L2 (supported)",
    "passages": [],
@@ -3397,7 +3466,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.2-L1 (supported)",
    "passages": [
@@ -3423,7 +3492,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-2.2-L2 (supported)",
    "passages": [
@@ -3449,7 +3518,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.1-L1 (supported)",
    "passages": [
@@ -3475,7 +3544,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-3.3-L1 (supported); A1-4.1-L3 (supported)",
    "passages": [
@@ -3501,7 +3570,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "",
    "passages": [],
@@ -3522,7 +3591,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.1-L2 (supported)",
    "passages": [
@@ -3548,7 +3617,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.2-L1 (supported)",
    "passages": [
@@ -3574,7 +3643,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-4.2-L2 (supported)",
    "passages": [
@@ -3600,7 +3669,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-1.md"
+    "supplement-s1.md"
    ],
    "supports_claims": "A1-6.3-L1 (supported)",
    "passages": [
@@ -3626,7 +3695,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-01 (supported)",
    "passages": [
@@ -3652,7 +3721,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-02 (supported)",
    "passages": [
@@ -3678,7 +3747,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-03 (supported)",
    "passages": [
@@ -3704,7 +3773,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-04 (supported)",
    "passages": [
@@ -3730,7 +3799,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-05 (supported)",
    "passages": [
@@ -3756,7 +3825,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-06 (supported)",
    "passages": [
@@ -3782,7 +3851,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-07 (supported)",
    "passages": [
@@ -3808,7 +3877,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-08 (supported)",
    "passages": [
@@ -3834,7 +3903,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-09 (supported)",
    "passages": [
@@ -3860,7 +3929,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-10 (supported)",
    "passages": [
@@ -3886,7 +3955,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-11 (supported)",
    "passages": [
@@ -3912,7 +3981,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-12 (supported)",
    "passages": [],
@@ -3933,7 +4002,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-13 (supported)",
    "passages": [
@@ -3959,7 +4028,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-14 (supported)",
    "passages": [
@@ -3985,7 +4054,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-15 (supported)",
    "passages": [
@@ -4011,7 +4080,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-16 (supported)",
    "passages": [
@@ -4037,7 +4106,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-17 (supported)",
    "passages": [
@@ -4063,7 +4132,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-18 (supported)",
    "passages": [
@@ -4089,7 +4158,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-19 (supported)",
    "passages": [
@@ -4115,7 +4184,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-20 (supported)",
    "passages": [
@@ -4141,7 +4210,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-21 (supported)",
    "passages": [
@@ -4167,7 +4236,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-22 (supported)",
    "passages": [
@@ -4193,7 +4262,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-23 (supported)",
    "passages": [
@@ -4219,7 +4288,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-24 (supported)",
    "passages": [
@@ -4245,7 +4314,7 @@
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
-    "appendix-2.md"
+    "appendix.md"
    ],
    "supports_claims": "A2-25 (supported)",
    "passages": [

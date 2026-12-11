@@ -31,7 +31,6 @@ C16,connors2020,This dataset is updated from that described in Peterman and Dorn
 C18,streamnet_funding,CAP has greatly reduced the time and effort required by NOAA Fisheries to obtain and process data for their Columbia River Basin ESA status assessments,NOAA Fisheries section,full text
 C19,groot1991,,title,metadata
 C46,evans2004,"Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication","DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29",full text
-C20,noauthor_fraser_2025,,,none
 C21,volk2014,The major issues identified by our survey respondents (n = 118) when providing data were lack of clarity in the data request ... survey respondents reported various insufficiencies in documentation describing the data,"abstract, p. 883",full text
 C21,diack2024,poor funding and staffing for DM means it gets insufficient,p. 63,full text
 C22,marmorek2011,"The three dominant themes are: 1) coordinated, multi-agency collection of data on sockeye stock abundance, survival and stressors for each life history stage",Executive Summary (unnumbered page); Section 5.2,full text
@@ -91,3 +90,9 @@ U12,volk2014,"a lack of credit after providing data, e.g., proper citation/ackno
 U12,gomes2022,"Giving disproportionate credit to new analyses, rather than new data collection efforts is limiting our knowledge",Disincentives: Scooping,full text
 C51,evans2004,"calls for a versatile, shared team language","DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 3",full text
 C51,evans2004,Recognize that a change in the language is a change to the model,"DDD Reference (Evans 2015, CC BY 4.0): Ubiquitous Language, p. 4",full text
+C53,conway1968,organizations which design systems (in the broad sense used here) are constrained to produce designs which are copies of the communication structures of these organizations,"Conclusion, p. 31",full text
+C53,conway1968,"To the extent that an organization is not completely flexible in its communication structure, that organization will stamp out an image of itself in every design it produces",p. 30,full text
+C54,studer1998,"An ontology is a formal, explicit specification of a shared conceptualisation.","Section 6.1, p. 184 (authors' copy, KIT repository, p. 25)",full text
+C55,studer1998,"reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted by a group","Section 6.1, p. 184 (authors' copy, KIT repository, p. 25)",full text
+U16,conway1968,must have negotiated and agreed upon an interface specification to permit communication between the two corresponding nodes of the design organization,p. 29,full text
+U16,conway1968,there is a class of design alternatives which cannot be effectively pursued by such an organization because the necessary communication paths do not exist,p. 28,full text
