@@ -1,4 +1,4 @@
-## Appendix 2: Training Roadmap for Salmon Biologists Transitioning to Data Stewardship
+## Appendix 2: Training Roadmap for Biologists Transitioning to Data Stewardship
 
 This roadmap organizes training into three levels so biologists can build stewardship capacity in stages while applying skills directly to current salmon-data-related responsibilities.
 
