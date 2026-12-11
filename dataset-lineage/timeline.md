@@ -10,10 +10,13 @@ timeline
         2001–2002 : Pyper et al., pink and chum : Mueter et al., 120 stocks of three species
         about 2007 : MALBEC update by Dorner and Ruggerone
         2008 : Dorner et al., 120 stocks to the late 1990s
-    section Cohen Commission
-        2010-11 : Series due to ESSA for cumulative-effects work
+    section PSC workshop and Cohen Commission
+        2010-06 : PSC workshop, data for 18 Fraser stocks sent to all presenters
+        2010-08 : Workshop report to the PSC
+        2010-11 : Series due to ESSA for cumulative-effects work : Cohen Commission science workshop
         2011-02 : Technical Report 10, 64 sockeye stocks, no deposit
-        2012 : Peterman and Dorner in CJFAS
+        2011-04 : Technical Report 6, cumulative-impacts database, no deposit
+        2012 : Peterman and Dorner in CJFAS, providers named in the supplement
     section New compilations
         2015 : Ogden et al., DFO BC database on Open Data : Ruggerone and Connors, up to 36 stocks : Pink–chum database v1.0 on Zenodo, CC0
     section KNB and SASAP

@@ -11,7 +11,9 @@ One card for each version, use or primary source of the multistock sockeye spawn
 * [Agency brood tables (primary sources)](concepts/agency-brood-tables.md) — who supplied the series, 2011 to 2026.
 * [SFU stock–recruitment database (1998–2002)](concepts/sfu-database.md) — 29 sockeye, 43 pink and 67 chum populations.
 * [Dorner et al. 2008 and the MALBEC update](concepts/dorner-2008.md) — 120 stocks to the late 1990s.
+* [PSC workshop on the Fraser sockeye decline (2010)](concepts/psc-2010-workshop.md) — PSC data for 18 Fraser stocks, sent to all presenters.
 * [Cohen Commission Technical Report 10 (2011)](concepts/cohen-tr10.md) — 64 sockeye stocks; no deposit.
+* [Cohen Commission Technical Report 6 (2011)](concepts/cohen-tr6.md) — reuses the TR10 series; database not deposited.
 * [Peterman and Dorner 2012 (CJFAS)](concepts/peterman-dorner-2012.md) — the citation later work uses.
 * [Ogden et al. 2015 BC productivity database (DFO)](concepts/ogden-2015.md) — replaces the BC part, on Open Data.
 * [Ruggerone and Connors 2015 (CJFAS)](concepts/ruggerone-connors-2015.md) — up to 36 stocks; source not verified.

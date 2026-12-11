@@ -7,7 +7,9 @@ flowchart TB
   agency[("Agency brood tables<br/>PSC, DFO, ADF&G, WDFW")]
   sfu["SFU database<br/>1998–2002"]
   dorner["Dorner et al. 2008<br/>with MALBEC update"]
+  psc10["PSC workshop, 2010<br/>18 Fraser stocks"]
   tr10["Cohen TR10, 2011<br/>64 stocks"]
+  tr6["Cohen TR6, 2011<br/>cumulative-impacts database"]
   pd12["Peterman and Dorner 2012"]
   ogden["Ogden et al. 2015<br/>DFO, Open Data"]
   rc15["Ruggerone and Connors 2015"]
@@ -31,6 +33,10 @@ flowchart TB
   dorner -->|wasRevisionOf| sfu
   tr10 -->|wasDerivedFrom| dorner
   tr10 -->|hadPrimarySource| agency
+  psc10 -->|hadPrimarySource| agency
+  tr10 -->|wasDerivedFrom| psc10
+  tr6 -->|wasDerivedFrom| tr10
+  tr6 -->|wasDerivedFrom| psc10
   pd12 -->|wasDerivedFrom| tr10
   ogden ==>|"supersedes (BC part)"| pd12
   ogden -->|hadPrimarySource| agency

@@ -24,6 +24,10 @@ relationships:
     type: depends_on
     note: "PROV prov:hadPrimarySource. Table 1 note 2 (p. 17) names the agency biologists who supplied each stock."
     cites: [tr10]
+  - to: concepts/psc-2010-workshop
+    type: depends_on
+    note: "PROV prov:wasDerivedFrom. TR10 builds on the June 2010 PSC workshop report and adds more sockeye populations to the data set analysed there (p. 11)."
+    cites: [tr10]
 alignment:
   gaps:
     - registry: external
@@ -37,7 +41,7 @@ alignment:
 
 - **Who.** R.M. Peterman and B. Dorner, under contract to the Cohen Commission (title page; p. 76).[^tr10]
 - **When.** February 2011. An objective added after the contracts began asked for series by 1 November 2010 for ESSA Technologies, which held contract 6 on cumulative effects (p. 76).[^tr10]
-- **What.** 64 sockeye populations from BC, Washington and Alaska (p. 14). Many series start in brood year 1950 and end in 2004 (p. 15). The statement of work asks for the last decade of data to be added to the Fraser and the non-Fraser parts of the Dorner et al. 2008 set (p. 77).[^tr10]
+- **What.** 64 sockeye populations from BC, Washington and Alaska (p. 14). Many series start in brood year 1950 and end in 2004 (p. 15). The statement of work asks for the last decade of data to be added to the Fraser and the non-Fraser parts of the Dorner et al. 2008 set (p. 77). The report builds on the June 2010 PSC workshop and adds more sockeye populations to the data set analysed there (p. 11).[^tr10] ESSA reused the series in TR6 (see that card).
 - **Providers.** WDFW (stock 1), the Pacific Salmon Commission (Fraser stocks 2–20), and DFO and ADF&G staff, named by stock (p. 17, Table 1 note 2).[^tr10]
 - **Practices.** The authors checked the data they were sent and asked the original compilers what the spreadsheets meant, because adequate metadata were missing (p. 16). They recommend database systems, QA/QC and documented metadata (p. 67).[^tr10]
 - **Where held.** The report PDF; the copy used here is in the Library and Archives Canada web archive. The report states no data deposit.[^tr10]
