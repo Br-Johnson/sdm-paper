@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Appendix 1"
-description: "Citation check of Appendix 1: 52 supported, 9 partly supported, 7 not checked, 4 not supported."
+description: "Citation check of Appendix 1: 52 supported, 10 partly supported, 7 not checked, 4 not supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -157,6 +157,9 @@ sources:
   - id: rd-alliance-org-groups-salmon-research-and-monit-2
     resource: "https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/"
     title: "Web page linked from the manuscript: rd-alliance.org/groups/salmon-research-and-monitoring-ig/"
+  - id: salmon-data-mobilization-github-io-salmon-data-s
+    resource: "https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/"
+    title: "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-data-standards-workshop/"
   - id: pnamp-org-event-workshop-fishing-for-clarity-kno
     resource: "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/"
     title: "Web page linked from the manuscript: pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizat"
@@ -271,6 +274,7 @@ How the claims in Appendix 1 (appendices/appendix-1-real-world-examples.qmd), ch
 * **A1-6.5a, not checked.** The paper says: "Treat dataset publication milestones (for example, DOI assignment, metadata completion, and versioned release) as reportable scholarly outputs in project and performance reporting.". Note: a recommendation with no linked source
 * **A1-6.5b, not checked.** The paper says: "Encourage teams to include dataset DOIs in CVs, annual reports, and program dashboards alongside article outputs.". Note: a recommendation with no linked source
 * **A1-7.1a, supported.** The paper says: "Research Data Alliance's Salmon Research and Monitoring Interest Group". Linked page, page title after redirect (302) to the group's member list: "Salmon Research and Monitoring IG Members".[^rd-alliance-org-groups-salmon-research-and-monit-2] Note: Note: the link redirects to the group's member list page.
+* **A1-7.1b, partly supported.** The paper says: "Research Data Alliance Salmon Ontology Development Working Group is developing open materials for a two-day Salmon Data Integration Workshop". Linked page, workshop home page: "This lesson is in the pre-alpha phase, which means that it is in early development ... over two days ... Day 1 introduces data description, packaging, and a test catalog publication demonstration. Day 2 explores controlled vocabularies, ontology models".[^salmon-data-mobilization-github-io-salmon-data-s] Note: Added in commit 69d2f01. The two days match. The page names its dataset 'fraser-coho-workshop' but does not say that the data come from Fisheries and Oceans Canada. The working-group link (https://www.rd-alliance.org/groups/salmon-ontology-development/) redirects to the group's members page. Fix: call it the Salmon Data Standards Workshop, or rename the lesson.
 * **A1-7.2a, supported.** The paper says: "Workshop at the 2025 annual meeting of the Washington-British Columbia Chapter of the American Fisheries Society: 'Fishing for Clarity ...'". Linked page, PNAMP event page: "AFS Washington-British Columbia Chapter Meeting Vancouver BC March 10, 2025".[^pnamp-org-event-workshop-fishing-for-clarity-kno]
 * **A1-7.3a, supported.** The paper says: "The Salmon Prize". Linked page, home page: "The Salmon Prize project is a race to discover, predict and conserve Pacific Salmon returns".[^salmonprize-com]
 * **A1-7.3b, supported.** The paper says: "Kaggle Fish Aging Challenge". Linked page, page title: "SmartDots AI Challenge: Can Your Algorithm Read Fish Ages".[^kaggle-com-competitions-smart-dots-ai-challenge] Note: Note: the competition's own title is 'SmartDots AI Challenge: Can Your Algorithm Read Fish Ages'.
@@ -341,6 +345,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`npafc-org-wp-content-uploads-public-documents-bu`](https://www.npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf) | fetch (HTTP 200) | yes | Bulletin 7 article 1 PDF (003_IYS.pdf): reference-list entry for the IYS High Seas Expeditions dataset (Version v4) … | “\[Data set\]. N. Pac. Anadr. Fish Comm. https://doi.org/10.21966/81jn-6p63” |
 | [`doi-org-10-5281-zenodo-15625993`](https://doi.org/10.5281/zenodo.15625993) | fetch (HTTP 200) | yes | Crossref reference list of 10.1139/cjfas-2024-0387 (ref9); description of the current Zenodo version (record 19959144) |  |
 | [`rd-alliance-org-groups-salmon-research-and-monit-2`](https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/) | fetch (HTTP 200) | yes | page title after redirect (302) to the group's member list | “Salmon Research and Monitoring IG Members” |
+| [`salmon-data-mobilization-github-io-salmon-data-s`](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) | fetch (HTTP 200) | yes | workshop home page | “This lesson is in the pre-alpha phase, which means that it is in early development ... over two days ... Day 1 introduces data description, packaging, and a test catalog publication demonstration. Day 2 explores controlled vocabularies, ontology models” |
 | [`pnamp-org-event-workshop-fishing-for-clarity-kno`](https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/) | fetch (HTTP 200) | yes | PNAMP event page | “AFS Washington-British Columbia Chapter Meeting Vancouver BC March 10, 2025” |
 | [`salmonprize-com`](https://salmonprize.com/) | fetch (HTTP 200) | yes | home page | “The Salmon Prize project is a race to discover, predict and conserve Pacific Salmon returns” |
 | [`kaggle-com-competitions-smart-dots-ai-challenge`](https://www.kaggle.com/competitions/smart-dots-ai-challenge-can-your-algorithm-read-fish-ages) | fetch (HTTP 200) | yes | page title | “SmartDots AI Challenge: Can Your Algorithm Read Fish Ages” |
@@ -404,6 +409,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^npafc-org-wp-content-uploads-public-documents-bu]: Web page, https://www.npafc.org/wp-content/uploads/Public-Documents/Bulletin-7/003_IYS.pdf. Checked at: Bulletin 7 article 1 PDF (003_IYS.pdf): reference-list entry for the IYS High Seas Expeditions dataset (Version v4), cited author-year in the Results.
 [^doi-org-10-5281-zenodo-15625993]: Web page, https://doi.org/10.5281/zenodo.15625993. Checked at: Crossref reference list of 10.1139/cjfas-2024-0387 (ref9); description of the current Zenodo version (record 19959144).
 [^rd-alliance-org-groups-salmon-research-and-monit-2]: Web page, https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/. Checked at: page title after redirect (302) to the group's member list.
+[^salmon-data-mobilization-github-io-salmon-data-s]: Web page, https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/. Checked at: workshop home page.
 [^pnamp-org-event-workshop-fishing-for-clarity-kno]: Web page, https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/. Checked at: PNAMP event page.
 [^salmonprize-com]: Web page, https://salmonprize.com/. Checked at: home page.
 [^kaggle-com-competitions-smart-dots-ai-challenge]: Web page, https://www.kaggle.com/competitions/smart-dots-ai-challenge-can-your-algorithm-read-fish-ages. Checked at: page title.

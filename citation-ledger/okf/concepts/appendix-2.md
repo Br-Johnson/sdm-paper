@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "Citation check: Appendix 2"
-description: "Citation check of Appendix 2: 20 supported, 1 not supported."
+description: "Citation check of Appendix 2: 23 supported, 1 not supported, 1 partly supported."
 status: draft
 context: data-informatics
 tags: [sdm-paper, citation-check]
@@ -18,9 +18,9 @@ sources:
   - id: doi-org-10-1038-sdata-2016-18
     resource: "https://doi.org/10.1038/sdata.2016.18"
     title: "Web page linked from the manuscript: doi.org/10.1038/sdata.2016.18"
-  - id: doi-org-10-5334-dsj-2019-031
-    resource: "https://doi.org/10.5334/dsj-2019-031"
-    title: "Web page linked from the manuscript: doi.org/10.5334/dsj-2019-031"
+  - id: doi-org-10-5334-dsj-2020-043
+    resource: "https://doi.org/10.5334/dsj-2020-043"
+    title: "Web page linked from the manuscript: doi.org/10.5334/dsj-2020-043"
   - id: dmptool-org-public-templates-page-all
     resource: "https://dmptool.org/public_templates?page=ALL"
     title: "Web page linked from the manuscript: dmptool.org/public_templates?page=ALL"
@@ -72,6 +72,18 @@ sources:
   - id: interaction-design-org-literature-topics-user-ce
     resource: "https://www.interaction-design.org/literature/topics/user-centered-design"
     title: "Web page linked from the manuscript: interaction-design.org/literature/topics/user-centered-design"
+  - id: salmon-data-mobilization-github-io-salmon-domain
+    resource: "https://salmon-data-mobilization.github.io/salmon-domain-ontology/"
+    title: "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-domain-ontology/"
+  - id: github-com-salmon-data-mobilization-smn-data-pkg
+    resource: "https://github.com/salmon-data-mobilization/smn-data-pkg"
+    title: "Web page linked from the manuscript: github.com/salmon-data-mobilization/smn-data-pkg"
+  - id: salmon-data-mobilization-github-io-metasalmon
+    resource: "https://salmon-data-mobilization.github.io/metasalmon/"
+    title: "Web page linked from the manuscript: salmon-data-mobilization.github.io/metasalmon/"
+  - id: salmon-data-mobilization-github-io-salmon-data-s
+    resource: "https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/"
+    title: "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-data-standards-workshop/"
 alignment:
   gaps:
     - registry: external
@@ -90,7 +102,7 @@ How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), check
 * **A2-01, supported.** The paper says: "FAIR Data Principles". Linked page, page title (after redirects): "FAIR | GO FAIR Foundation".[^go-fair-org-fair-principles] Note: Note: update the link to https://www.gofair.foundation/fair-principles.
 * **A2-02, not supported.** The paper says: "CARE Principles for Indigenous Data Governance". Linked page, page title (after redirects): "We couldn't find the page you were looking for.".[^gida-global-org-care] Note: Fix: link https://www.gida-global.org/careprinciples (200, 'The CARE Principles for Indigenous Data Governance').
 * **A2-03, supported.** The paper says: "FAIR Guiding Principles [@wilkinson2016]". Linked page, page title (after redirects): "The FAIR Guiding Principles for scientific data management and stewardship".[^doi-org-10-1038-sdata-2016-18]
-* **A2-04, supported.** The paper says: "Indigenous Data Governance [@carroll2019]". Linked page, page title (after redirects): "Indigenous Data Governance: Strategies from United States Native Nations".[^doi-org-10-5334-dsj-2019-031]
+* **A2-04, supported.** The paper says: "Indigenous Data Governance [@carroll2020]". Linked page, page title (after redirects): "The CARE Principles for Indigenous Data Governance".[^doi-org-10-5334-dsj-2020-043] Note: Changed in commit f87714e from Carroll et al. (2019) to Carroll et al. (2020). Optional: make the link text 'CARE Principles for Indigenous Data Governance', the paper's title.
 * **A2-05, supported.** The paper says: "DMPTool templates". Linked page, page title (after redirects): "DMP Templates ... Funder Requirements".[^dmptool-org-public-templates-page-all]
 * **A2-06, supported.** The paper says: "DACI (driver, approver, contributors, informed) decision framework". Linked page, page title (after redirects): "DACI: A Decision-Making Framework".[^atlassian-com-team-playbook-plays-daci]
 * **A2-07, supported.** The paper says: "ISO geospatial metadata overview (Federal Geographic Data Committee)". Linked page, page title (after redirects): "ISO Geospatial Metadata Standards — Federal Geographic Data Committee".[^fgdc-gov-metadata-iso-standards]
@@ -108,6 +120,10 @@ How the claims in Appendix 2 (appendices/appendix-2-training-roadmap.qmd), check
 * **A2-19, supported.** The paper says: "Research Data Alliance Salmon Research and Monitoring Interest Group". Linked page, page title (after redirects): "Salmon Research and Monitoring IG Members".[^rd-alliance-org-groups-salmon-research-and-monit-2] Note: Note: redirects (302) to the group's member list.
 * **A2-20, supported.** The paper says: "Pacific Northwest Aquatic Monitoring Partnership and American Fisheries Society 'Fishing for Clarity' workshop". Linked page, page title (after redirects): "WA-BC AFS Workshop - Fishing for Clarity: Knowledge Modeling to Support Cross-Organizational Collaboration".[^pnamp-org-event-workshop-fishing-for-clarity-kno]
 * **A2-21, supported.** The paper says: "User-centered design reference (Interaction Design Foundation)". Linked page, page title (after redirects): "What is User Centered Design (UCD)? — updated 2026 | IxDF".[^interaction-design-org-literature-topics-user-ce] Note: Note: update the link to https://ixdf.org/literature/topics/user-centered-design.
+* **A2-22, supported.** The paper says: "Salmon Domain Ontology". Linked page, ontology documentation page (WIDOCO), version 0.0.3: "Salmon Domain Ontology: Overview".[^salmon-data-mobilization-github-io-salmon-domain] Note: Added in commit 69d2f01.
+* **A2-23, supported.** The paper says: "Salmon Data Package specification". Linked page, repository description: "A salmon data specific profile of the Frictionless Data Package specification".[^github-com-salmon-data-mobilization-smn-data-pkg] Note: Added in commit 69d2f01.
+* **A2-24, supported.** The paper says: "metasalmon R package". Linked page, page title: "metasalmon: Salmon Data Package Utilities".[^salmon-data-mobilization-github-io-metasalmon] Note: Added in commit 69d2f01.
+* **A2-25, partly supported.** The paper says: "Salmon Data Integration Workshop materials". Linked page, page title: "Salmon Data Standards Workshop: Summary and Setup".[^salmon-data-mobilization-github-io-salmon-data-s] Note: Added in commit 69d2f01. Fix: make the link text 'Salmon Data Standards Workshop materials', as in A1-7.1b.
 
 ## Citation ledger
 
@@ -118,7 +134,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`go-fair-org-fair-principles`](https://www.go-fair.org/fair-principles/) | fetch (HTTP 200) | yes | page title (after redirects) | “FAIR \| GO FAIR Foundation” |
 | [`gida-global-org-care`](https://www.gida-global.org/care) | unresolved |  |  |  |
 | [`doi-org-10-1038-sdata-2016-18`](https://doi.org/10.1038/sdata.2016.18) | CrossRef | yes | page title (after redirects) | “The FAIR Guiding Principles for scientific data management and stewardship” |
-| [`doi-org-10-5334-dsj-2019-031`](https://doi.org/10.5334/dsj-2019-031) | CrossRef | yes | page title (after redirects) | “Indigenous Data Governance: Strategies from United States Native Nations” |
+| [`doi-org-10-5334-dsj-2020-043`](https://doi.org/10.5334/dsj-2020-043) | CrossRef | yes | page title (after redirects) | “The CARE Principles for Indigenous Data Governance” |
 | [`dmptool-org-public-templates-page-all`](https://dmptool.org/public_templates?page=ALL) | fetch (HTTP 200) | yes | page title (after redirects) | “DMP Templates ... Funder Requirements” |
 | [`atlassian-com-team-playbook-plays-daci`](https://www.atlassian.com/team-playbook/plays/daci) | fetch (HTTP 200) | yes | page title (after redirects) | “DACI: A Decision-Making Framework” |
 | [`fgdc-gov-metadata-iso-standards`](https://www.fgdc.gov/metadata/iso-standards) | fetch (HTTP 200) | yes | page title (after redirects) | “ISO Geospatial Metadata Standards — Federal Geographic Data Committee” |
@@ -136,11 +152,15 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 | [`rd-alliance-org-groups-salmon-research-and-monit-2`](https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/) | fetch (HTTP 200) | yes | page title (after redirects) | “Salmon Research and Monitoring IG Members” |
 | [`pnamp-org-event-workshop-fishing-for-clarity-kno`](https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/) | fetch (HTTP 200) | yes | page title (after redirects) | “WA-BC AFS Workshop - Fishing for Clarity: Knowledge Modeling to Support Cross-Organizational Collaboration” |
 | [`interaction-design-org-literature-topics-user-ce`](https://www.interaction-design.org/literature/topics/user-centered-design) | fetch (HTTP 200) | yes | page title (after redirects) | “What is User Centered Design (UCD)? — updated 2026 \| IxDF” |
+| [`salmon-data-mobilization-github-io-salmon-domain`](https://salmon-data-mobilization.github.io/salmon-domain-ontology/) | fetch (HTTP 200) | yes | ontology documentation page (WIDOCO), version 0.0.3 | “Salmon Domain Ontology: Overview” |
+| [`github-com-salmon-data-mobilization-smn-data-pkg`](https://github.com/salmon-data-mobilization/smn-data-pkg) | fetch (HTTP 200) | yes | repository description | “A salmon data specific profile of the Frictionless Data Package specification” |
+| [`salmon-data-mobilization-github-io-metasalmon`](https://salmon-data-mobilization.github.io/metasalmon/) | fetch (HTTP 200) | yes | page title | “metasalmon: Salmon Data Package Utilities” |
+| [`salmon-data-mobilization-github-io-salmon-data-s`](https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/) | fetch (HTTP 200) | yes | page title | “Salmon Data Standards Workshop: Summary and Setup” |
 
 [^go-fair-org-fair-principles]: Web page, https://www.go-fair.org/fair-principles/. Checked at: page title (after redirects).
 [^gida-global-org-care]: Web page, https://www.gida-global.org/care. Checked at: page title (after redirects).
 [^doi-org-10-1038-sdata-2016-18]: Web page, https://doi.org/10.1038/sdata.2016.18. Checked at: page title (after redirects).
-[^doi-org-10-5334-dsj-2019-031]: Web page, https://doi.org/10.5334/dsj-2019-031. Checked at: page title (after redirects).
+[^doi-org-10-5334-dsj-2020-043]: Web page, https://doi.org/10.5334/dsj-2020-043. Checked at: page title (after redirects).
 [^dmptool-org-public-templates-page-all]: Web page, https://dmptool.org/public_templates?page=ALL. Checked at: page title (after redirects).
 [^atlassian-com-team-playbook-plays-daci]: Web page, https://www.atlassian.com/team-playbook/plays/daci. Checked at: page title (after redirects).
 [^fgdc-gov-metadata-iso-standards]: Web page, https://www.fgdc.gov/metadata/iso-standards. Checked at: page title (after redirects).
@@ -158,3 +178,7 @@ Checked on 2026-12-10 by claude-code/2026-12-10. Tool-resolved, not human-verifi
 [^rd-alliance-org-groups-salmon-research-and-monit-2]: Web page, https://www.rd-alliance.org/groups/salmon-research-and-monitoring-ig/. Checked at: page title (after redirects).
 [^pnamp-org-event-workshop-fishing-for-clarity-kno]: Web page, https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/. Checked at: page title (after redirects).
 [^interaction-design-org-literature-topics-user-ce]: Web page, https://www.interaction-design.org/literature/topics/user-centered-design. Checked at: page title (after redirects).
+[^salmon-data-mobilization-github-io-salmon-domain]: Web page, https://salmon-data-mobilization.github.io/salmon-domain-ontology/. Checked at: ontology documentation page (WIDOCO), version 0.0.3.
+[^github-com-salmon-data-mobilization-smn-data-pkg]: Web page, https://github.com/salmon-data-mobilization/smn-data-pkg. Checked at: repository description.
+[^salmon-data-mobilization-github-io-metasalmon]: Web page, https://salmon-data-mobilization.github.io/metasalmon/. Checked at: page title.
+[^salmon-data-mobilization-github-io-salmon-data-s]: Web page, https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/. Checked at: page title.

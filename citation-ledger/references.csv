@@ -4,7 +4,7 @@ johnson2024,yes,article-journal,10.23849/npafcb7/6a4ddpde4,crossref,yes,,volume 
 wittrock2019,no,article-journal,10.1139/facets-2019-0015,crossref,yes,,,,
 marmorek2011,yes,report,,,,500,,full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read,The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF
 wilkinson2016,yes,article-journal,10.1038/sdata.2016.18,crossref,yes,,,full text (JATS XML),
-carroll2019,yes,article-journal,10.5334/dsj-2019-031,crossref,yes,,,full text (JATS XML),
+carroll2019,no,article-journal,10.5334/dsj-2019-031,crossref,yes,,,full text (JATS XML),No longer cited: commits 6ce55e0 and f87714e replaced it with Carroll et al. (2020). The entry can stay in references.bib; uncited entries do not print.
 jennings2023a,yes,article-journal,10.1038/s41559-023-02161-2,crossref,yes,,,Nature page text (may be partial),
 ween2013,yes,article-journal,10.3390/su5020478,crossref,yes,,,full text (MDPI PDF),
 eartheconomics2021,yes,report,,,,200,,full text (PSC PDF),The URL is a fragile PSC 'preview_files' address with a hash. Use a stable report page if PSC has one.
@@ -17,13 +17,14 @@ diack2024,yes,article-journal,10.23849/npafcb7/x3rlpo23a,crossref,yes,,volume in
 plotkin2014,yes,book,10.1016/c2012-0-07057-3,crossref,yes,,,not obtained (book),Minor: check the imprint (Morgan Kaufmann) and the book's subtitle.
 cousijn2018,no,article-journal,10.1038/sdata.2018.259,crossref,yes,,page missing in bib (registry '180259'),,"Not cited. Page (article number) missing. Fits Table 1, Practice 6 ('Encourage dataset citation')."
 roche2020,yes,article-journal,10.1139/facets-2020-0008,crossref,yes,,,full text (Zenodo author copy),Capitalize the first word after the colon: 'A federal Canadian perspective'.
+evans2004,yes,book,,openlibrary,,200,,"not read (closed book); checked against the author's free Domain-Driven Design Reference (2015, CC BY 4.0), which summarizes the book's patterns","No change needed. Title, author, publisher and ISBN match the Open Library record for ISBN 978-0-321-12521-7 (that record's 2008 date is a later printing)."
 environm2007,yes,book,10.17226/12017,crossref,yes,,,pp. 41–42 read as page images in the free Read Online edition; the rest not read,
 peng2018,yes,article-journal,10.5334/dsj-2018-015,crossref,yes,,,full text (JATS XML),
 volk2014,yes,article-journal,10.1007/s00267-014-0258-2,crossref,yes,,,full text (the PDF that Brett saved); Springer blocks scripts,
 noaadatagovernancecommittee2024,no,article-journal,,,,403,,,Not cited; Appendix 1 links the handbook by URL instead.
 ward_surveyjoin_2025,yes,(none),10.1101/2025.03.14.643022,crossref,yes,,,published PeerJ version (JATS XML); the cited bioRxiv page blocks scripts,"Cites the bioRxiv preprint, but the paper is published. Cite: Ward, E. J., English, P. A., Rooper, C. N., Ferriss, B. E., Whitmire, C. E., Wetzel, C. R., Barnett, L. A. K., Anderson, S. C., Thorson, J. T., Johnson, K. F., Indivero, J., & Markowitz, E. H. (2025). surveyjoin: A standardized database of scientific trawl surveys in the Northeast Pacific Ocean. PeerJ, 13, e19964. https://doi.org/10.7717/peerj.19964"
 noauthor_fraser_2025,yes,(none),,,,202,,not read: the built-in browser refused tool access to psc1.shinyapps.io,
-carroll2020,yes,article-journal,10.5334/dsj-2020-043,crossref,yes,,page missing in bib (registry '43'),full text (journal galley),"Add the article number: Data Science Journal, 19, Article 43."
+carroll2020,yes,article-journal,10.5334/dsj-2020-043,crossref,yes,,page missing in bib (registry '43'),"full text (journal page, fetched again on 2026-12-10; the earlier private copy was a listing page)","Add the article number: Data Science Journal, 19, Article 43."
 montenegro2019,yes,article-journal,10.1108/jd-08-2018-0124,crossref,yes,,title differs: bib 'Subverting the universality of metadata standards' vs registry 'Subverting the universality of metadata standards: The TK labels as a tool to promote Indigenous data sovereignty',full text (the PDF that Brett saved); Emerald blocks scripts,Title lacks its subtitle: add ': The TK labels as a tool to promote Indigenous data sovereignty'.
 LocalContexts2025,yes,webpage,,,,200,,full text (web page),
 metasalmon,no,webpage,,,,200,,,

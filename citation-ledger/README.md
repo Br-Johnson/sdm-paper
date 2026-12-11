@@ -1,10 +1,10 @@
 # Citation ledger
 
-This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit 5d7d9c8, which applied nine of the fixes below. An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
+This folder records a claim-by-claim check of the manuscript's citations: the main text, Table 1, Box 1 and the appendices. Each claim was checked against the passage in its source that supports it. The check ran on 2026-12-10 against commit d0ab986. The quotes were checked again against commit 5d7d9c8, which applied nine of the fixes below. On 2026-12-10 the ledger was synced again with commits 116fb37, 6ce55e0, f87714e and 69d2f01, and with three sentences from the dataset-lineage session that Brett accepted. An agent resolved the sources and wrote the verdicts, and no person has checked them yet. A person should review every verdict other than "supported" before acting on it.
 
 ## Files
 
-- `claims.csv`: one row for each cited claim in the main text (C01–C42) and for each uncited claim that needs a source (U01–U13). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
+- `claims.csv`: one row for each cited claim in the main text (C01–C46; C36 and C37 left the text in commit 116fb37) and for each uncited claim that needs a source (U01–U13; U10 left the text in commit 116fb37). Each row gives the section, the exact manuscript text, the citation keys, the verdict and the proposed fix.
 - `evidence.csv`: the supporting passage for each claim and key (25 words or fewer), with its page or section and how much of the source was read.
 - `appendix-claims.csv`: the Table 1 claims (T1-…) and the Appendix 1–2 claims (A1-…, A2-…), each checked against the page it links.
 - `references.csv`: one row for each `references.bib` entry. It gives whether the entry is cited, its DOI and registry record, metadata that differs from the registry, how much of the source was read, and the APA problem with its fix. `reference-check.json` is the raw registry output.
@@ -28,14 +28,14 @@ This folder records a claim-by-claim check of the manuscript's citations: the ma
 
 | Claims | Supported | Partly supported | Not supported | Not checked | Needs a citation |
 |---|---|---|---|---|---|
-| Main text, cited (C01–C43, and U11 since commit 77477c0) | 41 | 0 | 0 | 3 | – |
-| Main text, uncited (the other 12 U rows) | – | – | – | – | 12 |
-| Table 1 (15) | 15 | 0 | 0 | 0 | – |
-| Appendix 1 (70) | 50 | 9 | 4 | 7 | – |
-| Appendix 2 (21) | 20 | 0 | 1 | 0 | – |
+| Main text, cited (44 C rows, and U11 since commit 77477c0) | 42 | 0 | 0 | 3 | – |
+| Main text, uncited (the other 11 U rows) | – | – | – | – | 11 |
+| Table 1 (17) | 17 | 0 | 0 | 0 | – |
+| Appendix 1 (71) | 50 | 10 | 4 | 7 | – |
+| Appendix 2 (25) | 23 | 1 | 1 | 0 | – |
 
-- All 162 manuscript quotes occur in the current text (1 differs only in punctuation).
-- All 164 quoted source passages occur in the cached source texts (21 only after punctuation and spacing are normalized).
+- All 169 manuscript quotes occur in the current text (1 differs only in punctuation).
+- All 172 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
 - `ledger_check.py --from-card` passes 7 cards and fails 2 (Appendix 1 and Appendix 2). The failures are 9 sources that have no passage to quote:
@@ -53,6 +53,7 @@ The agent could not read every source. Each row says what was read and what you 
 | Jennings et al. 2023 | The Nature page, which may be partial. Closed. | C24 | Nothing: on 2026-12-10 Brett chose to fix C24 with Carroll et al. 2020 instead of getting this PDF. |
 | Price and Moore 2026 | Abstract only. Closed at the publisher. | C01 (other sources support it) | Low priority: save the PDF as `price_moore_2026_policy_to_practice.pdf`. |
 | Plotkin 2014 | Not read (a book) | C29, C39 | Give the agent the pages from a library copy, or replace the book (problem 14). |
+| Evans 2004 | Not read (a book). Checked against the author's free *Domain-Driven Design Reference* (2015), which summarizes the book's patterns. | C46 | Nothing: the summary supports the claim. |
 | Groot and Margolis 1991 | Title only (a book) | C19 | Low risk: accept it, or give the pages. |
 | ISO 9241-210:2019 | Title only (a paywalled standard) | C42 | Accept it, or make it an in-text URL (see the reference limit). |
 | NRC 2007 | Pages 41–42 only, as page images | C29 | Nothing: these pages hold the definition that C29 adapts. |
@@ -81,7 +82,7 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 ## Critical: the reference limit
 
-*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). The manuscript cites 39: 36 in the main text and 3 only in Appendix 1. Each fix below that adds a reference therefore needs a swap or a removal. These options keep the count the same:
+*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). The manuscript cites 39: 36 in the main text and 3 only in Appendix 1. (Commit 6ce55e0 added Evans 2004, and Carroll et al. 2019 is no longer cited, so the count did not change.) The main text, from the Introduction to the end of the Discussion, has about 4,400 words by a rough count that includes Box 1 and leaves out the tables and the in-text citations. The recommended maximum is 4,500. Each fix below that adds a reference therefore needs a swap or a removal. These options keep the count the same:
 
 - **Swaps.** Replace a web page with a peer-reviewed source in the same place: Lin et al. 2020 (TRUST) for `coretrustseal_2022_requirements`, O'Brien et al. 2024 for `LocalContexts2025`, and Mons et al. 2017 for `gofair_a12_auth`.
 - **Removals.** Change these web pages and standards to in-text URLs: `streamnet_cap_about` or `streamnet_funding` (they are in the same sentence), `iso9241_210_2019` and `streamnet_des_2024_1` (both only in Appendix 1), and `noauthor_fraser_2025`.
@@ -102,18 +103,22 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 4. **C40 (Discussion).** Now the Data Strategy Roadmap sentence [@roche2020], which the source supports (PDF pp. 13–14).
 5. **C13 (Challenge 3).** The claim that no plan existed is gone. TR10 Recommendation 2 supports the rest (pp. 4, 66).
 6. **C31.** "and cultural" is gone.
-7. **C34.** The citations now sit after "metadata fields", so the user-roles part reads as the authors' recommendation. Montenegro, now read in full, supports the metadata part: TK Labels are digital tags added as metadata (p. 739).
-   - Optional: Montenegro also describes the Mukurtu CMS, which lets communities "define privacy settings and levels of access" by cultural protocol (p. 731). Cite it after "user roles" if you want a source there.
+7. **C34.** Since commit 116fb37 the citations follow "documenting consent constraints and access levels in metadata". Montenegro, read in full, supports both parts: TK Labels are digital tags added as metadata (p. 739), and the Mukurtu CMS lets communities set privacy settings and levels of access (p. 731).
 8. **C27.** "adaptive" and the Marmorek citation are gone.
 9. **C26.** Now "they can be implemented iteratively", as the source says (p. 2667). The trust sentence now cites Tattersall et al. too (new row C43, supported, p. 2664).
 
+**Added or changed on 2026-12-10**
+
+- **C44 (Challenge 2).** New sentence: neither the 2011 report nor the 2012 paper "points to a public copy of the 64-stock dataset". Supported: neither source has a deposit, archive or on-request statement.
+- **C45 (Challenge 3).** New sentence: Peterman and Dorner "could credit the data providers only in their acknowledgments" and a table note. Supported (Acknowledgements; the Supplemental Table S1 note).
+- **C46 (Fragmented Data Landscapes).** New sentence on bounded contexts [@evans2004], from commit 6ce55e0. Supported by the author's own summary of the book.
+- Challenge 2 now says the team rebuilt the dataset "each time requesting new or revised source series". No citation change.
+- **C29** moved to the first sentence of the Introduction (commit 116fb37). Supported: the definition sums up the NRC (2007) scope.
+
 **Wrong or missing citations**
 
-10. **C24.** CARE is cited to Carroll et al. 2019, which only announces the principles.
-    - Fix: cite [@carroll2020], which is already in the bib, with [@jennings2023a]. Brett approved this fix on 2026-12-10. It keeps the reference count the same, because Appendix 2 still cites Carroll et al. 2019 and the main text already cites Carroll et al. 2020.
-11. **C37 (Discussion).** Text: "as noted by reports to the Cohen Commission".
-    - Problem: Marmorek et al. 2011, now read in full, support the claim (p. 15 and the Executive Summary). But "reports" is plural, and only one report is cited.
-    - Fix: add [@peterman2011] (Cohen Commission Technical Report 10, p. 67), or write "a report".
+10. **C24.** Fixed in commit 6ce55e0: CARE now cites [@carroll2020; @jennings2023a]. Commit f87714e moved Appendix 2 to Carroll et al. 2020 too, so Carroll et al. 2019 is no longer cited.
+11. **C37 (Discussion).** Closed: commit 116fb37 removed the paragraph.
 12. **Uncited factual claims.** These fixes use sources that are already in the bib:
     - U01: [@diack2024], p. 63;
     - U03: [@peterman2011], p. 16;
@@ -124,10 +129,9 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
     - U06: "the original data contributors often lacked incentives…". TR10 does not say this. Gomes et al. 2022 (read in full) supports only the closing clause, "conditions that persist in many data environments today". Present the first part as the authors' view, or find a source for it;
     - U08: "largely funded through project-based grants". Mons 2020 could fit;
     - U09: "landslides caused by deforestation". No candidate was found;
-    - U10: "often not accounted for". TR10 p. 67 shows the effort in one case;
     - U12: "diffuse and undervalued". Gomes et al. 2022, Hampton et al. 2017 or Mons 2018 could fit.
 
-    U04 is general knowledge, so a citation is optional. U13, the DataCite audit, is the authors' own analysis, and its figures match the repository data. U11 is done: commit 77477c0 cites Ward et al. and drops the other examples.
+    U04 is general knowledge, so a citation is optional. U13, the DataCite audit, is the authors' own analysis, and its figures match the repository data. U11 is done: commit 77477c0 cites Ward et al. and drops the other examples. U10 left the text in commit 116fb37.
 13. **Data Availability and Code Availability.** Both say that the data and code are "included in this repository" but give no URL or DOI, so a reader of the article cannot find them. The journal asks authors to "indicate how they may be accessed" (General Instructions, "Data Availability").
     - Fix: archive a release (for example, on Zenodo) and cite it. This adds one reference.
 14. **C39.** Plotkin 2014 (not read), a book about corporate data governance, supports "the emergence of the data steward as a professional role".
@@ -153,7 +157,9 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
     - A1-2.1a (the OBIS dataset);
     - A1-2.3a (DFO hosting guidance);
     - A1-4.1a (the PSF submission form);
-    - A1-6.4c (the concept DOI against version 3).
+    - A1-6.4c (the concept DOI against version 3);
+    - A1-7.1b and A2-25: the workshop page is titled "Salmon Data Standards Workshop", not "Salmon Data Integration Workshop". Use the page's name in both places, or rename the lesson;
+    - A2-04 (optional): make the link text "CARE Principles for Indigenous Data Governance", the title of Carroll et al. 2020.
 
 **Metadata and APA 7** (details in `references.csv`)
 
@@ -174,7 +180,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 23. **Fragile URLs:**
     - the Marmorek URL returns HTTP 500, and Peterman and Dorner 2011 points to a third-party copy. Library and Archives Canada keeps both reports, and `references.csv` gives the URLs;
     - Earth Economics points to a PSC "preview_files" address.
-24. **Uncited bib entries.** 12 entries in `references.bib` are not cited, so they do not render. Some fit a gap, but each one costs a reference slot:
+24. **Uncited bib entries.** 13 entries in `references.bib` are not cited (Carroll et al. 2019 joined them in commit f87714e), so they do not render. Some fit a gap, but each one costs a reference slot:
     - `fnigc_ocap_2022`: the CARE sentence;
     - `data_citation_synthesis_group_2014_jddcp` and `cousijn2018`: Table 1, "Encourage dataset citation".
 

@@ -223,10 +223,7 @@
   },
   {
    "key": "carroll2019",
-   "cited_in": [
-    "index.qmd",
-    "appendices/appendix-2-training-roadmap.qmd"
-   ],
+   "cited_in": [],
    "bib_type": "article-journal",
    "doi": "10.5334/dsj-2019-031",
    "url": "http://dx.doi.org/10.5334/dsj-2019-031",
@@ -1555,6 +1552,25 @@
    "mismatches": [],
    "url_status": 200,
    "url_final": "https://www.streamnet.org/about/funding/"
+  },
+  {
+   "key": "evans2004",
+   "cited_in": [
+    "index.qmd"
+   ],
+   "bib_type": "book",
+   "doi": null,
+   "url": "https://openlibrary.org/isbn/9780321125217",
+   "registry": {
+    "registry": "openlibrary",
+    "title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+    "publisher": "Addison-Wesley",
+    "isbn_13": "9780321125217"
+   },
+   "mismatches": [],
+   "url_status": 200,
+   "url_final": "https://openlibrary.org/books/OL51275329M",
+   "note": "added by hand on 2026-12-10 from the Open Library ISBN record"
   }
  ]
 }

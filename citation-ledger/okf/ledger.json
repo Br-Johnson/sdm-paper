@@ -164,6 +164,79 @@
    "note": ""
   },
   {
+   "source_id": "environm2007",
+   "resource": "https://doi.org/10.17226/12017",
+   "citation": "National Research Council (2007). Environmental data management at NOAA: Archiving, stewardship, and access",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C29 (supported)",
+   "passages": [
+    {
+     "section_or_page": "p. 41",
+     "quote": "Data stewardship encompasses all activities that preserve and improve the information content, accessibility, and usability of data and metadata"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.17226/12017",
+   "doi": "10.17226/12017",
+   "retrieved_title": "Environmental Data Management at NOAA: Archiving, Stewardship, and Access",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "pp. 41–42 read as page images in the free Read Online edition; the rest not read",
+   "note": ""
+  },
+  {
+   "source_id": "peng2018",
+   "resource": "https://doi.org/10.5334/dsj-2018-015",
+   "citation": "Peng et al. (2018). A conceptual enterprise framework for managing scientific data stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C29 (supported)",
+   "passages": [
+    {
+     "section_or_page": "text",
+     "quote": "clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.5334/dsj-2018-015",
+   "doi": "10.5334/dsj-2018-015",
+   "retrieved_title": "A Conceptual Enterprise Framework for Managing Scientific Data Stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (JATS XML)",
+   "note": ""
+  },
+  {
+   "source_id": "plotkin2014",
+   "resource": "https://doi.org/10.1016/c2012-0-07057-3",
+   "citation": "Plotkin (2014). Data stewardship",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "introduction.md"
+   ],
+   "supports_claims": "C29 (supported)",
+   "passages": [],
+   "passage_located": false,
+   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
+   "doi": "10.1016/c2012-0-07057-3",
+   "retrieved_title": "Data Stewardship",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": false,
+   "fulltext_how": "not obtained (book)",
+   "note": "Minor: check the imprint (Morgan Kaufmann) and the book's subtitle."
+  },
+  {
    "source_id": "peterman2011",
    "resource": "https://watershedwatch.ca/wp-content/uploads/2011/07/Exh-748-Final.pdf",
    "citation": "Peterman and Dorner (2011). Fraser River sockeye production dynamics",
@@ -172,7 +245,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C04 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C13 (supported); C15 (supported)",
+   "supports_claims": "C04 (supported); C05 (supported); C07 (supported); C08 (supported); C11 (supported); C11 (supported); C44 (supported); C13 (supported); C15 (supported)",
    "passages": [
     {
      "section_or_page": "p. 67",
@@ -226,7 +299,7 @@
    "cards": [
     "case-study.md"
    ],
-   "supports_claims": "C05 (supported); C05 (supported)",
+   "supports_claims": "C05 (supported); C05 (supported); C44 (supported); C45 (supported)",
    "passages": [
     {
      "section_or_page": "Results and discussion",
@@ -235,6 +308,10 @@
     {
      "section_or_page": "Results and discussion",
      "quote": "shared causal mechanisms across Washington, B.C., southeast Alaska, and the Yakutat region of Alaska"
+    },
+    {
+     "section_or_page": "Acknowledgements",
+     "quote": "We are also grateful to the current biologists who provided these data to us"
     }
    ],
    "passage_located": true,
@@ -453,6 +530,32 @@
    "note": "Groot and Margolis are editors: use the bib editor field so APA prints '(Eds.)'; drop the Google Books URL and the note 'Pages: 602'."
   },
   {
+   "source_id": "evans2004",
+   "resource": "scope: book, Domain-driven design: Tackling complexity in the heart of software",
+   "citation": "Evans (2004). Domain-driven design: Tackling complexity in the heart of software",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C46 (supported)",
+   "passages": [
+    {
+     "section_or_page": "DDD Reference (Evans 2015, CC BY 4.0): Bounded Context, p. 2; Context Map, p. 29",
+     "quote": "Multiple models are inevitable ... Model expressions, like any other phrase, only have meaning in context ... Describe the points of contact between the models, outlining explicit translation for any communication"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://openlibrary.org/isbn/9780321125217",
+   "doi": "",
+   "retrieved_title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": false,
+   "fulltext_how": "not read (closed book); checked against the author's free Domain-Driven Design Reference (2015, CC BY 4.0), which summarizes the book's patterns",
+   "note": "No change needed. Title, author, publisher and ISBN match the Open Library record for ISBN 978-0-321-12521-7 (that record's 2008 date is a later printing)."
+  },
+  {
    "source_id": "noauthor-fraser-2025",
    "resource": "https://psc1.shinyapps.io/PSC_In_Season_Fraser/",
    "citation": "Pacific Salmon Commission (2025). Fraser River Panel data application",
@@ -590,32 +693,6 @@
    "note": ""
   },
   {
-   "source_id": "carroll2019",
-   "resource": "https://doi.org/10.5334/dsj-2019-031",
-   "citation": "Carroll et al. (2019). Indigenous data governance: Strategies from United States Native Nations",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "data-stewardship-challenge.md"
-   ],
-   "supports_claims": "C24 (supported)",
-   "passages": [
-    {
-     "section_or_page": "text",
-     "quote": "Next steps include the release of the C.A.R.E. Principles of Indigenous Data Governance"
-    }
-   ],
-   "passage_located": true,
-   "url": "http://dx.doi.org/10.5334/dsj-2019-031",
-   "doi": "10.5334/dsj-2019-031",
-   "retrieved_title": "Indigenous Data Governance: Strategies from United States Native Nations",
-   "resolution_status": "resolved",
-   "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text (JATS XML)",
-   "note": ""
-  },
-  {
    "source_id": "jennings2023a",
    "resource": "https://doi.org/10.1038/s41559-023-02161-2",
    "citation": "Jennings et al. (2023). Applying the \\textquoteleftCARE Principles for Indigenous Data Governance\\textquoteright to ecology and biodiversity research",
@@ -640,6 +717,32 @@
    "fulltext_obtained": true,
    "fulltext_how": "Nature page text (may be partial)",
    "note": ""
+  },
+  {
+   "source_id": "carroll2020",
+   "resource": "https://doi.org/10.5334/dsj-2020-043",
+   "citation": "Carroll et al. (2020). The CARE Principles for Indigenous Data Governance",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "data-stewardship-challenge.md"
+   ],
+   "supports_claims": "C24 (supported)",
+   "passages": [
+    {
+     "section_or_page": "Introduction",
+     "quote": "CARE Principles for Indigenous Data Governance ... (Collective Benefit, Authority to Control, Responsibility, and Ethics)"
+    }
+   ],
+   "passage_located": true,
+   "url": "http://dx.doi.org/10.5334/dsj-2020-043",
+   "doi": "10.5334/dsj-2020-043",
+   "retrieved_title": "The CARE Principles for Indigenous Data Governance",
+   "resolution_status": "resolved",
+   "resolution_method": "crossref record; DOI resolves",
+   "fulltext_obtained": true,
+   "fulltext_how": "full text (journal page, fetched again on 2026-12-10; the earlier private copy was a listing page)",
+   "note": "Add the article number: Data Science Journal, 19, Article 43."
   },
   {
    "source_id": "eartheconomics2021",
@@ -776,79 +879,6 @@
    "note": ""
   },
   {
-   "source_id": "environm2007",
-   "resource": "https://doi.org/10.17226/12017",
-   "citation": "National Research Council (2007). Environmental data management at NOAA: Archiving, stewardship, and access",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "coordinated-data-stewardship.md"
-   ],
-   "supports_claims": "C29 (supported)",
-   "passages": [
-    {
-     "section_or_page": "p. 41",
-     "quote": "Data stewardship encompasses all activities that preserve and improve the information content, accessibility, and usability of data and metadata"
-    }
-   ],
-   "passage_located": true,
-   "url": "http://dx.doi.org/10.17226/12017",
-   "doi": "10.17226/12017",
-   "retrieved_title": "Environmental Data Management at NOAA: Archiving, Stewardship, and Access",
-   "resolution_status": "resolved",
-   "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "pp. 41–42 read as page images in the free Read Online edition; the rest not read",
-   "note": ""
-  },
-  {
-   "source_id": "peng2018",
-   "resource": "https://doi.org/10.5334/dsj-2018-015",
-   "citation": "Peng et al. (2018). A conceptual enterprise framework for managing scientific data stewardship",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "coordinated-data-stewardship.md"
-   ],
-   "supports_claims": "C29 (supported)",
-   "passages": [
-    {
-     "section_or_page": "text",
-     "quote": "clearly identified roles and responsibilities, such as the stewardship roles in Table 3, can help institutions effectively manage their human resources"
-    }
-   ],
-   "passage_located": true,
-   "url": "http://dx.doi.org/10.5334/dsj-2018-015",
-   "doi": "10.5334/dsj-2018-015",
-   "retrieved_title": "A Conceptual Enterprise Framework for Managing Scientific Data Stewardship",
-   "resolution_status": "resolved",
-   "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text (JATS XML)",
-   "note": ""
-  },
-  {
-   "source_id": "plotkin2014",
-   "resource": "https://doi.org/10.1016/c2012-0-07057-3",
-   "citation": "Plotkin (2014). Data stewardship",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "coordinated-data-stewardship.md"
-   ],
-   "supports_claims": "C29 (supported)",
-   "passages": [],
-   "passage_located": false,
-   "url": "http://dx.doi.org/10.1016/C2012-0-07057-3",
-   "doi": "10.1016/c2012-0-07057-3",
-   "retrieved_title": "Data Stewardship",
-   "resolution_status": "resolved",
-   "resolution_method": "crossref record; DOI resolves",
-   "fulltext_obtained": false,
-   "fulltext_how": "not obtained (book)",
-   "note": "Minor: check the imprint (Morgan Kaufmann) and the book's subtitle."
-  },
-  {
    "source_id": "bull2022",
    "resource": "https://doi.org/10.1093/icesjms/fsac099",
    "citation": "Bull et al. (2022). The likely suspects framework: The need for a life cycle approach for managing Atlantic salmon (\\emphSalmo salar) stocks across multiple scales",
@@ -927,7 +957,7 @@
    "resolution_status": "resolved",
    "resolution_method": "crossref record; DOI resolves",
    "fulltext_obtained": true,
-   "fulltext_how": "full text (journal galley)",
+   "fulltext_how": "full text (journal page, fetched again on 2026-12-10; the earlier private copy was a listing page)",
    "note": "Add the article number: Data Science Journal, 19, Article 43."
   },
   {
@@ -1069,11 +1099,15 @@
    "cards": [
     "coordinated-data-stewardship.md"
    ],
-   "supports_claims": "C34 (supported)",
+   "supports_claims": "C34 (supported); C34 (supported)",
    "passages": [
     {
      "section_or_page": "p. 739",
      "quote": "The TK labels are a set of 17 digital tags (see Figure 1) that can be included as associated metadata ... As a largely educational extra-legal initiative"
+    },
+    {
+     "section_or_page": "p. 731",
+     "quote": "an open source platform that allows Indigenous communities to define privacy settings and levels of access to and circulation of their digital heritage materials"
     }
    ],
    "passage_located": true,
@@ -1147,12 +1181,8 @@
    "cards": [
     "discussion.md"
    ],
-   "supports_claims": "C36 (supported); C38 (supported)",
+   "supports_claims": "C38 (supported)",
    "passages": [
-    {
-     "section_or_page": "abstract",
-     "quote": "decreasing time trends in productivity have occurred across a large geographic area"
-    },
     {
      "section_or_page": "OpenAlex, 2026-12-10",
      "quote": "cited_by_count: 209; fwci: 8.7536; citation_normalized_percentile value: 0.98767101"
@@ -1167,32 +1197,6 @@
    "fulltext_obtained": true,
    "fulltext_how": "full text (the publisher marks it free access; read in the built-in browser); TR10 is the underlying report",
    "note": ""
-  },
-  {
-   "source_id": "marmorek2011",
-   "resource": "http://www.cohencommission.ca/",
-   "citation": "Marmorek et al. (2011). Cohen Commission Technical Report 6: Fraser River sockeye salmon: Data synthesis and cumulative impacts",
-   "checked_by": "claude-code/2026-12-10",
-   "checked_at": "2026-12-10",
-   "cards": [
-    "discussion.md"
-   ],
-   "supports_claims": "C37 (supported)",
-   "passages": [
-    {
-     "section_or_page": "Executive Summary (unnumbered page); p. 15",
-     "quote": "In some cases, major data gaps led us to the outcome that no conclusion was possible ... The first challenge is data limitations"
-    }
-   ],
-   "passage_located": true,
-   "url": "http://www.cohencommission.ca/",
-   "doi": "",
-   "retrieved_title": "",
-   "resolution_status": "resolved",
-   "resolution_method": "fetch of another copy: full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "fulltext_obtained": true,
-   "fulltext_how": "full text searched for each claim (Library and Archives Canada copy); the Executive Summary and pp. 15 and 107 read",
-   "note": "The URL is a homepage that returns HTTP 500. Use the Library and Archives Canada copy: https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/PDF/TR/PROJECT6_REPORT.PDF"
   },
   {
    "source_id": "plotkin2014",
@@ -1280,11 +1284,15 @@
    "cards": [
     "table-1.md"
    ],
-   "supports_claims": "T1-01 (supported)",
+   "supports_claims": "T1-01 (supported); T1-16 (supported)",
    "passages": [
     {
      "section_or_page": "repository description",
      "quote": "Shared salmon interoperability ontology for cross-organization data integration"
+    },
+    {
+     "section_or_page": "repository README",
+     "quote": "The Salmon Domain Ontology (smn:) provides an umbrella for connecting salmon data across organizations"
     }
    ],
    "passage_located": true,
@@ -1471,6 +1479,32 @@
    ],
    "passage_located": true,
    "url": "https://api.github.com/repos/gbif/dwc-dp",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-salmon-data-mobilization-smn-data-pkg",
+   "resource": "https://github.com/salmon-data-mobilization/smn-data-pkg",
+   "citation": "Web page linked from the manuscript: github.com/salmon-data-mobilization/smn-data-pkg",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "table-1.md"
+   ],
+   "supports_claims": "T1-17 (supported)",
+   "passages": [
+    {
+     "section_or_page": "repository description",
+     "quote": "A salmon data specific profile of the Frictionless Data Package specification"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/salmon-data-mobilization/smn-data-pkg",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
@@ -2919,6 +2953,32 @@
    "note": ""
   },
   {
+   "source_id": "salmon-data-mobilization-github-io-salmon-data-s",
+   "resource": "https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/",
+   "citation": "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-data-standards-workshop/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-1.md"
+   ],
+   "supports_claims": "A1-7.1b (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "workshop home page",
+     "quote": "This lesson is in the pre-alpha phase, which means that it is in early development ... over two days ... Day 1 introduces data description, packaging, and a test catalog publication demonstration. Day 2 explores controlled vocabularies, ontology models"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
    "source_id": "pnamp-org-event-workshop-fishing-for-clarity-kno",
    "resource": "https://pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizational-collaboration-and-data-sharing-about-salmon-escapement/",
    "citation": "Web page linked from the manuscript: pnamp.org/event/workshop-fishing-for-clarity-knowledge-modeling-to-support-cross-organizat",
@@ -3351,9 +3411,9 @@
    "note": ""
   },
   {
-   "source_id": "doi-org-10-5334-dsj-2019-031",
-   "resource": "https://doi.org/10.5334/dsj-2019-031",
-   "citation": "Web page linked from the manuscript: doi.org/10.5334/dsj-2019-031",
+   "source_id": "doi-org-10-5334-dsj-2020-043",
+   "resource": "https://doi.org/10.5334/dsj-2020-043",
+   "citation": "Web page linked from the manuscript: doi.org/10.5334/dsj-2020-043",
    "checked_by": "claude-code/2026-12-10",
    "checked_at": "2026-12-10",
    "cards": [
@@ -3363,11 +3423,11 @@
    "passages": [
     {
      "section_or_page": "page title (after redirects)",
-     "quote": "Indigenous Data Governance: Strategies from United States Native Nations"
+     "quote": "The CARE Principles for Indigenous Data Governance"
     }
    ],
    "passage_located": true,
-   "url": "https://doi.org/10.5334/dsj-2019-031",
+   "url": "https://doi.org/10.5334/dsj-2020-043",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
@@ -3805,6 +3865,110 @@
    ],
    "passage_located": true,
    "url": "https://www.interaction-design.org/literature/topics/user-centered-design",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "salmon-data-mobilization-github-io-salmon-domain",
+   "resource": "https://salmon-data-mobilization.github.io/salmon-domain-ontology/",
+   "citation": "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-domain-ontology/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-22 (supported)",
+   "passages": [
+    {
+     "section_or_page": "ontology documentation page (WIDOCO), version 0.0.3",
+     "quote": "Salmon Domain Ontology: Overview"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://salmon-data-mobilization.github.io/salmon-domain-ontology/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "github-com-salmon-data-mobilization-smn-data-pkg",
+   "resource": "https://github.com/salmon-data-mobilization/smn-data-pkg",
+   "citation": "Web page linked from the manuscript: github.com/salmon-data-mobilization/smn-data-pkg",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-23 (supported)",
+   "passages": [
+    {
+     "section_or_page": "repository description",
+     "quote": "A salmon data specific profile of the Frictionless Data Package specification"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://github.com/salmon-data-mobilization/smn-data-pkg",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "salmon-data-mobilization-github-io-metasalmon",
+   "resource": "https://salmon-data-mobilization.github.io/metasalmon/",
+   "citation": "Web page linked from the manuscript: salmon-data-mobilization.github.io/metasalmon/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-24 (supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "metasalmon: Salmon Data Package Utilities"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://salmon-data-mobilization.github.io/metasalmon/",
+   "doi": "",
+   "retrieved_title": "",
+   "resolution_status": "resolved",
+   "resolution_method": "fetch, status=200",
+   "fulltext_obtained": true,
+   "fulltext_how": "page text",
+   "note": ""
+  },
+  {
+   "source_id": "salmon-data-mobilization-github-io-salmon-data-s",
+   "resource": "https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/",
+   "citation": "Web page linked from the manuscript: salmon-data-mobilization.github.io/salmon-data-standards-workshop/",
+   "checked_by": "claude-code/2026-12-10",
+   "checked_at": "2026-12-10",
+   "cards": [
+    "appendix-2.md"
+   ],
+   "supports_claims": "A2-25 (partly supported)",
+   "passages": [
+    {
+     "section_or_page": "page title",
+     "quote": "Salmon Data Standards Workshop: Summary and Setup"
+    }
+   ],
+   "passage_located": true,
+   "url": "https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/",
    "doi": "",
    "retrieved_title": "",
    "resolution_status": "resolved",
