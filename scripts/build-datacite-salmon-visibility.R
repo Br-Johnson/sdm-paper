@@ -809,14 +809,37 @@ validate_records <- function(records, snapshot_year) {
   invisible(records)
 }
 
+metadata_fields <- c("Rights or license statement", "Institution named", "Institution ROR ID")
+
 build_summaries <- function(records, top_n = 10L) {
-  publisher_summary <- records |>
+  venue_records <- records |>
     dplyr::mutate(
       label = choose_publishing_venue(.data$publisher, .data$client_name)
-    ) |>
+    )
+
+  publisher_summary <- venue_records |>
     dplyr::count(.data$label, name = "count", sort = TRUE) |>
     dplyr::slice_head(n = top_n) |>
     dplyr::mutate(summary_type = "publisher", year = NA_integer_, cumulative_records = NA_integer_)
+
+  # For each top venue, the records whose DataCite metadata carry each field.
+  # Institution fields count creators and contributors.
+  venue_metadata_summary <- venue_records |>
+    dplyr::filter(.data$label %in% publisher_summary$label) |>
+    dplyr::group_by(.data$label) |>
+    dplyr::summarise(
+      venue_records = dplyr::n(),
+      `Rights or license statement` = sum(.data$has_license),
+      `Institution named` = sum(!is.na(.data$affiliation_names)),
+      `Institution ROR ID` = sum(.data$has_affiliation_ror),
+      .groups = "drop"
+    ) |>
+    tidyr::pivot_longer(
+      cols = dplyr::all_of(metadata_fields),
+      names_to = "field",
+      values_to = "count"
+    ) |>
+    dplyr::mutate(summary_type = "venue_metadata")
 
   affiliation_summary <- records |>
     dplyr::filter(!is.na(.data$creator_affiliation_names)) |>
@@ -844,7 +867,9 @@ build_summaries <- function(records, top_n = 10L) {
     affiliation_summary |>
       dplyr::select(dplyr::all_of(c("summary_type", "label", "count", "year", "cumulative_records"))),
     year_summary |>
-      dplyr::select(dplyr::all_of(c("summary_type", "label", "count", "year", "cumulative_records")))
+      dplyr::select(dplyr::all_of(c("summary_type", "label", "count", "year", "cumulative_records"))),
+    venue_metadata_summary |>
+      dplyr::select(dplyr::all_of(c("summary_type", "label", "count", "field", "venue_records")))
   )
 }
 
@@ -861,17 +886,26 @@ build_plots <- function(summary_data) {
     dplyr::filter(.data$summary_type == "affiliation") |>
     dplyr::mutate(label = make_plot_label(.data$label))
 
-  year_data <- summary_data |>
-    dplyr::filter(.data$summary_type == "registration_year") |>
-    dplyr::arrange(.data$year)
+  # Venues in panel A's order, largest at the top.
+  venue_order <- publisher_data$label[order(publisher_data$count)]
+  metadata_data <- summary_data |>
+    dplyr::filter(.data$summary_type == "venue_metadata") |>
+    dplyr::mutate(
+      label = factor(make_plot_label(.data$label), levels = venue_order),
+      field = factor(.data$field, levels = metadata_fields),
+      share = .data$count / .data$venue_records,
+      share_label = scales::label_percent(accuracy = 1)(.data$share)
+    )
 
-  max_annual <- max(year_data$count, na.rm = TRUE)
-  max_cumulative <- max(year_data$cumulative_records, na.rm = TRUE)
-  line_scale <- if (max_cumulative > 0) max_annual / max_cumulative else 1
+  bar_fill <- "#377EB8"
+  track_fill <- "#E7E7E7"
+  text_ink <- "#191919"
 
   base_theme <- ggplot2::theme_minimal(base_size = 10) +
     ggplot2::theme(
       plot.title = ggplot2::element_text(face = "bold", size = 11),
+      plot.tag = ggplot2::element_text(face = "bold", size = 12),
+      plot.tag.position = "topleft",
       axis.title = ggplot2::element_text(size = 9),
       axis.text = ggplot2::element_text(size = 8),
       panel.grid.major.y = ggplot2::element_blank(),
@@ -883,10 +917,11 @@ build_plots <- function(summary_data) {
     publisher_data,
     ggplot2::aes(x = stats::reorder(.data$label, .data$count), y = .data$count)
   ) +
-    ggplot2::geom_col(fill = "#1B9E77", width = 0.72) +
+    ggplot2::geom_col(fill = bar_fill, width = 0.72) +
     ggplot2::coord_flip() +
     ggplot2::labs(
-      title = "A. DOI publishing venue",
+      tag = "A",
+      title = "DOI publishing venue",
       x = NULL,
       y = "DOI records"
     ) +
@@ -896,52 +931,70 @@ build_plots <- function(summary_data) {
     affiliation_data,
     ggplot2::aes(x = stats::reorder(.data$label, .data$count), y = .data$count)
   ) +
-    ggplot2::geom_col(fill = "#377EB8", width = 0.72) +
+    ggplot2::geom_col(fill = bar_fill, width = 0.72) +
     ggplot2::coord_flip() +
     ggplot2::labs(
-      title = "B. Creator institution in DOI metadata",
+      tag = "B",
+      title = "Creator institution in DOI metadata",
       x = NULL,
       y = "DOI records naming institution"
     ) +
     base_theme
 
-  p_year <- ggplot2::ggplot(year_data, ggplot2::aes(x = .data$year)) +
-    ggplot2::geom_col(ggplot2::aes(y = .data$count), fill = "#A6CEE3", width = 0.85) +
-    ggplot2::geom_line(
-      ggplot2::aes(y = .data$cumulative_records * line_scale),
-      color = "#D95F02",
-      linewidth = 0.8
+  # Each bar sits on a track that runs to 100%; the value is printed after the track.
+  p_metadata <- ggplot2::ggplot(metadata_data, ggplot2::aes(y = .data$label)) +
+    ggplot2::geom_col(ggplot2::aes(x = 1), fill = track_fill, width = 0.72) +
+    ggplot2::geom_col(ggplot2::aes(x = .data$share), fill = bar_fill, width = 0.72) +
+    ggplot2::geom_text(
+      ggplot2::aes(x = 1.04, label = .data$share_label),
+      hjust = 0,
+      size = 2.8,
+      colour = text_ink
     ) +
-    ggplot2::geom_point(
-      ggplot2::aes(y = .data$cumulative_records * line_scale),
-      color = "#D95F02",
-      size = 1.1
-    ) +
+    ggplot2::facet_wrap(ggplot2::vars(.data$field), nrow = 1) +
     ggplot2::scale_x_continuous(
-      breaks = scales::breaks_pretty(n = 8),
-      expand = ggplot2::expansion(mult = c(0.01, 0.02))
-    ) +
-    ggplot2::scale_y_continuous(
-      name = "Annual DOI records",
-      labels = scales::label_number(),
-      sec.axis = ggplot2::sec_axis(
-        ~ .x / line_scale,
-        name = "Cumulative DOI records",
-        labels = scales::label_number()
-      )
+      limits = c(0, 1.22),
+      breaks = c(0, 0.5, 1),
+      labels = scales::label_percent(),
+      expand = c(0, 0)
     ) +
     ggplot2::labs(
-      title = "C. Dataset DOI records by registration year",
-      x = "Year registered"
+      tag = "C",
+      title = "Metadata fields in each venue's DOI records",
+      x = "Share of the venue's DOI records",
+      y = NULL
     ) +
     base_theme +
-    ggplot2::theme(panel.grid.major.y = ggplot2::element_line(color = "grey88"))
+    ggplot2::theme(
+      strip.text = ggplot2::element_text(face = "bold", size = 9, hjust = 0),
+      panel.spacing.x = grid::unit(14, "pt")
+    )
 
   list(
     publisher = p_publisher,
     affiliation = p_affiliation,
-    year = p_year
+    metadata = p_metadata
   )
+}
+
+# cairo_pdf needs XQuartz on macOS; without it, use the Quartz PDF device, which also embeds fonts.
+open_pdf_device <- function(path, width, height) {
+  cairo_works <- capabilities("cairo") && tryCatch(
+    {
+      grDevices::cairo_pdf(tempfile(fileext = ".pdf"), width = 1, height = 1)
+      grDevices::dev.off()
+      TRUE
+    },
+    warning = function(w) FALSE,
+    error = function(e) FALSE
+  )
+  if (cairo_works) {
+    grDevices::cairo_pdf(path, width = width, height = height)
+  } else if (capabilities("aqua")) {
+    grDevices::quartz(type = "pdf", file = path, width = width, height = height)
+  } else {
+    grDevices::pdf(path, width = width, height = height)
+  }
 }
 
 write_combined_figure <- function(plots, path, device = c("png", "pdf")) {
@@ -953,10 +1006,8 @@ write_combined_figure <- function(plots, path, device = c("png", "pdf")) {
     } else {
       grDevices::png(path, width = 11, height = 8.5, units = "in", res = 300)
     }
-  } else if (capabilities("cairo")) {
-    grDevices::cairo_pdf(path, width = 11, height = 8.5)
   } else {
-    grDevices::pdf(path, width = 11, height = 8.5)
+    open_pdf_device(path, width = 11, height = 8.5)
   }
 
   on.exit(grDevices::dev.off(), add = TRUE)
@@ -971,7 +1022,7 @@ write_combined_figure <- function(plots, path, device = c("png", "pdf")) {
   ))
   print(plots$publisher, vp = grid::viewport(layout.pos.row = 1, layout.pos.col = 1))
   print(plots$affiliation, vp = grid::viewport(layout.pos.row = 1, layout.pos.col = 2))
-  print(plots$year, vp = grid::viewport(layout.pos.row = 2, layout.pos.col = 1:2))
+  print(plots$metadata, vp = grid::viewport(layout.pos.row = 2, layout.pos.col = 1:2))
   grid::popViewport()
 }
 

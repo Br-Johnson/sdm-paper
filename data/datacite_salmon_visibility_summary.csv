@@ -1,38 +1,68 @@
-summary_type,label,count,year,cumulative_records
-publisher,Figshare,1259,,
-publisher,Zenodo,589,,
-publisher,Dryad,571,,
-publisher,KNB Data Repository,447,,
-publisher,Environmental Data Initiative,289,,
-publisher,U.S. Geological Survey,131,,
-publisher,Mendeley Data,130,,
-publisher,Hakai Institute,61,,
-publisher,Borealis,58,,
-publisher,Global Biodiversity Information Facility,54,,
-affiliation,Fisheries and Oceans Canada,141,,
-affiliation,Alaska Department of Fish and Game,136,,
-affiliation,University of British Columbia,125,,
-affiliation,U.S. Geological Survey,104,,
-affiliation,NOAA,91,,
-affiliation,National Center for Ecological Analysis and Synthesis,85,,
-affiliation,Norwegian University of Life Sciences,77,,
-affiliation,University of Washington,68,,
-affiliation,University of Helsinki,62,,
-affiliation,Norwegian Institute for Nature Research,53,,
-registration_year,2010,6,2010,6
-registration_year,2011,10,2011,16
-registration_year,2012,26,2012,42
-registration_year,2013,47,2013,89
-registration_year,2014,33,2014,122
-registration_year,2015,52,2015,174
-registration_year,2016,213,2016,387
-registration_year,2017,201,2017,588
-registration_year,2018,281,2018,869
-registration_year,2019,424,2019,1293
-registration_year,2020,365,2020,1658
-registration_year,2021,441,2021,2099
-registration_year,2022,318,2022,2417
-registration_year,2023,474,2023,2891
-registration_year,2024,439,2024,3330
-registration_year,2025,576,2025,3906
-registration_year,2026,353,2026,4259
+summary_type,label,count,year,cumulative_records,field,venue_records
+publisher,Figshare,1259,,,,
+publisher,Zenodo,589,,,,
+publisher,Dryad,571,,,,
+publisher,KNB Data Repository,447,,,,
+publisher,Environmental Data Initiative,289,,,,
+publisher,U.S. Geological Survey,131,,,,
+publisher,Mendeley Data,130,,,,
+publisher,Hakai Institute,61,,,,
+publisher,Borealis,58,,,,
+publisher,Global Biodiversity Information Facility,54,,,,
+affiliation,Fisheries and Oceans Canada,141,,,,
+affiliation,Alaska Department of Fish and Game,136,,,,
+affiliation,University of British Columbia,125,,,,
+affiliation,U.S. Geological Survey,104,,,,
+affiliation,NOAA,91,,,,
+affiliation,National Center for Ecological Analysis and Synthesis,85,,,,
+affiliation,Norwegian University of Life Sciences,77,,,,
+affiliation,University of Washington,68,,,,
+affiliation,University of Helsinki,62,,,,
+affiliation,Norwegian Institute for Nature Research,53,,,,
+registration_year,2010,6,2010,6,,
+registration_year,2011,10,2011,16,,
+registration_year,2012,26,2012,42,,
+registration_year,2013,47,2013,89,,
+registration_year,2014,33,2014,122,,
+registration_year,2015,52,2015,174,,
+registration_year,2016,213,2016,387,,
+registration_year,2017,201,2017,588,,
+registration_year,2018,281,2018,869,,
+registration_year,2019,424,2019,1293,,
+registration_year,2020,365,2020,1658,,
+registration_year,2021,441,2021,2099,,
+registration_year,2022,318,2022,2417,,
+registration_year,2023,474,2023,2891,,
+registration_year,2024,439,2024,3330,,
+registration_year,2025,576,2025,3906,,
+registration_year,2026,353,2026,4259,,
+venue_metadata,Borealis,43,,,Rights or license statement,58
+venue_metadata,Borealis,58,,,Institution named,58
+venue_metadata,Borealis,0,,,Institution ROR ID,58
+venue_metadata,Dryad,571,,,Rights or license statement,571
+venue_metadata,Dryad,545,,,Institution named,571
+venue_metadata,Dryad,534,,,Institution ROR ID,571
+venue_metadata,Environmental Data Initiative,0,,,Rights or license statement,289
+venue_metadata,Environmental Data Initiative,0,,,Institution named,289
+venue_metadata,Environmental Data Initiative,3,,,Institution ROR ID,289
+venue_metadata,Figshare,1259,,,Rights or license statement,1259
+venue_metadata,Figshare,166,,,Institution named,1259
+venue_metadata,Figshare,160,,,Institution ROR ID,1259
+venue_metadata,Global Biodiversity Information Facility,53,,,Rights or license statement,54
+venue_metadata,Global Biodiversity Information Facility,45,,,Institution named,54
+venue_metadata,Global Biodiversity Information Facility,0,,,Institution ROR ID,54
+venue_metadata,Hakai Institute,61,,,Rights or license statement,61
+venue_metadata,Hakai Institute,53,,,Institution named,61
+venue_metadata,Hakai Institute,50,,,Institution ROR ID,61
+venue_metadata,KNB Data Repository,0,,,Rights or license statement,447
+venue_metadata,KNB Data Repository,213,,,Institution named,447
+venue_metadata,KNB Data Repository,0,,,Institution ROR ID,447
+venue_metadata,Mendeley Data,130,,,Rights or license statement,130
+venue_metadata,Mendeley Data,19,,,Institution named,130
+venue_metadata,Mendeley Data,34,,,Institution ROR ID,130
+venue_metadata,U.S. Geological Survey,70,,,Rights or license statement,131
+venue_metadata,U.S. Geological Survey,89,,,Institution named,131
+venue_metadata,U.S. Geological Survey,73,,,Institution ROR ID,131
+venue_metadata,Zenodo,588,,,Rights or license statement,589
+venue_metadata,Zenodo,401,,,Institution named,589
+venue_metadata,Zenodo,168,,,Institution ROR ID,589
