@@ -28,6 +28,8 @@ The Salmon Knowledge Commons has three relationship types (`supersedes`, `contra
 
 `checks/compare-github-knb-brood-tables.R` compares the DFO GitHub sockeye table with the four KNB brood-table files, read from the Connors et al. 2020 release on GitHub at a fixed commit (KNB and Zenodo were not reachable from the sandbox). The 2019-07-16 file, which is the F1891459 data file, matches value for value for 48 of the 50 shared stocks (2026-12-12). This settles E34 and the data source of the Connors et al. 2020 release (T23). The release's V1.0.0 on Zenodo and V1.1.0 on GitHub differ only in five code files.
 
+`checks/compare-ogden-knb-brood-tables.R` compares the Ogden et al. 2015 database with the same four KNB files. Brett downloaded the database from the Open Government Portal on 2026-12-12, and it is in `checks/ogden-2015/` under the Open Government Licence – Canada. KNB was not built from it (E20): the first KNB file's BC stocks are Fraser stocks from DFO and PSC staff, whose spawners match Ogden et al. in 807 of 919 stock-years and recruits in only 421 of 874, and the one stock later added from the three sources that came through J. Irvine, Owikeno, matches none of their values. Both versions drew on the same providers, and the KNB compilers went back to them rather than reuse the 2015 database.
+
 ## Gaps
 
 | Source or question | What I read | What Brett can do |
@@ -36,5 +38,4 @@ The Salmon Knowledge Commons has three relationship types (`supersedes`, `contra
 | Peterman et al. 1998, Pyper et al. 2001 and 2002, Mueter et al. 2002 and its erratum, Dorner et al. 2008 | Abstracts only | Save the PDFs to `~/Downloads` |
 | Mantua et al. 2007, the MALBEC report (NPAFC Doc. 1060) | Nothing; the MALBEC update is known only from Ogden et al. 2015 (p. 1) | Save it to `~/Downloads` or give a URL |
 | The 2010 PSC workshop data and the TR6 database | Both reports in full; neither states a data deposit | Ask PSC staff whether the 2010 workshop files are kept, and Library and Archives Canada whether it holds the Cohen Commission data |
-| KNB link to Ogden et al. 2015 (E20) | Inferred from the source list: KNB source 8 (K. English, LGL, via J. Irvine, 2014) covers about 55 BC stocks, source 9 Great Central and Sproat, source 10 Osoyoos; the Ogden data files on the Open Government Portal could not be reached from the sandbox | Save the Ogden et al. 2015 data files to `~/Downloads` so the check script can compare them |
 | Candidate reuses C02–C06 | Titles only | Say which to check |

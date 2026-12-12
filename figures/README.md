@@ -25,6 +25,7 @@ Figure 2 uses the saved DataCite snapshot by default. `Rscript scripts/build-dat
 - Figure 1 stops if a mark or link names a row of `timeline.csv` or `edges.csv` that is missing, or if the drawn year falls outside the ledger's dates. Each practice mark has a comment that says why it is in place, partly in place or not found, judged against the quick-start steps in Table 1.
 - Figure 2 stops if a duplicate DOI, a record that is not a Findable dataset, a known false positive or an implausible year remains after filtering. It counts datasets, not DOI records: version DOIs that point to a concept DOI (`IsVersionOf`) and Figshare-style `.vN` DOIs count once, with the metadata of the newest version.
 - `dataset-lineage/checks/compare-github-knb-brood-tables.R` (`make check-lineage`) compares the DFO GitHub sockeye table with the KNB brood-table files, both pinned to a commit. It is the evidence for the GitHub link in Figure 1, panel B, and needs internet access.
+- `dataset-lineage/checks/compare-ogden-knb-brood-tables.R` (also run by `make check-lineage`) compares the Ogden et al. 2015 database, kept in `dataset-lineage/checks/ogden-2015/`, with the same KNB files. It is the evidence that KNB shares providers with Ogden et al. but was not built from their file, the dotted line in Figure 1, panel B.
 
 ## Moving these to their own repository
 

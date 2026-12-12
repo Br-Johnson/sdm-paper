@@ -176,7 +176,7 @@ links <- data.frame(
   label = c(
     "Same data,\npeer-reviewed",
     "Updated and extended\n(Connors et al. 2020)",
-    "Same data providers\n(files not compared)",
+    "Same providers,\nnot copied",
     "Data analyzed",
     "Same values,\nmore stocks"
   ),
@@ -217,6 +217,7 @@ check_edges <- function(ids, prov_terms) {
     stop("Ledger edges missing: ", paste(unique(ids[is.na(found)]), collapse = ", "), call. = FALSE)
   }
   terms <- edges$prov_term[found]
+  terms[is.na(terms)] <- ""
   if (!all(terms %in% prov_terms)) {
     stop("Unexpected PROV term for: ", paste(unique(ids[!terms %in% prov_terms]), collapse = ", "), call. = FALSE)
   }
@@ -233,7 +234,8 @@ check_ledger_dates(knb_dois$ledger_id, knb_dois$date)
 check_ledger_dates(c(update_periods$start_id, update_periods$end_id), c(update_periods$start, update_periods$end))
 check_ledger_dates(agency_inputs$ledger_id, agency_inputs$date)
 check_edges(agency_inputs$edge_id, "prov:hadPrimarySource")
-check_edges(links$edge_id, c("prov:wasDerivedFrom", "prov:wasRevisionOf"))
+# E20 has no PROV term: the files were compared and KNB was not built from Ogden et al.
+check_edges(links$edge_id, c("prov:wasDerivedFrom", "prov:wasRevisionOf", ""))
 
 # Shared theme ----------------------------------------------------------------------
 
@@ -348,9 +350,25 @@ shorten <- function(x0, y0, x1, y1, gap_in) {
   )
 }
 
-# A link is dashed when the ledger marks it as inferred.
+# A link is solid with an arrow when the later version was built from the earlier one,
+# dotted with no arrow when they share data providers but the data were not copied
+# (no PROV term in edges.csv), and dashed if the ledger marks a derivation as inferred.
 links$evidence <- edges$evidence[match(links$edge_id, edges$id)]
-links$link_type <- ifelse(links$evidence == "inferred", "Inferred", "Documented")
+links$prov_term <- edges$prov_term[match(links$edge_id, edges$id)]
+links$link_type <- ifelse(
+  is.na(links$prov_term) | links$prov_term == "",
+  "Shared",
+  ifelse(links$evidence == "inferred", "Inferred", "Documented")
+)
+link_linetypes <- c(Documented = "solid", Inferred = "22", Shared = "11")
+
+# Legend keys show an arrowhead only for links drawn with one.
+draw_key_link <- function(data, params, size) {
+  if (!identical(data$linetype, link_linetypes[["Documented"]]) && !identical(data$linetype, link_linetypes[["Inferred"]])) {
+    params$arrow <- NULL
+  }
+  ggplot2::draw_key_path(data, params, size)
+}
 
 point_df <- rbind(versions[, c("row", "date")], knb_dois[, c("row", "date")])
 point_df$x <- decimal_year(point_df$date)
@@ -389,11 +407,19 @@ plot_versions <- ggplot2::ggplot() +
     linewidth = 0.3
   ) +
   ggplot2::geom_segment(
-    data = link_df[!link_df$curved, ],
+    data = link_df[!link_df$curved & link_df$link_type != "Shared", ],
     ggplot2::aes(x = .data$x, y = .data$y, xend = .data$xend, yend = .data$yend, linetype = .data$link_type),
     arrow = link_arrow,
     colour = link_ink,
-    linewidth = 0.35
+    linewidth = 0.35,
+    key_glyph = draw_key_link
+  ) +
+  ggplot2::geom_segment(
+    data = link_df[!link_df$curved & link_df$link_type == "Shared", ],
+    ggplot2::aes(x = .data$x, y = .data$y, xend = .data$xend, yend = .data$yend, linetype = .data$link_type),
+    colour = link_ink,
+    linewidth = 0.45,
+    show.legend = FALSE
   ) +
   ggplot2::geom_curve(
     data = link_df[link_df$curved, ],
@@ -401,7 +427,8 @@ plot_versions <- ggplot2::ggplot() +
     curvature = 0.15,
     arrow = link_arrow,
     colour = link_ink,
-    linewidth = 0.35
+    linewidth = 0.35,
+    show.legend = FALSE
   ) +
   ggplot2::geom_text(
     data = link_df,
@@ -427,9 +454,13 @@ plot_versions <- ggplot2::ggplot() +
     colour = link_ink
   ) +
   ggplot2::scale_linetype_manual(
-    name = "Built from an earlier version",
-    values = c(Documented = "solid", Inferred = "22"),
-    labels = c(Documented = "Documented", Inferred = "Inferred from shared\ndata providers")
+    name = "Link between versions",
+    values = link_linetypes,
+    labels = c(
+      Documented = "Built from the\nearlier version",
+      Inferred = "Inferred to be built\nfrom the earlier version",
+      Shared = "Same data providers,\nnot built from it"
+    )
   ) +
   ggplot2::scale_colour_manual(
     name = NULL,
@@ -450,7 +481,7 @@ plot_versions <- ggplot2::ggplot() +
     expand = c(0, 0)
   ) +
   ggplot2::guides(
-    linetype = ggplot2::guide_legend(order = 1, override.aes = list(linewidth = 0.45)),
+    linetype = ggplot2::guide_legend(order = 1, keyheight = grid::unit(9, "mm"), override.aes = list(linewidth = 0.45)),
     shape = ggplot2::guide_legend(order = 2),
     colour = ggplot2::guide_legend(order = 3)
   ) +

@@ -1,6 +1,6 @@
 # Typed-edge graph
 
-Edges use W3C PROV terms, because the Salmon Knowledge Commons has only three relationship types (`supersedes`, `contradicts`, `depends_on`) and none for lineage. Each edge has a source, locator and evidence level in [edges.csv](edges.csv). Dotted edges are inferred or unverified. The `prov:wasAttributedTo` edges to agencies and people are in edges.csv only, to keep the picture readable. The thick edge is the commons term `supersedes`: PROV has no term for a replacement that was not derived from the older set.
+Edges use W3C PROV terms, because the Salmon Knowledge Commons has only three relationship types (`supersedes`, `contradicts`, `depends_on`) and none for lineage. Each edge has a source, locator and evidence level in [edges.csv](edges.csv). Dotted edges are inferred or unverified, or, for KNB and Ogden et al., a comparison that found shared providers but no derivation. The `prov:wasAttributedTo` edges to agencies and people are in edges.csv only, to keep the picture readable. The thick edge is the commons term `supersedes`: PROV has no term for a replacement that was not derived from the older set.
 
 ```mermaid
 flowchart TB
@@ -44,7 +44,7 @@ flowchart TB
   rc15 -->|hadPrimarySource| agency
   pc -->|wasDerivedFrom| dorner
   k17 -->|hadPrimarySource| agency
-  k17 -.->|"wasDerivedFrom (inferred)"| ogden
+  k17 -.-|"same providers, not derived (data compared)"| ogden
   k1 -->|wasRevisionOf| k17
   k2 -->|wasRevisionOf| k1
   k3 -->|wasRevisionOf| k2
