@@ -2098,7 +2098,7 @@
    "resolution_method": "fetch, status=403",
    "fulltext_obtained": false,
    "fulltext_how": "not obtained (paywalled standard; iso.org blocks scripts)",
-   "note": ""
+   "note": "Uncited since 2026-12-12: Supplement S1 names ISO 9241-210 in the text without a reference."
   },
   {
    "source_id": "raw-githubusercontent-com-br-johnson-sdm-paper-r",
@@ -2307,7 +2307,7 @@
    "cards": [
     "supplement-s1.md"
    ],
-   "supports_claims": "A1-2.2a (partly supported); A1-5.3b (supported); A1-5.3d (supported)",
+   "supports_claims": "A1-2.2a (supported); A1-5.3b (supported); A1-5.3d (supported)",
    "passages": [
     {
      "section_or_page": "Zenodo records API, stats for all versions (first version 2024-11-20; checked 2026-12-11)",

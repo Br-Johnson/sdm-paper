@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-12
+
+* Brett accepted two fixes: A1-2.2a now reads 'illustrating how established public data infrastructure can make a dataset discoverable and reused' (supported), and Supplement S1 names ISO 9241-210 in the text (C42) and links the StreamNet DES page (A1-4.2c) instead of citing them. The manuscript now cites 37 references, all in the main text.
+
 ## 2026-12-11
 
 * Recorded commit 30dfdde: Brett chose 'formal agency owner' for the current version's governance mark in Figure 1 (U26).

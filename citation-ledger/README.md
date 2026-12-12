@@ -33,13 +33,13 @@ Commit 724618e renamed the parts of the manuscript: Appendix 1 is now Supplement
 | Main text (51 C rows, including C20, and 23 U rows) | 74 | 0 | 0 | 2 | – |
 | Main text, uncited (U04 and U13) | – | – | – | – | 2 |
 | Table 1 (18) | 18 | 0 | 0 | 0 | – |
-| Supplement S1 (72 A1 rows, plus C41 and C42) | 67 | 1 | 0 | 6 | – |
+| Supplement S1 (72 A1 rows, plus C41 and C42) | 68 | 0 | 0 | 6 | – |
 | Appendix (25 A2 rows) | 25 | 0 | 0 | 0 | – |
 
 - All 193 manuscript quotes occur in the text at commit 30dfdde (1 differs only in punctuation).
 - All 212 quoted source passages occur in the cached source texts (20 only after punctuation and spacing are normalized).
 - Not checked in the main text: C19 (Groot and Margolis, not read) and C20 (the Fraser River Panel application blocks scripts).
-- Still open: A1-2.2a. The Zenodo counts are right, but alone they do not show that public infrastructure "can substantially increase discoverability".
+- Closed on 2026-12-12: A1-2.2a now says the Zenodo example illustrates "how established public data infrastructure can make a dataset discoverable and reused".
 - U04 is general knowledge and needs no citation. U13, the DataCite audit, needs the Zenodo release DOI (A1).
 - Box 1 has no citations.
 - The OKF bundle passes `okf-check.py` with the commons schema (9 cards, 0 errors).
@@ -86,9 +86,9 @@ If you have library access to journals, sign in to it in the app's browser. The 
 
 ## Critical: the reference limit
 
-*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). Since commit 57fc597 the manuscript cites 38: 36 in the main text and 2 only in Appendix 1 (ISO 9241-210 and the StreamNet DES). The Zenodo release DOI (A1) will make 39. By the main session's count after commit 7979f80, the main text has 4,233 words and the case study 1,193. The recommended maximum for the main text is 4,500.
+*Fisheries* allows a Perspective no more than 40 references (General Instructions, "Feature and Perspective"). Since commit 57fc597 the manuscript cites 38: 36 in the main text and 2 only in Appendix 1 (ISO 9241-210 and the StreamNet DES). Commit 4e1889d added Conway 1968 and Studer et al. 1998 and dropped Kleppmann 2017, which made 39. On 2026-12-12 Supplement S1 stopped citing ISO 9241-210 (now named in the text) and the StreamNet DES (now a link), at Brett's request, so the manuscript cites 37, all in the main text. The Zenodo release DOI (A1) will make 38, with two slots free. By the main session's count after commit 7979f80, the main text has 4,233 words and the case study 1,193. The recommended maximum for the main text is 4,500.
 
-- **Ask the editor** whether references in the appendices count toward the 40. If they do not, 3 slots are free after A1.
+- Closed on 2026-12-12: no reference is cited only in the supplements or the Appendix, so the editor's answer no longer changes the count.
 
 ## Proposal: drop and add (2026-12-10)
 
@@ -109,7 +109,7 @@ The paper cites 39 of the 40 allowed references, and the Data Availability DOI n
 
 **Keep, although used once:** Groot and Margolis 1991 (the standard salmon life-history book; not read, low risk), the PSC Fraser app (the only treaty-commission example; Brett should confirm what it combines), Evans 2004 (Brett's new framing; supported), Connors et al. 2020, Roche et al. 2020, Earth Economics 2021 (fix its URL), Volk et al. 2014 and Ween et al. 2013.
 
-**Appendix only.** Ask the editor whether Appendix 1 references count toward the 40. If they do: name ISO 9241-210 in the text without a reference (not read), make `streamnet_des_2024_1` a link, and swap CoreTrustSeal for Lin et al. 2020 (A6).
+**Appendix only.** Done on 2026-12-12: Supplement S1 names ISO 9241-210 in the text without a reference (not read) and links the StreamNet DES page instead of citing `streamnet_des_2024_1`. CoreTrustSeal was already swapped for Lin et al. 2020 (A6).
 
 **Add.** First the fixes that cost no slot, then new sources in order of need.
 
@@ -124,7 +124,7 @@ The paper cites 39 of the 40 allowed references, and the Data Availability DOI n
 | A6 | Lin et al. 2020 (TRUST) | "route suitable datasets through trusted repositories" (Framework for Action), and Appendix 1 in place of CoreTrustSeal | The canonical source for trustworthy repositories. | 0 (swap) |
 | A7 | Gomes et al. 2022 | The end of the U06 sentence: "conditions that persist in many data environments today" | Few career incentives to share data and code (Section 4c). It does not support the claim about Peterman's contributors. | +1 |
 
-**The count.** After D1–D6 and A2–A7 the paper cites 38 references. With A1 it cites 39, and one slot stays free.
+**The count.** After D1–D6 and A2–A7 the paper cited 38 references. Commit 4e1889d made it 39, and the 2026-12-12 supplement change made it 37. With A1 it cites 38, and two slots stay free.
 
 **Uncited claims: proposed sources and wording (2026-12-10).** Each fix uses a source that is in the bib after the accepted edits, so none adds a reference. Brett accepted all five on 2026-12-10, and commit a4fc223 applied them. U02, U06, U08, U09 and U12 are now supported.
 
@@ -213,7 +213,7 @@ Commits 9419459 and 5d7d9c8 applied these fixes. The ledger now marks each claim
 
 15–19 are closed. Commit b9eb393 applied the proposed wording for each row (A1-1.2a, A1-1.4a, A1-2.1a, A1-2.3a, A1-4.1a, A1-4.3d, A1-5.2a, A1-5.3c, A1-6.1a, A1-6.2a, A1-6.4a–c, A1-7.1b, A2-02 and A2-25), and the ledger marks each one supported. A2-04 needed no change. The same commit also added the Yukon Chinook Zenodo example (A1-5.3e, supported) and the IYS dataset DOI (A1-6.4b), linked A2-01 and A2-21 straight to their redirect targets, and marked the Salmon Domain Ontology, the Salmon Data Package and metasalmon "in development".
 
-- Still open: **A1-2.2a.** The Zenodo counts are right (764 views and 359 downloads), but without a comparison they do not show that public infrastructure "can substantially increase discoverability". Fix: "…, illustrating how established public data infrastructure can make a dataset discoverable and reused."
+- Closed on 2026-12-12: **A1-2.2a.** Brett accepted the proposed wording: "…, illustrating how established public data infrastructure can make a dataset discoverable and reused."
 - Closed: **T1-18.** Commit 4c5d66b changed "Ontological" to "Ontology", as the linked SSSOM page has it.
 
 **Metadata and APA 7** (details in `references.csv`)
