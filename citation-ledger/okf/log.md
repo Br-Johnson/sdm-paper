@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+* Recorded commit 30dfdde: Brett chose 'formal agency owner' for the current version's governance mark in Figure 1 (U26).
+
 * Recorded commit 2c244af: the governance sentence in the Figure 1 alt text no longer says 'only', so U24 is supported.
 
 * Recorded commits cee939a (blank marks mean not assessed) and f6a7007 (lineage facts for three marks). U24 is now partly supported: 'only in 2015' says more than the marks show.
