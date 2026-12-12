@@ -65,7 +65,7 @@ alignment:
 
 [^connors2020]: Connors et al. 2020, CJFAS 77(6):943–949, open full text.
 [^connors2020-s1]: Connors et al. 2020, supplement, Table S1 note.
-[^zenodo3813107]: DataCite record for 10.5281/zenodo.3813107; the release contents were not read.
+[^zenodo3813107]: DataCite record for 10.5281/zenodo.3813107. The release was read on GitHub (tag V1.1.0, which changed only code files): sock_data_clean.R reads raw_brood_table_2019_07_16.csv, the F1891459 data file (2026-12-12).
 [^connors2020-corr]: Connors et al. 2020 correction, CJFAS 77(12):1977–1978, read in full at the publisher on 2026-12-10.
 [^gh-v110]: GitHub API records of brendanmichaelconnors/sockeye-climate-competition (tags, release and the V1.0.0...V1.1.0 comparison), read on 2026-12-10.
 [^zenodo3813106]: Zenodo version list of record 3813107 and DataCite records for 10.5281/zenodo.3813106 and 10.5281/zenodo.3813107, read on 2026-12-10.

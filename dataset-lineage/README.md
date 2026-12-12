@@ -18,11 +18,15 @@ This folder traces the multistock sockeye spawner–recruit data set from the SF
 - `okf/`: 17 cards in OKF 0.2, one for each main version or use. The KNB revisions of 2018 and early 2019 are in the `knb-2017` card, and the Zenodo releases are in the cards that cite them.
 - `private/` is git-ignored and holds the source copies.
 
-Evidence levels are `full-text` (read in the source), `excerpt` (read in a saved part of the source), `metadata` (a repository or registry record), `secondary` (reported by a later source), `abstract-only`, `inferred`, `unverified` and `not-read`. The commons `okf-check.py` gives 17 concepts, 0 errors and 0 warnings on 2026-12-10; it ran in a local Python 3 virtual environment because `uv` fails in the sandbox. Both Mermaid diagrams render without errors in Mermaid 11.6.0, the version that Quarto 1.8.26 bundles (2026-12-10). The timeline is about 4,200 px wide, so zoom in to read it.
+Evidence levels are `full-text` (read in the source), `excerpt` (read in a saved part of the source), `metadata` (a repository or registry record), `secondary` (reported by a later source), `abstract-only`, `data-comparison` (the data files were compared value by value; see `checks/`), `inferred`, `unverified` and `not-read`. The commons `okf-check.py` gives 17 concepts, 0 errors and 0 warnings on 2026-12-10; it ran in a local Python 3 virtual environment because `uv` fails in the sandbox. Both Mermaid diagrams render without errors in Mermaid 11.6.0, the version that Quarto 1.8.26 bundles (2026-12-10). The timeline is about 4,200 px wide, so zoom in to read it.
 
 ## Vocabulary
 
 The Salmon Knowledge Commons has three relationship types (`supersedes`, `contradicts`, `depends_on`) and none for lineage, so the edges use W3C PROV terms. In the cards, `prov:wasRevisionOf` becomes `supersedes`, and `prov:wasDerivedFrom` and `prov:hadPrimarySource` become `depends_on`; each note names the PROV term. Ogden et al. replacing the Canadian part of Peterman and Dorner 2012 has no PROV term and uses `supersedes`. The `prov:wasAttributedTo` edges are in `edges.csv` only, because agents have no cards.
+
+## Checks
+
+`checks/compare-github-knb-brood-tables.R` compares the DFO GitHub sockeye table with the four KNB brood-table files, read from the Connors et al. 2020 release on GitHub at a fixed commit (KNB and Zenodo were not reachable from the sandbox). The 2019-07-16 file, which is the F1891459 data file, matches value for value for 48 of the 50 shared stocks (2026-12-12). This settles E34 and the data source of the Connors et al. 2020 release (T23). The release's V1.0.0 on Zenodo and V1.1.0 on GitHub differ only in five code files.
 
 ## Gaps
 
@@ -32,6 +36,5 @@ The Salmon Knowledge Commons has three relationship types (`supersedes`, `contra
 | Peterman et al. 1998, Pyper et al. 2001 and 2002, Mueter et al. 2002 and its erratum, Dorner et al. 2008 | Abstracts only | Save the PDFs to `~/Downloads` |
 | Mantua et al. 2007, the MALBEC report (NPAFC Doc. 1060) | Nothing; the MALBEC update is known only from Ogden et al. 2015 (p. 1) | Save it to `~/Downloads` or give a URL |
 | The 2010 PSC workshop data and the TR6 database | Both reports in full; neither states a data deposit | Ask PSC staff whether the 2010 workshop files are kept, and Library and Archives Canada whether it holds the Cohen Commission data |
-| Zenodo 10.5281/zenodo.3813107 | DataCite and Zenodo records, and the GitHub comparison of V1.0.0 and V1.1.0 (code files only); the data files were not read | Say whether to compare its data with F1891459 |
-| KNB links to Ogden et al. 2015 and from the DFO GitHub repository | Inferred from the source lists; data files not compared | Say whether to compare the files |
+| KNB link to Ogden et al. 2015 (E20) | Inferred from the source list: KNB source 8 (K. English, LGL, via J. Irvine, 2014) covers about 55 BC stocks, source 9 Great Central and Sproat, source 10 Osoyoos; the Ogden data files on the Open Government Portal could not be reached from the sandbox | Save the Ogden et al. 2015 data files to `~/Downloads` so the check script can compare them |
 | Candidate reuses C02–C06 | Titles only | Say which to check |

@@ -41,7 +41,7 @@ sources:
 relationships:
   - to: concepts/knb-f1891459
     type: depends_on
-    note: "PROV prov:wasDerivedFrom. INFERRED: sockeye source rows 1-12 match the KNB source list word for word; the data files were not compared."
+    note: "PROV prov:wasDerivedFrom. Sockeye source rows 1-12 match the KNB source list word for word, and the sockeye data match the F1891459 file value for value for 48 of the 50 shared stocks (Frazer differs by 1 fish, Copper brood years 2011-2013 were updated); see dataset-lineage/checks/."
     cites: [gh-sources, knb-sources]
   - to: concepts/agency-brood-tables
     type: depends_on

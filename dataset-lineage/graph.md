@@ -56,6 +56,6 @@ flowchart TB
   m20 -->|wasDerivedFrom| k5
   c20 -->|wasDerivedFrom| k6
   c20 -->|wasDerivedFrom| z20
-  gh -.->|"wasDerivedFrom (inferred)"| k6
+  gh -->|"wasDerivedFrom (data match)"| k6
   gh -->|hadPrimarySource| agency
 ```

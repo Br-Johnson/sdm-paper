@@ -33,6 +33,8 @@ summary_path <- file.path("data", "datacite_salmon_visibility_summary.csv")
 filter_audit_path <- file.path("data", "datacite_salmon_visibility_filter_audit.csv")
 figure_png_path <- file.path("figures", "fig-datacite-salmon-visibility.png")
 figure_pdf_path <- file.path("figures", "fig-datacite-salmon-visibility.pdf")
+figure_width_in <- 7
+figure_height_in <- 6.2
 
 dir.create("data-raw", showWarnings = FALSE, recursive = TRUE)
 dir.create("data", showWarnings = FALSE, recursive = TRUE)
@@ -367,6 +369,19 @@ record_to_row <- function(record, client_lookup, retrieved_at) {
   affiliations <- dplyr::bind_rows(creator_affiliations, contributor_affiliations) |>
     dplyr::distinct()
   name_identifiers <- extract_name_identifiers(people)
+  # The DOI that this record is a version of (for example a Zenodo version DOI
+  # pointing to its concept DOI), used to count each dataset once.
+  related <- attributes$relatedIdentifiers %||% list()
+  version_of_doi <- purrr::map_chr(related, function(item) {
+    if (identical(item$relationType %||% "", "IsVersionOf") &&
+      identical(stringr::str_to_upper(item$relatedIdentifierType %||% ""), "DOI")) {
+      item$relatedIdentifier %||% NA_character_
+    } else {
+      NA_character_
+    }
+  }) |>
+    collapse_chr()
+  version_of_doi <- stringr::str_remove(stringr::str_to_lower(first_chr(stringr::str_split(version_of_doi %||% NA_character_, ";\\s*"))), "^https?://(dx\\.)?doi\\.org/")
   rights_value <- clean_text(rights)
   registered <- clean_text(attributes$registered %||% NA_character_)
   created <- clean_text(attributes$created %||% NA_character_)
@@ -395,6 +410,7 @@ record_to_row <- function(record, client_lookup, retrieved_at) {
     version = clean_text(attributes$version %||% NA_character_),
     version_count = suppressWarnings(as.integer(attributes$versionCount %||% NA_integer_)),
     version_of_count = suppressWarnings(as.integer(attributes$versionOfCount %||% NA_integer_)),
+    version_of_doi = clean_text(version_of_doi),
     resource_type_general = clean_text(attributes$types$resourceTypeGeneral %||% NA_character_),
     resource_type = clean_text(attributes$types$resourceType %||% NA_character_),
     url = clean_text(attributes$url %||% NA_character_),
@@ -442,6 +458,7 @@ normalize_records <- function(snapshot) {
       version = first_nonmissing(.data$version, NA_character_),
       version_count = first_nonmissing(.data$version_count, NA_integer_),
       version_of_count = first_nonmissing(.data$version_of_count, NA_integer_),
+      version_of_doi = first_nonmissing(.data$version_of_doi, NA_character_),
       resource_type_general = first_nonmissing(.data$resource_type_general, NA_character_),
       resource_type = first_nonmissing(.data$resource_type, NA_character_),
       url = first_nonmissing(.data$url, NA_character_),
@@ -454,8 +471,8 @@ normalize_records <- function(snapshot) {
       has_affiliation_ror = any(.data$has_affiliation_ror, na.rm = TRUE),
       subjects = collapse_chr(.data$subjects),
       descriptions = collapse_chr(.data$descriptions),
-      source_query = paste(sort(unique(.data$source_query)), collapse = "; "),
-      matched_query_terms = paste(sort(unique(.data$source_query)), collapse = "; "),
+      source_query = paste(stringr::str_sort(unique(.data$source_query), locale = "en"), collapse = "; "),
+      matched_query_terms = paste(stringr::str_sort(unique(.data$source_query), locale = "en"), collapse = "; "),
       retrieved_at = dplyr::first(.data$retrieved_at),
       .groups = "drop"
     )
@@ -732,6 +749,14 @@ annotate_salmon_relevance <- function(records, snapshot_year) {
       ),
       description_snippet = stringr::str_trunc(.data$descriptions, width = 180),
       doi_family = stringr::str_replace(.data$doi_lower, "\\.v\\d+$", ""),
+      # One id per dataset: the DOI a version record points to with IsVersionOf
+      # (Zenodo, Mendeley Data and others), or the DOI without a ".vN" suffix
+      # (Figshare and others).
+      dataset_id = stringr::str_replace(
+        dplyr::coalesce(.data$version_of_doi, .data$doi_lower),
+        "\\.v\\d+$",
+        ""
+      ),
       is_versioned_record = stringr::str_detect(.data$doi_lower, "\\.v\\d+$") |
         dplyr::coalesce(.data$version_count, 0L) > 0L |
         dplyr::coalesce(.data$version_of_count, 0L) > 0L
@@ -811,21 +836,61 @@ validate_records <- function(records, snapshot_year) {
 
 metadata_fields <- c("Rights or license statement", "Institution named", "Institution ROR ID")
 
-build_summaries <- function(records, top_n = 10L) {
-  venue_records <- records |>
+# Count datasets, not DOI records: the versions of a dataset (dataset_id) are
+# counted once, with the metadata of its most recently registered record.
+collapse_to_datasets <- function(records) {
+  records |>
+    dplyr::mutate(label = choose_publishing_venue(.data$publisher, .data$client_name)) |>
+    dplyr::group_by(.data$dataset_id) |>
     dplyr::mutate(
-      label = choose_publishing_venue(.data$publisher, .data$client_name)
-    )
+      dataset_records = dplyr::n(),
+      first_registered_year = min(.data$registered_year, na.rm = TRUE)
+    ) |>
+    dplyr::arrange(dplyr::desc(.data$registered), .data$doi_lower, .by_group = TRUE) |>
+    dplyr::slice_head(n = 1) |>
+    dplyr::ungroup()
+}
 
-  publisher_summary <- venue_records |>
-    dplyr::count(.data$label, name = "count", sort = TRUE) |>
+build_summaries <- function(records, top_n = 10L) {
+  datasets <- collapse_to_datasets(records)
+
+  totals <- tibble::tibble(
+    summary_type = "totals",
+    label = c(
+      "DOI records",
+      "Datasets",
+      "Datasets naming no creator institution",
+      "Datasets in the top venues",
+      "Top-venue datasets with no rights or license statement",
+      "Of those, in KNB or EDI",
+      "Top-venue datasets with an institution ROR ID"
+    ),
+    count = NA_integer_
+  )
+
+  publisher_summary <- datasets |>
+    dplyr::count(.data$label, name = "count") |>
+    dplyr::arrange(dplyr::desc(.data$count), .data$label) |>
     dplyr::slice_head(n = top_n) |>
     dplyr::mutate(summary_type = "publisher", year = NA_integer_, cumulative_records = NA_integer_)
 
-  # For each top venue, the records whose DataCite metadata carry each field.
+  top_datasets <- datasets |>
+    dplyr::filter(.data$label %in% publisher_summary$label)
+  no_license <- top_datasets |>
+    dplyr::filter(!.data$has_license)
+  totals$count <- c(
+    nrow(records),
+    nrow(datasets),
+    sum(is.na(datasets$creator_affiliation_names)),
+    nrow(top_datasets),
+    nrow(no_license),
+    sum(no_license$label %in% c("KNB Data Repository", "Environmental Data Initiative")),
+    sum(top_datasets$has_affiliation_ror)
+  )
+
+  # For each top venue, the datasets whose DataCite metadata carry each field.
   # Institution fields count creators and contributors.
-  venue_metadata_summary <- venue_records |>
-    dplyr::filter(.data$label %in% publisher_summary$label) |>
+  venue_metadata_summary <- top_datasets |>
     dplyr::group_by(.data$label) |>
     dplyr::summarise(
       venue_records = dplyr::n(),
@@ -841,27 +906,29 @@ build_summaries <- function(records, top_n = 10L) {
     ) |>
     dplyr::mutate(summary_type = "venue_metadata")
 
-  affiliation_summary <- records |>
+  affiliation_summary <- datasets |>
     dplyr::filter(!is.na(.data$creator_affiliation_names)) |>
     tidyr::separate_rows("creator_affiliation_names", sep = ";\\s*") |>
     dplyr::mutate(label = clean_affiliation_name(.data$creator_affiliation_names)) |>
     dplyr::filter(!is.na(.data$label)) |>
-    dplyr::distinct(.data$doi_lower, .data$label) |>
-    dplyr::count(.data$label, name = "count", sort = TRUE) |>
+    dplyr::distinct(.data$dataset_id, .data$label) |>
+    dplyr::count(.data$label, name = "count") |>
+    dplyr::arrange(dplyr::desc(.data$count), .data$label) |>
     dplyr::slice_head(n = top_n) |>
     dplyr::mutate(summary_type = "affiliation", year = NA_integer_, cumulative_records = NA_integer_)
 
-  year_summary <- records |>
-    dplyr::count(.data$registered_year, name = "count") |>
-    dplyr::arrange(.data$registered_year) |>
+  year_summary <- datasets |>
+    dplyr::count(.data$first_registered_year, name = "count") |>
+    dplyr::arrange(.data$first_registered_year) |>
     dplyr::mutate(
       cumulative_records = cumsum(.data$count),
-      label = as.character(.data$registered_year),
+      label = as.character(.data$first_registered_year),
       summary_type = "registration_year",
-      year = .data$registered_year
+      year = .data$first_registered_year
     )
 
   dplyr::bind_rows(
+    totals,
     publisher_summary |>
       dplyr::select(dplyr::all_of(c("summary_type", "label", "count", "year", "cumulative_records"))),
     affiliation_summary |>
@@ -873,7 +940,7 @@ build_summaries <- function(records, top_n = 10L) {
   )
 }
 
-make_plot_label <- function(x, width = 34) {
+make_plot_label <- function(x, width = 24) {
   stringr::str_wrap(x, width = width)
 }
 
@@ -884,7 +951,7 @@ build_plots <- function(summary_data) {
 
   affiliation_data <- summary_data |>
     dplyr::filter(.data$summary_type == "affiliation") |>
-    dplyr::mutate(label = make_plot_label(.data$label))
+    dplyr::mutate(label = make_plot_label(.data$label, width = 32))
 
   # Venues in panel A's order, largest at the top.
   venue_order <- publisher_data$label[order(publisher_data$count)]
@@ -901,16 +968,26 @@ build_plots <- function(summary_data) {
   track_fill <- "#E7E7E7"
   text_ink <- "#191919"
 
-  base_theme <- ggplot2::theme_minimal(base_size = 10) +
+  total_of <- function(label) {
+    summary_data$count[summary_data$summary_type == "totals" & summary_data$label == label]
+  }
+  n_datasets <- total_of("Datasets")
+  n_no_institution <- total_of("Datasets naming no creator institution")
+
+  # Sized for a 7-inch page width: no text below 6.5 pt, bold only for panel letters.
+  base_theme <- ggplot2::theme_minimal(base_size = 8) +
     ggplot2::theme(
-      plot.title = ggplot2::element_text(face = "bold", size = 11),
-      plot.tag = ggplot2::element_text(face = "bold", size = 12),
+      plot.title = ggplot2::element_text(size = 8, colour = text_ink, margin = ggplot2::margin(b = 2)),
+      plot.subtitle = ggplot2::element_text(size = 7, colour = "#4d4d4d", margin = ggplot2::margin(b = 3)),
+      plot.title.position = "plot",
+      plot.tag = ggplot2::element_text(face = "bold", size = 10),
       plot.tag.position = "topleft",
-      axis.title = ggplot2::element_text(size = 9),
-      axis.text = ggplot2::element_text(size = 8),
+      axis.title = ggplot2::element_text(size = 7, colour = "#4d4d4d"),
+      axis.text = ggplot2::element_text(size = 7, colour = text_ink, lineheight = 0.9),
+      axis.text.x = ggplot2::element_text(size = 6.5, colour = "#4d4d4d"),
       panel.grid.major.y = ggplot2::element_blank(),
       panel.grid.minor = ggplot2::element_blank(),
-      plot.margin = ggplot2::margin(8, 8, 8, 8)
+      plot.margin = ggplot2::margin(4, 6, 4, 4)
     )
 
   p_publisher <- ggplot2::ggplot(
@@ -921,9 +998,9 @@ build_plots <- function(summary_data) {
     ggplot2::coord_flip() +
     ggplot2::labs(
       tag = "A",
-      title = "DOI publishing venue",
+      title = "Publishing venue",
       x = NULL,
-      y = "DOI records"
+      y = "Datasets"
     ) +
     base_theme
 
@@ -935,9 +1012,14 @@ build_plots <- function(summary_data) {
     ggplot2::coord_flip() +
     ggplot2::labs(
       tag = "B",
-      title = "Creator institution in DOI metadata",
+      title = "Creator institution",
+      subtitle = paste0(
+        scales::label_comma()(n_no_institution), " of ", scales::label_comma()(n_datasets),
+        " datasets (", scales::label_percent(accuracy = 1)(n_no_institution / n_datasets),
+        ") name none"
+      ),
       x = NULL,
-      y = "DOI records naming institution"
+      y = "Datasets naming the institution"
     ) +
     base_theme
 
@@ -948,26 +1030,26 @@ build_plots <- function(summary_data) {
     ggplot2::geom_text(
       ggplot2::aes(x = 1.04, label = .data$share_label),
       hjust = 0,
-      size = 2.8,
+      size = 6.5 / ggplot2::.pt,
       colour = text_ink
     ) +
     ggplot2::facet_wrap(ggplot2::vars(.data$field), nrow = 1) +
     ggplot2::scale_x_continuous(
-      limits = c(0, 1.22),
+      limits = c(0, 1.3),
       breaks = c(0, 0.5, 1),
       labels = scales::label_percent(),
       expand = c(0, 0)
     ) +
     ggplot2::labs(
       tag = "C",
-      title = "Metadata fields in each venue's DOI records",
-      x = "Share of the venue's DOI records",
+      title = "Metadata fields in each venue's DataCite records",
+      x = "Share of the venue's datasets",
       y = NULL
     ) +
     base_theme +
     ggplot2::theme(
-      strip.text = ggplot2::element_text(face = "bold", size = 9, hjust = 0),
-      panel.spacing.x = grid::unit(14, "pt")
+      strip.text = ggplot2::element_text(size = 7, hjust = 0, colour = text_ink),
+      panel.spacing.x = grid::unit(10, "pt")
     )
 
   list(
@@ -1002,12 +1084,12 @@ write_combined_figure <- function(plots, path, device = c("png", "pdf")) {
 
   if (identical(device, "png")) {
     if (requireNamespace("ragg", quietly = TRUE)) {
-      ragg::agg_png(path, width = 11, height = 8.5, units = "in", res = 300)
+      ragg::agg_png(path, width = figure_width_in, height = figure_height_in, units = "in", res = 600)
     } else {
-      grDevices::png(path, width = 11, height = 8.5, units = "in", res = 300)
+      grDevices::png(path, width = figure_width_in, height = figure_height_in, units = "in", res = 600)
     }
   } else {
-    open_pdf_device(path, width = 11, height = 8.5)
+    open_pdf_device(path, width = figure_width_in, height = figure_height_in)
   }
 
   on.exit(grDevices::dev.off(), add = TRUE)
@@ -1089,6 +1171,8 @@ records_out <- records |>
     "match_basis",
     "risk_flags",
     "doi_family",
+    "version_of_doi",
+    "dataset_id",
     "is_versioned_record",
     "source_query",
     "matched_query_terms",
@@ -1118,6 +1202,7 @@ filter_audit_out <- annotated_records |>
     "exclude_reason",
     "keep_record",
     "doi_family",
+    "dataset_id",
     "is_versioned_record",
     "retrieved_at"
   )))
@@ -1134,3 +1219,5 @@ message("Wrote summary: ", summary_path)
 message("Wrote filter audit: ", filter_audit_path)
 message("Wrote figure: ", figure_png_path)
 message("Wrote figure: ", figure_pdf_path)
+totals_out <- summary_data[summary_data$summary_type == "totals", c("label", "count")]
+for (i in seq_len(nrow(totals_out))) message(totals_out$label[i], ": ", totals_out$count[i])

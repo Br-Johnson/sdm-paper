@@ -17,7 +17,7 @@ if (length(missing_packages) > 0) {
 figure_png_path <- file.path("figures", "fig-sockeye-lineage.png")
 figure_pdf_path <- file.path("figures", "fig-sockeye-lineage.pdf")
 figure_width_in <- 7
-figure_height_in <- 6.6
+figure_height_in <- 7.4
 
 timeline <- readr::read_csv(file.path("dataset-lineage", "timeline.csv"), show_col_types = FALSE)
 edges <- readr::read_csv(file.path("dataset-lineage", "edges.csv"), show_col_types = FALSE)
@@ -56,37 +56,66 @@ status_labels <- c(
 status_fill <- c(in_place = "#1757ac", partly = "#6aabf1", not_found = "#ffffff")
 
 # Each mark names the ledger row (timeline.csv) whose fields, or whose card in
-# dataset-lineage/okf/concepts/, record the practice. Marks at 2026-08-31 give the
+# dataset-lineage/okf/concepts/, record the practice. A practice is "in place" only
+# when the version's records show most of the quick-start steps that Table 1 lists
+# for it, and "partly" when they show some of them. For example, EML alone is one of
+# the four steps of practice 4, so it counts as partly. Marks at 2026-08-31 give the
 # state of the current GitHub version at its latest push. The 2011 working-group
-# recommendation (bp7) is Recommendation 2 of T08, pp. 4 and 66 (citation ledger C13). The Ogden et al. copy is
-# drawn at its portal release date, 2015-10-29 (T10). label_side says where the
-# label sits: left-aligned at the first year, right-aligned at the last.
+# recommendation (bp7) is Recommendation 2 of T08, pp. 4 and 66 (citation ledger C13).
+# The Ogden et al. copy is drawn at its portal release date, 2015-10-29 (T10).
+# label_side says where the label sits: left-aligned at the first year,
+# right-aligned at the last.
+#
+# Why each mark that is not "not found" has its status:
+# bp1 T10   partly    DFO owns the portal record; no charter or committee.
+# bp2 T10   partly    Government portal; files replaced in place, no versions or DOI.
+# bp2 T13   in_place  KNB, which Table 1 names.
+# bp2 T23   in_place  Zenodo, which Table 1 names.
+# bp2 T29   partly    GitHub, with no archive.
+# bp3 T17   partly    DataCite DOIs and submitter ORCIDs, but DataCite has no links
+#                     between the seven DOIs and one DOI resolves to other metadata.
+# bp3 T23   partly    A DataCite DOI for the release; the corrected code is not under it,
+#                     and no ROR or ORCID was checked.
+# bp4 T10   partly    Data dictionaries; no metadata standard.
+# bp4 T13   partly    EML; no ontology terms, mappings or shared data model.
+# bp4 T26   partly    EML with semantic annotations; no shared data model.
+# bp4 T29   partly    A stock metadata file; no standard.
+# bp5 T10   partly    CSV files with quality ratings; no API or scripts.
+# bp5 T14   in_place  Versions, an API and the processing scripts in a trusted repository.
+# bp5 T23   in_place  Analysis code on GitHub archived on Zenodo.
+# bp5 T29   partly    Code on GitHub, no releases or archive.
+# bp6 T09   partly    Providers credited in a table note.
+# bp6 T10   partly    Open Government Licence - Canada; no citation text or tracking.
+# bp6 T22   partly    A paper cites a KNB DOI and DataCite records it, but the KNB
+#                     package has no license and the later Connors et al. citation is
+#                     not counted.
+# bp6 T28   partly    README asks for credit to ADF&G; no license.
 practice_marks <- read.csv(text = "
 practice,date,status,label,ledger_id,label_side
-bp2,2011-02-15,not_found,No data\\ndeposit,T08,start
-bp2,2015-10-29,in_place,Open data\\nportal,T10,centre
+bp1,2015-10-29,partly,DFO owns\\nportal copy,T10,centre
+bp1,2026-08-31,not_found,No charter\\nor owner,T29,end
+bp2,2011-02-15,not_found,No public\\ncopy,T08,start
+bp2,2015-10-29,partly,\"Portal, no\\nversions\",T10,centre
 bp2,2017-11-21,in_place,KNB,T13,centre
 bp2,2020-05-07,in_place,Zenodo,T23,centre
 bp2,2026-08-31,partly,\"GitHub, not\\narchived\",T29,end
+bp3,2015-10-29,not_found,No DOI,T10,centre
+bp3,2018-08-27,partly,\"DOIs, not\\nlinked\",T17,centre
+bp3,2020-05-07,partly,Release\\nDOI,T23,centre
+bp3,2026-08-31,not_found,No DOI,T29,end
 bp4,2011-02-15,not_found,Metadata\\nmissing,T08,start
 bp4,2015-10-29,partly,Data\\ndictionaries,T10,centre
-bp4,2017-11-21,in_place,EML\\nstandard,T13,centre
-bp4,2021-08-12,in_place,Semantic\\nannotations,T26,centre
+bp4,2017-11-21,partly,EML only,T13,centre
+bp4,2021-08-12,partly,EML with\\nontology terms,T26,centre
 bp4,2026-08-31,partly,Stock\\nmetadata file,T29,end
-bp5,2015-10-29,partly,\"CSV files,\\nquality ratings\",T10,centre
-bp5,2017-12-21,in_place,Versions\\nand API,T14,centre
+bp5,2015-10-29,partly,\"CSV, quality\\nratings\",T10,centre
+bp5,2017-12-21,in_place,\"Versions,\\nAPI, scripts\",T14,centre
 bp5,2020-05-07,in_place,Code\\narchived,T23,centre
 bp5,2026-08-31,partly,\"Code, no\\nreleases\",T29,end
-bp3,2015-10-29,not_found,No DOI,T10,centre
-bp3,2018-08-27,in_place,KNB DOI,T17,centre
-bp3,2020-05-07,in_place,Zenodo\\nDOI,T23,centre
-bp3,2026-08-31,not_found,No DOI,T29,end
 bp6,2012-07-01,partly,Credit in a\\ntable note,T09,start
 bp6,2015-10-29,partly,Open\\nlicense,T10,centre
-bp6,2020-02-17,in_place,DOI cited\\nin a paper,T22,centre
-bp6,2026-08-31,partly,No license;\\ncredit to ADF&G,T28,end
-bp1,2015-10-29,partly,Agency owner\\n(DFO),T10,centre
-bp1,2026-08-31,not_found,No charter or\\nformal agency owner,T29,end
+bp6,2020-02-17,partly,\"DOI cited,\\nno license\",T22,centre
+bp6,2026-08-31,partly,\"No license;\\ncredit to ADF&G\",T28,end
 bp7,2011-02-15,not_found,Working group\\nrecommended,T08,start
 bp7,2026-08-31,not_found,No working\\ngroup named,T29,end
 ", stringsAsFactors = FALSE)
@@ -134,14 +163,26 @@ agency_inputs <- data.frame(
   ledger_id = c("T08", "T10", "T13", "T28", "T28")
 )
 
-# The long link from the 2012 paper bends below the Ogden et al. point.
+# The long link from the 2012 paper bends below the Ogden et al. point. Each link
+# carries a short label that says how the later version relates to the earlier one,
+# from the edge's note in edges.csv; label_x and label_y place it (in years and rows).
 links <- data.frame(
   edge_id = c("E12", "E29", "E20", "E31", "E34"),
   from_row = c("cohen", "cohen", "ogden", "knb", "knb"),
   from_date = c("2011-02-15", "2012-07-01", "2015-10-29", "2019-11-12", "2019-11-12"),
   to_row = c("cohen", "knb", "knb", "connors", "github"),
   to_date = c("2012-07-01", "2019-11-12", "2017-11-21", "2020-05-07", "2023-08-18"),
-  curved = c(FALSE, TRUE, FALSE, FALSE, FALSE)
+  curved = c(FALSE, TRUE, FALSE, FALSE, FALSE),
+  label = c(
+    "Same data,\npeer-reviewed",
+    "Updated and extended\n(Connors et al. 2020)",
+    "Same data providers\n(files not compared)",
+    "Data analyzed",
+    "Same values,\nmore stocks"
+  ),
+  label_x = c(2011.85, 2018.3, 2013.7, 2019.95, 2022.6),
+  label_y = c(0.7, 1.55, 2.55, 3.62, 3.95),
+  label_hjust = c(0.5, 0, 0.5, 1, 0)
 )
 
 # Checks ----------------------------------------------------------------------------
@@ -204,13 +245,13 @@ base_theme <- ggplot2::theme_minimal(base_size = 8.5) +
     axis.text.y = ggplot2::element_text(colour = ink, size = 8, lineheight = 0.95, hjust = 1),
     axis.text.x = ggplot2::element_text(colour = secondary_ink, size = 7.5),
     axis.title.x = ggplot2::element_text(colour = secondary_ink, size = 7.5, margin = ggplot2::margin(t = 3)),
-    plot.title = ggplot2::element_text(colour = ink, size = 8.5, face = "bold", margin = ggplot2::margin(b = 4)),
+    plot.title = ggplot2::element_text(colour = ink, size = 8.5, margin = ggplot2::margin(b = 4)),
     plot.title.position = "plot",
     plot.tag = ggplot2::element_text(colour = ink, size = 12, face = "bold"),
     plot.tag.position = "topleft",
     legend.position = "bottom",
     legend.justification = "left",
-    legend.title = ggplot2::element_text(colour = ink, size = 7.5, face = "bold"),
+    legend.title = ggplot2::element_text(colour = ink, size = 7.5),
     legend.text = ggplot2::element_text(colour = ink, size = 7.5),
     legend.key.size = grid::unit(3.6, "mm"),
     legend.margin = ggplot2::margin(0, 4, 0, 0),
@@ -226,12 +267,9 @@ x_scale <- function(name) {
 mark_df <- practice_marks
 mark_df$x <- decimal_year(mark_df$date)
 
-# Rows rise in the order that each practice was first in place; practices never in
-# place sit at the top, in Table 1 order.
-first_in_place <- tapply(mark_df$x[mark_df$status == "in_place"], mark_df$practice[mark_df$status == "in_place"], min)
-never <- setdiff(names(practice_names), names(first_in_place))
-practice_order <- c(names(sort(first_in_place)), never)
-practice_y <- stats::setNames(seq_along(practice_order), practice_order)
+# Rows follow Table 1, with practice 1 at the top.
+practice_order <- names(practice_names)
+practice_y <- stats::setNames(rev(seq_along(practice_order)), practice_order)
 
 mark_df$y <- practice_y[mark_df$practice]
 mark_df$status <- factor(mark_df$status, levels = names(status_labels))
@@ -249,7 +287,7 @@ plot_practices <- ggplot2::ggplot(mark_df) +
   ) +
   ggplot2::annotate(
     "text", x = (current_start + x_limits[2]) / 2, y = top_y - 0.3,
-    label = "Current version", size = 7 / ggplot2::.pt, fontface = "bold", colour = ink
+    label = "Current version", size = 7 / ggplot2::.pt, colour = ink
   ) +
   ggplot2::geom_hline(yintercept = practice_y, colour = hairline, linewidth = 0.3) +
   ggplot2::geom_text(
@@ -288,11 +326,11 @@ plot_practices <- ggplot2::ggplot(mark_df) +
 
 # Panel B plot ----------------------------------------------------------------------
 
-y_limits <- c(0.5, 5.6)
+y_limits <- c(0.35, 5.6)
 
 # Approximate panel scale (inches per unit), used to stop links short of the points.
 panel_width_in <- 5.3
-panel_height_in <- 1.75
+panel_height_in <- 2.1
 x_inch <- panel_width_in / diff(x_limits)
 y_inch <- panel_height_in / diff(y_limits)
 
@@ -365,6 +403,13 @@ plot_versions <- ggplot2::ggplot() +
     colour = link_ink,
     linewidth = 0.35
   ) +
+  ggplot2::geom_text(
+    data = link_df,
+    ggplot2::aes(x = .data$label_x, y = .data$label_y, label = .data$label, hjust = .data$label_hjust),
+    size = 6.5 / ggplot2::.pt,
+    lineheight = 0.9,
+    colour = link_ink
+  ) +
   ggplot2::geom_point(
     data = point_df,
     ggplot2::aes(x = .data$x, y = .data$y),
@@ -384,7 +429,7 @@ plot_versions <- ggplot2::ggplot() +
   ggplot2::scale_linetype_manual(
     name = "Built from an earlier version",
     values = c(Documented = "solid", Inferred = "22"),
-    labels = c(Documented = "Documented", Inferred = "Inferred from source lists")
+    labels = c(Documented = "Documented", Inferred = "Inferred from shared\ndata providers")
   ) +
   ggplot2::scale_colour_manual(
     name = NULL,
