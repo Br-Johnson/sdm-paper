@@ -86,7 +86,7 @@ bp6,2015-10-29,partly,Open\\nlicense,T10,centre
 bp6,2020-02-17,in_place,DOI cited\\nin a paper,T22,centre
 bp6,2026-08-31,partly,No license;\\ncredit to ADF&G,T28,end
 bp1,2015-10-29,partly,Agency owner\\n(DFO),T10,centre
-bp1,2026-08-31,not_found,No charter or\\nagency owner,T29,end
+bp1,2026-08-31,not_found,No charter or\\nformal agency owner,T29,end
 bp7,2011-02-15,not_found,Working group\\nrecommended,T08,start
 bp7,2026-08-31,not_found,No working\\ngroup named,T29,end
 ", stringsAsFactors = FALSE)
